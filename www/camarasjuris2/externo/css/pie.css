@@ -1,0 +1,56 @@
+/* CSS Document */
+#pie #sonLinksPie.subcolumns{
+display:table;    
+table-layout:fixed;
+width:100%;
+}
+ 
+#pie{
+/*background: none repeat scroll 0 0 #6388A1;*/
+background: none repeat scroll 0 0 #F8F8F8;
+border-top: 5px solid #DFDFDF;
+/*color:#335577;
+margin: 0 0;
+padding:5px;*/
+}
+
+#pie #sonLinksPie{margin:0 0 30px 0; }
+
+#pie #sonLinksPie div div ul{margin:0; padding:0; list-style-type:none; text-align:left; }
+
+#pie #sonLinksPie div div ul li{margin:0px 1px 0px 0px; padding:1px 0 0 0px; color:#335577; font-size:68.8%; }
+
+#pie #sonLinksPie div div ul li.titulo{font-size:68.8%; font-weight:bold; color:#5B5B5B; text-decoration:underline; }
+
+#pie #sonLinksPie div div ul li a,
+#pie #sonLinksPie div div ul li a:link, 
+#pie #sonLinksPie div div ul li a:hover,
+#pie #sonLinksPie div div ul li a:active,
+#pie #sonLinksPie div div ul li a:visited{font-size:100%; color:#335577; text-decoration:none; font-weight:normal;/* display:block; width:97%; margin:0; border-left:0 solid #E7EDF1;*/  }
+#pie #sonLinksPie div div ul li a:hover{text-decoration:underline;/*background-color:#E7EDF1; color:#6287A1; padding:0 0 0 3%; border-left:5px solid #000000;  */ }
+
+
+#pie #mas{margin:0; padding:0; width:100%; }
+/*#pie #mas #iconos ul{margin:0; padding:0; }
+#pie #mas #iconos ul li{margin:4x 5px 1px 5px; padding:5px; border-right:1px solid #CCCCCC; list-style-type:none; }    
+*/
+#pie #mas p{margin:0; padding:5px 5px 0 0; text-align:right; font-size:11px; border-top:5px solid #EFEFEF; }
+#pie #mas p a,
+#pie #mas p a:link,
+#pie #mas p a:hover, 
+#pie #mas p a:visited{font-size:11px; font-weight:normal;}
+#pie #mas p a:hover{font-weight:bold;}
+
+#pie #sonLinksPie div div ul li{}
+#pie #sonLinksPie div div ul li{padding:1px 1px; margin-bottom:5px; padding-left:22px; background-repeat:no-repeat; background-position:left;  }
+#pie #sonLinksPie div div ul li#lsc{background-image:url(/biblioteca/boletines2/images/list18x18.png); }
+#pie #sonLinksPie div div ul li#lcc{background-image:url(/biblioteca/boletines2/images/list_2_18x18.png);}
+#pie #sonLinksPie div div ul li#lot{background-image:url(/biblioteca/boletines2/images/libroazul18x18.png); }
+#pie #sonLinksPie div div ul li#rpj{background-image:url(/biblioteca/boletines2/images/libronaranja18x18.png); }
+#pie #sonLinksPie div div ul li#paginicio{background-image:url(/biblioteca/boletines2/images/inicio18x18.png); }
+#pie #sonLinksPie div div ul li#favoritos{background-image:url(/biblioteca/boletines2/images/favoritos18x18.png); }
+#pie #sonLinksPie div div ul li#mail{background-image:url(/biblioteca/boletines2/images/email_18x13.gif);}
+#pie #mas #iconos ul li a{line-height: 10px !important; color: #666666; font: 11px/1 arial,sans-serif; white-space: normal; text-decoration:none; }
+
+  
+ 

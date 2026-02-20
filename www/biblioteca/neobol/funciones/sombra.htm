@@ -1,0 +1,38 @@
+<!DOCTYPE html PUBLIC '-//W3C//DTD XHTML 1.0 Transitional//EN' 'http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd'>
+<html xmlns='http://www.w3.org/1999/xhtml'>
+<head>
+<style>
+p { color: #ffffff; padding: 5px; }
+.frame { position: relative; width: 300px; height: 500px; margin: 50px auto 50px auto; }
+.panel { position: absolute; width: 100%; height: 100%; background: #000000; filter:alpha(opacity=70); opacity:0.7; z-index: 1; }
+.shadow { position: absolute; top: 7px; left: 7px; width: 100%; height: 100%; background: #000000; filter:alpha(opacity=40); opacity:0.4; z-index: 0; }
+.content { position: relative; z-index: 2; }
+
+#basicTextShadow {background-color:white; }
+
+#basicTextShadow p {font-weight:bold;
+font-size:2em;
+line-height:92%;
+color:#05405E;
+text-shadow:2px 2px 0px #9B9B9B;
+zoom:1;
+filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color=#9B9B9B);
+}
+
+</style>
+<body>
+<div id="basicTextShadow"><p>TEXTO</p></div>
+<br />
+<div class='frame'>
+<div class='panel'></div>
+<div class='shadow'></div>
+<div class='content'>
+<p>Text</p>
+</div>
+</div>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,139 @@
+/* https://transfonter.org/ */
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-Medium.eot');
+	src: local('Minion Pro Medium'), local('MinionPro-Medium'),
+		url('hinted-MinionPro-Medium.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-Medium.woff2') format('woff2'),
+		url('hinted-MinionPro-Medium.woff') format('woff'),
+		url('hinted-MinionPro-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-Regular.eot');
+	src: local('Minion Pro Regular'), local('MinionPro-Regular'),
+		url('hinted-MinionPro-Regular.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-Regular.woff2') format('woff2'),
+		url('hinted-MinionPro-Regular.woff') format('woff'),
+		url('hinted-MinionPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-Bold.eot');
+    src: local('Minion Pro Bold'), local('MinionPro-Bold'),
+		url('hinted-MinionPro-Bold.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-Bold.woff2') format('woff2'),
+		url('hinted-MinionPro-Bold.woff') format('woff'),
+		url('hinted-MinionPro-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-BoldCnIt.eot');
+	src: local('Minion Pro Bold Condensed Italic'), local('MinionPro-BoldCnIt'),
+		url('hinted-MinionPro-BoldCnIt.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-BoldCnIt.woff2') format('woff2'),
+		url('hinted-MinionPro-BoldCnIt.woff') format('woff'),
+		url('hinted-MinionPro-BoldCnIt.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-BoldIt.eot');
+	src: local('Minion Pro Bold Italic'), local('MinionPro-BoldIt'),
+		url('hinted-MinionPro-BoldIt.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-BoldIt.woff2') format('woff2'),
+		url('hinted-MinionPro-BoldIt.woff') format('woff'),
+		url('hinted-MinionPro-BoldIt.ttf') format('truetype');	
+    font-weight: bold;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-Semibold.eot');
+	src: local('Minion Pro Semibold'), local('MinionPro-Semibold'),
+		url('hinted-MinionPro-Semibold.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-Semibold.woff2') format('woff2'),
+		url('hinted-MinionPro-Semibold.woff') format('woff'),
+		url('hinted-MinionPro-Semibold.ttf') format('truetype');	
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-It.eot');	
+    src: local('Minion Pro Italic'), local('MinionPro-It'),
+		url('hinted-MinionPro-It.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-It.woff2') format('woff2'),
+		url('hinted-MinionPro-It.woff') format('woff'),
+		url('hinted-MinionPro-It.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-BoldCn.eot');
+	src: local('Minion Pro Bold Condensed'), local('MinionPro-BoldCn'),
+		url('hinted-MinionPro-BoldCn.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-BoldCn.woff2') format('woff2'),
+		url('hinted-MinionPro-BoldCn.woff') format('woff'),
+		url('hinted-MinionPro-BoldCn.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-SemiboldIt.eot');
+    src: local('Minion Pro Semibold Italic'), local('MinionPro-SemiboldIt'),
+		url('hinted-MinionPro-SemiboldIt.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-SemiboldIt.woff2') format('woff2'),
+		url('hinted-MinionPro-SemiboldIt.woff') format('woff'),
+		url('hinted-MinionPro-SemiboldIt.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('hinted-MinionPro-MediumIt.eot');
+    src: local('Minion Pro Medium Italic'), local('MinionPro-MediumIt'),
+		url('hinted-MinionPro-MediumIt.eot?#iefix') format('embedded-opentype'),
+		url('hinted-MinionPro-MediumIt.woff2') format('woff2'),
+		url('hinted-MinionPro-MediumIt.woff') format('woff'),
+		url('hinted-MinionPro-MediumIt.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+
+
+
+/*
+@font-face {
+	font-family: 'Open Sans';
+	src: url('OpenSans-Bold.eot');
+	src: local('Open Sans Bold'), local('OpenSans-Bold'),
+		url('OpenSans-Bold.eot?#iefix') format('embedded-opentype'),
+		url('OpenSans-Bold.woff2') format('woff2'),
+		url('OpenSans-Bold.woff') format('woff'),
+		url('OpenSans-Bold.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+}
+
+*/

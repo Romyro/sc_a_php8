@@ -1,0 +1,122 @@
+#losSumarios #maneja_sumarios.topnav {
+	border-radius:5px;
+}
+
+#losSumarios #maneja_sumarios.topnav a:hover {
+  border-radius: 5px;
+  background-color: #DCE3F1;
+  color: #000000 !important;
+}
+
+#losSumarios .caja {	
+	/*margin: auto 1.5px auto 1px;*/
+	margin-top: -5px;
+	border: 1px solid #6182C2;
+	border-top: 0;
+	/*border-radius:11px 11px 10px 10px;
+	
+	-webkit-border-radius: 15px;
+	-webkit-border-bottom-right-radius: 10px;
+	-webkit-border-bottom-left-radius: 10px;
+	-moz-border-radius: 15px;
+	-moz-border-radius-bottomright: 10px;
+	-moz-border-radius-bottomleft: 10px;
+	border-radius: 15px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	padding: 0;*/
+}
+
+/*#losSumarios .caja .bottom_nav {
+	border-radius: 10px 10px 0px 0px;
+}
+*/
+#losSumarios .caja .bottom_nav {
+	background-color: transparent;
+}
+
+#losSumarios .caja .fichaS {
+	border-bottom: 1px dotted #456AB3;
+	padding:32px 16px 16px 32px;
+	margin-bottom:16px;
+	line-height:1.5;
+}
+
+#losSumarios .caja .fichaS .row .linea{
+	padding: 0.5em 0.5em 0.2em 0.5em;
+	text-align:justify;
+}
+
+#losSumarios .caja .fichaS .row .linea a{
+	color: #06F;
+	text-decoration: none;
+	cursor:pointer;
+	
+}
+
+#losSumarios .caja .fichaS .row .linea a:hover {
+	text-decoration: underline;
+}
+
+#losSumarios .caja .fichaS .row .linea a#menlace::before {
+
+}
+
+#losSumarios .caja .fichaS .row .materia{
+	text-align:right !important;
+}
+
+
+#losSumarios .fichaS .bottom_nav {
+	background-color: #FFF !important;
+	
+}
+
+#losSumarios .fichaS .bottom_nav a{color:#06F; }
+
+
+
+#datosS #abrecierra {
+	background-color: #BBD2E1;
+	padding: 5px 5px 8px 5px;
+	margin-top: -15px;
+	
+}
+
+
+#datosS #abrecierra #abrir {
+	display: none;
+}
+
+
+#datosS.caja_sum {
+	border : 1px solid #666666;
+	border-radius: 5px;
+	padding: 30px 5px;
+	/*width: 98%;*/
+	margin: 20px auto;
+}
+
+#datosS #Izq, #datosS #Der {
+	padding: 0 10px;
+}
+
+#datosS #lasVoces{
+	padding:10px 15px 20px 20px;
+	
+}
+
+#datosS #lasVoces .container{
+	margin-top: 8px;
+	margin-bottom: 4px;
+}
+
+#datosS #lasVoces .container a  i {
+	font-size:20px;
+}
+
+
+#datosS #lasVoces .container a.saca i { 
+	color: #F00; 
+}
+

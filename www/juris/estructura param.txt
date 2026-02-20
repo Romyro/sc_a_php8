@@ -1,0 +1,6 @@
+PARA EL SISTEMA DE BUSQUEDAS EN JURISPRUDENCIA SE UTILIZAN:
+-------------------------OJO NO BORRAR LOS PARAM--------------------
+PARAM1.IN --> PARAM1.CGI
+y se reasigna con el formato de salida del WWWi32 hacia:
+PARAM.IN  --> PARAM.CGI
+----------------------------------------------------------------------

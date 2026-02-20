@@ -1,0 +1,50 @@
+td, th {
+	word-wrap: break-word; /* si el contenido es largo (como texto o URLs), no causará desbordamiento y se ajustará dentro de la celda de la tabla. */
+}
+
+td input {
+  background-image:url(../images/searchicon.png);
+  background-position: 10px 10px;
+  background-repeat: no-repeat;
+  width: 100%;
+  font-size: 15px;
+  padding: 12px 20px 12px 40px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.contiene_tabla {	
+	width: 100%;
+    overflow: hidden; /* Oculta el contenido que sobrepase */
+}
+
+#myTable {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  table-layout: auto; /* Deja que las celdas de la tabla se ajusten automáticamente */
+}
+
+#myTable th, #myTable td {
+  text-align: left;
+  padding: 12px 5px 12px 10px;
+}
+
+#myTable td {
+	font-size:15px; 
+}
+#myTable tr {
+  border-bottom: 1px solid #ddd;
+}
+
+#myTable tr:hover {
+  background-color:#39F; 
+  color:#FFF; 
+  cursor:pointer; 
+}
+
+.tarea{ width:20%; }
+.descr{ width:25%; }
+.web{ width:55%; }

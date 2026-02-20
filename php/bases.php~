@@ -1,0 +1,140 @@
+<?php;
+$servidor="localhost";
+$servidor_local="localhost";
+$servidor_master="10.1.0.5";
+
+
+function basex($conec,$param)
+{
+
+global $servidor;
+global $servidor_local;
+global $servidor_master;
+
+if ($conec=="juris_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "jurisprudencia";
+	if ($param=="username") return "juris_carga";
+	if ($param=="password") return "juricargar632";}
+if ($conec=="juris_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "jurisprudencia";
+	if ($param=="username") return "juris_consulta";
+	if ($param=="password") return "juristate732";}
+if ($conec=="juris_user") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "jurisprudencia";
+	if ($param=="username") return "juris_user";
+	if ($param=="password") return "juristongo489";}
+if ($conec=="lista_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "listas";
+	if ($param=="username") return "lista_carga";
+	if ($param=="password") return "listereta271";}
+if ($conec=="lista_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "listas";
+	if ($param=="username") return "lista_consulta";
+	if ($param=="password") return "listaconx960";}
+if ($conec=="lista_user") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "listas";
+	if ($param=="username") return "lista_user";
+	if ($param=="password") return "listateta11";}
+if ($conec=="perit_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "peritos";
+	if ($param=="username") return "perit_carga";
+	if ($param=="password") return "peritaso391";}
+if ($conec=="perit_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "peritos";
+	if ($param=="username") return "perit_consulta";
+	if ($param=="password") return "peritico338";}
+if ($conec=="rda_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "rda";
+	if ($param=="username") return "rda_carga";
+	if ($param=="password") return "rdaadrcargon301";}
+if ($conec=="rda_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "rda";
+	if ($param=="username") return "rda_consulta";
+	if ($param=="password") return "rdaconsultan775";}
+if ($conec=="guia_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "guia";
+	if ($param=="username") return "guia_carga";
+	if ($param=="password") return "cargoguion319";}
+if ($conec=="guia_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "guia";
+	if ($param=="username") return "guia_consulta";
+	if ($param=="password") return "consultoguia917";}
+if ($conec=="rju_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "ProSecretaria";
+	if ($param=="username") return "rju_carga";
+	if ($param=="password") return "rjucargon413";}
+if ($conec=="rju_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "ProSecretaria";
+	if ($param=="username") return "rju_consulta";
+	if ($param=="password") return "rjuconsulton992";}
+if ($conec=="bibli_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "biblioteca";
+	if ($param=="username") return "bibli_carga";
+	if ($param=="password") return "bibloncar779";}
+if ($conec=="bibli_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "biblioteca";
+	if ($param=="username") return "rju_consulta";
+	if ($param=="password") return "bibleta301";}
+if ($conec=="deci_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "organismos";
+	if ($param=="username") return "deci_consulta";
+	if ($param=="password") return "decilogan329";}
+if ($conec=="docum_carga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "documental";
+	if ($param=="username") return "docum_carga";
+	if ($param=="password") return "doquita429";}
+if ($conec=="docum_consulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "documental";
+	if ($param=="username") return "docum_consulta";
+	if ($param=="password") return "dogui631";}
+
+if ($conec=="listas") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "listas";
+	if ($param=="username") return "liston";
+	if ($param=="password") return "liston555";}
+if ($conec=="periton") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "peritos";
+	if ($param=="username") return "periton";
+	if ($param=="password") return "periton555";}
+if ($conec=="rdaconsulta") {
+	if ($param=="hostname") return $servidor_local;
+	if ($param=="database") return "rda";
+	if ($param=="username") return "guest_rda";
+	if ($param=="password") return "RpoderDjudicialA";}
+if ($conec=="rdacarga") {
+	if ($param=="hostname") return $servidor_master;
+	if ($param=="database") return "rda";
+	if ($param=="username") return "admin";
+	if ($param=="password") return "idocumental";}
+return "desconocido";
+}
+
+
+function abrir($cnx) {
+	$conecct=mysql_connect(basex($cnx,"hostname"),basex($cnx,"username"),basex($cnx,"password"));
+	if ($conecct) {$sel=mysql_select_db(basex($cnx,"database"));}
+return $conecct;
+}
+
+?>

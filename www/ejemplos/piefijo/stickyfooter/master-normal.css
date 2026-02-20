@@ -1,0 +1,53 @@
+body,ul,ol,p,table,form,h1,h2,h3,h4,h5,h6 {
+	padding:0;
+	margin:0;
+}
+body {
+	height:100%;
+	font:.62em/150% verdana, arial, sans-serif;
+	text-align:center;
+}
+html {
+	
+}
+/*
+container y footer
+----------------------------------*/
+#container {
+	
+	background:red;
+	text-align:left;
+	width:60em;
+	margin:0 auto;
+}
+* html #container {
+	
+}
+#footer {
+	height:40px;
+	background:yellow;
+	width:60em;
+	margin:0 auto;
+}
+#main {
+	padding:1em 1em 40px 1em;
+	position:relative;
+	background:brown;
+}
+/*
+content
+----------------------------------*/
+#content {
+	background:white;
+	margin-right:20em;
+}
+/*
+sidebar
+----------------------------------*/
+#sidebar {
+	position:absolute;
+	top:1em;right:1em;
+	width:19em;
+	background:green;
+	min-height:10em;
+}

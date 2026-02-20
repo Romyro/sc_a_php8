@@ -1,0 +1,10 @@
+W:CLAVE 
+F:CLAVE 
+S:CLAVE 
+***
+usuario Completo                                  10 100 0 0
+Nombre Usuario                                    20 100 0 0
+Password                                          30 100 0 0
+Activo (s/n)                                      40 1 1 0
+Observaciones                                     50 100 0 0
+Matricula                                         60 100 0 0

@@ -1,0 +1,70 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>TinyAccordion JavaScript Accordion</title>
+<link rel="stylesheet" href="css/style.css" type="text/css" />
+</head>
+<body>
+<div id="options">
+	<a href="javascript:parentAccordion.pr(1)">Exand All</a> | <a href="javascript:parentAccordion.pr(-1)">Collapse All</a>
+</div>
+<ul class="acc" id="acc">
+	<li>
+		<h3>BOLETINES ESPECIALES</h3>
+		<div class="acc-section">
+			<div class="acc-content">
+				<ul class="acc" id="nested">
+					<li>
+						<h3>Año 2011</h3>
+						<div class="acc-section">
+							<div class="acc-content">
+								<ul>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/2011/adopcion_0305/adopcion.php" class="sidelink1" target="_blank">Adopci&oacute;n</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/2011/bioetica_2704/bioetica.php" class="sidelink1" target="_blank">Salud, Derecho y Bio&eacute;tica</a></li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li>
+						<h3>Año 2010</h3>
+						<div class="acc-section">
+							<div class="acc-content">
+								
+								<ul>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/02092010/laboral.php" class="sidelink1" target="_blank">Modificaciones a la L.C.T. y Ley de Jornada</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/23082010/familia.php" class="sidelink1" target="_blank" >Familia</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/23062010/sociedades.php" class="sidelink1" target="_blank" >Sociedades y Concursos</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/10062010/mediacion.php" class="sidelink1" target="_blank" >Mediaci&oacute;n y Obligaci&oacute;n</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/15032010/def_consumidor.php" class="sidelink1" target="_blank" >Defensa del Consumidor</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/15032010/laboral.php" class="sidelink1" target="_blank" >Laboral II</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/11032010/menores.php" class="sidelink1" target="_blank" >Menores v&iacute;ctimas de delitos</a
+									></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/02032010/concursos.php" class="sidelink1" target="_blank" >Concursos</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/01032010/laboral.php" class="sidelink1" target="_blank" >Laboral I</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/24022010/penal.php" class="sidelink1" target="_blank" >Penal II</a></li>
+									<li><a href="http://www.jus.mendoza.gov.ar/biblioteca/boletines/especiales/05022010/penal.php" class="sidelink1" target="_blank" >Penal I </a></li>					
+								</ul>
+							</div>
+						</div>
+					</li>
+				</ul>				
+			</div>
+		</div>
+	</li>	
+</ul>
+
+<script type="text/javascript" src="funciones/script.js"></script>
+
+<script type="text/javascript">
+
+var parentAccordion=new TINY.accordion.slider("parentAccordion");
+parentAccordion.init("acc","h3",0,0);
+
+var nestedAccordion=new TINY.accordion.slider("nestedAccordion");
+nestedAccordion.init("nested","h3",1,-1,"acc-selected");
+
+</script>
+
+</body>
+</html>

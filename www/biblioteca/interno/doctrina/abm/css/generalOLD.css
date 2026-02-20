@@ -1,0 +1,195 @@
+@charset "UTF-8";
+
+@media all
+{
+	
+	#esTitulo{
+		margin-left:1%;
+		padding: 6px; 		
+		/*AZUL */ background: #EEF6FF; color: #474A4D; border: 2px #405D80 solid;
+		/*VERDE	background: #efe; color: #040; border: 2px #484 solid;	*/	
+		/*AMARILLO background: #ffe; color: #440; border: 2px #884 solid;*/
+		/*ROJO background: #fee; color: #400; border: 2px #844 solid; */
+		/*GRIS background: #f8f8f8; color: #000; border:2px #333 solid; */		
+		/*margin-bottom: 1em;*/
+	}
+	
+	.dBotones{		
+		padding:10px 10px 1px 10px;
+		text-align:center;
+		border-top-width:1px;
+		border-top-color:#CCCCCC;
+		border-top-style:solid;
+	}
+	
+	#sonDatos, #esInventario, #esMensaje, #esEjemplar, #esTemario, #esAutor, #esEditorial, #losTemas, #esDuplicado, #esEliminable, #esBaja, #esEspera, #esConocido, #sonBajas {
+		margin:0 0 0 1%;
+		padding:1px 5px 10px 5px;
+		margin-bottom: 1em;				
+		/*AZUL*/ background: #EEF6FF; color: #474A4D; border: 2px #405D80 solid; 
+		/*VERDE background: #efe; color: #040; border: 2px #484 solid;	*/
+		/*AMARILLO background: #ffe; color: #440; border: 2px #884 solid;*/
+		/*ROJO background: #fee; color: #400; border: 2px #844 solid; */
+		/*GRIS background: #f8f8f8; color: #000; border:2px #333 solid; */
+	}
+	
+	#datosIni{
+		margin:0 0 0 1%;
+		padding:3px 2px;
+		/*margin-bottom: 1em;*/
+		text-align:right;
+		border-bottom:4px solid #888;
+		margin-bottom:10px;
+		/*AZUL */background: #EEF6FF; color: #474A4D; border-bottom:4px solid #888;
+		/*VERDE background: #efe; color: #040; border: 2px #484 solid;	*/
+		/*AMARILLO background: #ffe; color: #440; border: 2px #884 solid;*/
+		/*ROJO background: #fee; color: #400; border: 2px #844 solid; */
+		/*GRIS background: #f8f8f8; color: #000; border:2px #333 solid; */
+		/*GRIS SUAVE background-color:#FAFAFA; color:#333; */ 
+		
+	}
+	#datosIni label{color:#999;}
+	
+	.menor{font-size:80%; font-weight:normal;}
+	.mayor{font-size:140%; font-weight:bold; padding:5px 0 0 0;}
+	
+	.mayor a:link, .mayor a:visited,
+	.mayor a:hover, .mayor a:active{text-decoration:none; }
+	
+	.mayor a:hover, .mayor a:active{ 
+		color:#FF3300;
+		background-color:#F7F7F7;
+	}
+	
+	.mayor a:active{border:2px solid color:#CCCCCC;}
+	
+	.subcc{
+		padding-bottom:7px;		
+		text-align:center;
+	}
+	
+	.flotantes{ 
+		/*AZUL background: #EEF6FF; color: #474A4D; border: 2px #405D80 solid; */
+		/*VERDE	background: #efe; color: #040; border: 2px #484 solid;	*/
+		/*AMARILLO */background: #ffe; color: #440; border: 2px #884 solid;
+		/*ROJO background: #fee; color: #400; border: 2px #844 solid; */
+		/*GRIS background: #f8f8f8; color: #000; border:2px #333 solid; */
+		/*width:40%;
+		margin:0;*/
+		/*margin-left:35%;
+		/*margin-right:15%;*/
+		margin-bottom:1%;
+		padding:0.5%;
+		font-size:90%;
+		position:absolute;
+		left:35%;
+		right:20%;				
+	}
+	
+	.ventana1{
+		margin-bottom:10px;
+		border-bottom:1px solid #CCCCCC;
+		text-align:right;
+		font-weight:bold;
+	}	
+	
+	.mayu{text-transform:uppercase;}
+	.capi{text-transform:capitalize;}
+	/*
+	.ventana1 .rojo{font-weight:bold; color:#FF0000; font-size:101%;}
+	
+	.ventana2{
+		margin-top:10px;
+		border-top:1px solid #CCCCCC;
+		text-align:right;
+		font-weight:bold;
+	}	
+		
+	.ventana2 .oscuro{font-weight:bold; color:#000066; font-size:110%;}
+	
+	.elige{
+		padding:0 5px;
+	}
+	
+	*/
+	.subcr{
+		font-weight:bold;
+		font-size:90%;
+	}
+	.subcl input{
+		padding:1px;
+		margin:0.5px;
+		width:96%;
+	}
+	
+	.subcl select{
+		padding:1px;
+		margin:0.5px;
+		width:97%;
+	}
+	
+	.subcr input{padding:0; margin-left: -10px; width:90%; }
+	
+	.subcl textarea{
+		padding:1px;
+		margin:0px;
+		width:97.5%;
+		height:50px;
+		overflow:auto;
+	}
+	
+	#bBuscaInv{
+		padding:0 10px 10px 10px;
+		text-align:center;
+	}
+	
+	.boton{width:25%; }
+	
+	.centro{
+		text-align:center; 
+		padding:2px 0 5px 0;
+		margin:0px 0 7px 0;
+		/*border-top: 1px solid #000;*/
+		border-bottom:1px solid #000;
+		font-weight:bold;
+	}
+	
+	.dato, .datos, .elLink, datosRojo {padding:3px 0px 0px 3px;}
+	
+	.elLink{text-align:right; font-weight:bold;}
+	
+	.datos {
+		border:1px solid #999;
+		margin: 2% 1% 0.5% 1%;
+		padding:10px 0;
+		text-align:center;
+	}
+	
+	.datosRojo{color:#FF0000; }
+	
+	.eti, .baja {font-weight:bold;}
+	
+	.baja{color:#F00; }
+	
+	.registroB {border-bottom:1px solid #666; padding:10px;	}
+	
+	.registroB .dato, .registroB .dato .mayor,
+	.registroB .dato .eti, .registroB .dato label
+	{font-size:11px; padding:0; padding:1px 2px 1px 3px; margin:0; 
+	font-family:Arial, Helvetica, sans-serif; line-height:1em;}
+	
+
+	.registroB .datos {
+		padding:1px 2px 1px 6px;
+		border:none;
+		text-align:left;
+		font-size:11px;
+		margin:0;
+		font-family:Arial, Helvetica, sans-serif;
+		line-height:1em;
+		/*border:1px solid #999;
+		margin: 2% 1% 0.5% 1%;
+		padding:10px 0;
+		text-align:center;*/
+	}
+}

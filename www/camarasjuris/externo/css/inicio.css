@@ -1,0 +1,250 @@
+#esRespuesta {
+    border-top: 1px solid #006699;
+    padding-top: 1px;
+    display: none;
+}
+
+
+/** FORMULARIO **/
+
+.sonDatos{
+	border-radius: 5px;
+background-color: #f2f2f2;
+padding: 20px 25px;
+border: 1px solid #f1f1f1;
+}
+
+label, .eti{
+	font-weight: normal;
+	color: #2980b9;
+	color: #1972bd;
+	color: #939eb4;
+	/*font-size: 14px;*/
+	padding: 8px 5px 8px 0;
+	vertical-align: middle;
+	/*font-size:81.3%;
+	font-weight:bold;*/
+	
+}
+.eti{
+	display: inline-block;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+input[type="submit"], input[type="button"] {
+    /*background-color: #4CAF50;*/
+    color:#FFF;
+    padding: 7px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;	
+background: #4477a1;
+background: -webkit-gradient(linear, left top, left bottom, from(#81a8cb), to(#4477a1) );
+background: -moz-linear-gradient(-90deg, #81a8cb, #4477a1);
+filter:  progid:DXImageTransform.Microsoft.gradient(GradientType=0,startColorstr='#81a8cb', endColorstr='#4477a1');
+}
+
+input[type="submit"]:hover, input[type="button"]:hover {
+    background-color: #45a049;
+	background: #81a8cb !important;
+    background: -webkit-gradient(linear, left top, left bottom, from(#4477a1), to(#81a8cb) ) !important;
+    background: -moz-linear-gradient(-90deg, #4477a1, #81a8cb) !important;
+    filter:  progid:DXImageTransform.Microsoft.gradient(GradientType=0,startColorstr='#4477a1', endColorstr='#81a8cb') !important;
+}
+
+
+.boton{width:20%; margin-top:5px;  }
+
+
+
+.x{
+border: 1px solid #ccc;
+border-radius: 4px;
+resize: vertical;
+cursor: pointer;
+margin: 0 0 0 1px;
+background-color: transparent;
+text-align: center;
+color: #F00;
+padding: 8px 8px;
+box-shadow: 0 1px #F7F7F7;
+}
+
+.x:hover{background-color:#FFF; }
+
+/** Fin Formularios **/
+
+#navega1, #navega2{padding:10px 10px 10px 10px; background-color:#FAFAFA; }
+
+#botNav1, #botNav2, #botNeo1, #botNeo2, #info1, #info2 {padding:10px 10px; }
+
+#botNav1 a, #botNav2 a, #botNeo1 a, #botNeo2 a, .bt_inactivo{
+display:inline-table;
+text-align:center;
+padding:7px 10px;
+font-size:100%;
+border-radius:4px;
+margin:1px; 
+width:160px;
+text-decoration:none;
+background: #4477a1;
+background: -webkit-gradient(linear, left top, left bottom, from(#81a8cb), to(#4477a1) );
+background: -moz-linear-gradient(-90deg, #81a8cb, #4477a1);
+filter:  progid:DXImageTransform.Microsoft.gradient(GradientType=0,startColorstr='#81a8cb', endColorstr='#4477a1');
+}
+
+.bt_inactivo {color: #CCCCCC; }
+
+a.bt_activo, a.neoconsulta{color:#FFF; }
+
+
+
+a.bt_activo:hover, a.neoconsulta:hover{
+	background: #81a8cb !important;
+    background: -webkit-gradient(linear, left top, left bottom, from(#4477a1), to(#81a8cb) ) !important;
+    background: -moz-linear-gradient(-90deg, #4477a1, #81a8cb) !important;
+    filter:  progid:DXImageTransform.Microsoft.gradient(GradientType=0,startColorstr='#4477a1', endColorstr='#81a8cb') !important;
+}
+
+#sonFichas{padding:10px 20px; line-height:1.5; text-align:justify !important; line-height:1.5; }
+
+#sonFichas div eti, #sonFichas .lineaMas .eti{font-size:100% !important; display:inline !important; padding:3px 0 !important; }
+
+
+
+#sonFichas .lineaV {
+    font-weight:bold;
+    margin: 10px 0 5px 0;
+    text-align: justify;
+}
+
+#sonFichas .linea{padding-bottom:10px; }
+
+#sonFichas .expte{margin: 5px 0; font-size:93.8%; }
+
+#sonFichas .lineaMas{line-height:1.2 !important; font-size:87.5%;}
+
+#sonFichas .lineaLinks {
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+    border-bottom: 1px dotted #0A3355;
+    text-align: right;
+}
+
+#sonFichas .lineaLinks a{
+	background-color:#009688;
+	background-color:#5AB0AD;
+  	border: none;
+  	color: white;
+  	padding: 5px 5px 5px 10px;  	
+  	cursor: pointer;
+	text-decoration:none;
+	border-radius:4px;
+	width:140px;
+	display:inline-block;
+	text-align:left; 
+	font-size: 87.5%;
+}
+
+#sonFichas .lineaLinks a:hover{box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);}	
+
+#sonFichas .lineaLinks a .gris, 
+#sonFichas .lineaLinks a:hover .gris{cursor:not-allowed; opacity: 0.3; box-shadow:none !important; color:#FFF; }
+
+
+
+#sonFichas .lineaLinks a.nosel{background-color:#6E9C9A; }
+
+#sonElegidos {
+    border-top: 2px solid #7F9DB9;
+    display: none;
+    margin: 2% 0 1%;
+    padding: 0.5% 0.5% 0.5% 2%;
+}
+
+#sonElegidos #elige{padding:5px 5px 5px 0;}
+
+#sonElegidos #elige .item{font-size:81.3%; color:#939EB4; padding:1px 15px;}
+#sonElegidos #elige .item a i{color:#FF6A6A; }
+
+#finimprime {
+    text-align: right;
+    padding: 5px;
+    border-bottom: 2px solid #666666;
+    margin-bottom: 20px;
+}
+
+#finimprime a, #finimprime a:link, #finimprime a:visited, #finimprime a:focus, #finimprime a:hover {
+    color: #FF0000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#pantalla {
+    padding: 2px 10px;
+}
+#pantalla div.fiver {
+    color: #000000;
+    text-align: justify;
+    font-size: 100%;
+    font-weight: normal;
+    margin-bottom: 20px;
+    border-bottom: 1px dotted #000000;
+    padding: 1px 10px 10px 10px;
+}
+
+#pantalla div.fiver div.verV {
+    color: #000000;
+    font-size: 81.3%;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#pantalla div.fiver div.ver {
+    color: #000000;
+    font-size: 81.3%;
+    margin-bottom: 5px;
+}
+
+#pantalla div.fiver div.mas {
+    color: #000000;
+    font-size: 75%;
+}
+
+
+
+.resaltado{background-color:#BDE4FF; }
+
+.subraya{border-bottom:2px solid #CCC; }
+
+
+#espacioblanco{padding:30px 50px 230px 50px;}
+
+#sonElegidos .row a{float:left; padding:5px 15px; color:#2980B9; text-decoration:none; }
+#sonElegidos .row a:hover{text-decoration:underline; }
+#sonElegidos #elige .item a{float:none !important; }
+#sonElegidos #elige .item a{cursor:pointer; }
+.buttonload {
+  display:none;	
+  border: none; /* Remove borders */
+  color: #4679A2; 
+  padding: 12px 24px; /* Some padding */
+  font-size: 16px; /* Set a font-size */
+  background-color:transparent !important; 
+  font-weight:bold;
+}
+
+/* Add a right margin to each icon */
+#espacioblanco .buttonload i.fa {
+  margin-left: -12px;
+  margin-right: 8px;
+}
+
+

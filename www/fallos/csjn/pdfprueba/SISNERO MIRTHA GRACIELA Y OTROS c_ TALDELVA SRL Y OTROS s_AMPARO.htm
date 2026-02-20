@@ -1,0 +1,942 @@
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<script async="" src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/analytics.js"></script><script src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/jquery-1.js"></script>
+    <script type="text/javascript" src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/jquery-ui.js"></script>
+    <script src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/bootstrap.js"></script>
+	<script type="text/javascript" src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/pdfobject.js"></script>
+	<link rel="stylesheet" type="text/css" href="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/bootstrap.css"> 
+	<link href="http://sjconsulta.csjn.gov.ar/sjconsulta/images/favicon-sj.ico" rel="shortcut icon" type="image/x-icon"> 
+	<link rel="stylesheet" type="text/css" href="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/font-awesome.css">
+	<link rel="stylesheet" type="text/css" href="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/consultadefallos.css">
+	<link href="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/css.css" rel="stylesheet" type="text/css"> 
+	<title>SISNERO MIRTHA GRACIELA Y OTROS c/ TALDELVA SRL Y OTROS s/AMPARO</title>
+	
+	<script>
+	  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+	
+	  ga('create', 'UA-76367479-1', 'auto');
+	  ga('send', 'pageview');
+	</script>
+	<meta http-equiv="cache-control" content="max-age=0">
+	<meta http-equiv="cache-control" content="no-store">
+	<meta http-equiv="expires" content="-1">
+	<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+	<meta http-equiv="pragma" content="no-cache">
+</head>
+<body cz-shortcut-listen="true" class="">
+
+	<script type="text/javascript">
+	
+	var conCitas = true;
+	var conReferenciantes = true;
+	var conDictamenes = true;
+	var conDocumentos = false;
+	var conTomo = true;
+	var conAD = false;
+	var idDoc = 7113781;
+	var idADoc ='711378';//694532;
+	var analisisPublico ='S';
+	var idAnalisis;
+	var listarEnlacesAD = false;
+	var analisisDocumental;
+	var sumarios;
+	var htmlOtraInformacion = '';
+	
+	$(document).ready(function() {
+		var tomo = '';
+		var pagina = '';
+		tomo = '337';
+		pagina = '611';
+
+		
+
+		if(idADoc != ''){
+			if(analisisPublico != '' && analisisPublico !='N'){
+				buscaAd(idADoc);
+			}				
+			if(tomo != '' && pagina != ''){
+				var htmlCitarComo = 'Publicado en Fallos: '+tomo+':'+pagina;
+				$("#divPublicado").html(htmlCitarComo);
+				$("#divPublicadoBottom").html(htmlCitarComo);				
+			}else{
+				conTomo = false;				
+			}			
+			
+			
+		}
+		if(idADoc == '' || analisisPublico == '' || analisisPublico =='N'){
+			$.ajax({
+		        url: "/sjconsulta/documentos/getCitantes.html?idDocumento="+idDoc,//idADoc,
+		        type: 'GET',        
+		        success: rtaMuestraReferenciates,
+		        error: function (e) {
+		       	 alert('Error: ' + e);
+		        }
+			});	
+		}
+		$("#divSpinner").show();
+	});
+	
+	function respuestaAD(data){
+		analisisDocumental = data;
+		var htmlBotonAD = '';	
+		if(	data.stringVotosAnalisis != "" || data.stringMayoria != "" || data.stringVoto != "" || data.stringDisidencia != "" || data.stringDisidenciaParcial != ""){
+			htmlBotonAD += '<div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+			htmlBotonAD += '<a class="btn btn-link" title="VerVotos" onclick="muestraAd(' + idADoc + ',&quot;votos&quot;)"  data-toggle="modal"  data-target="#analisisDocumental"> Votos</a>';
+			htmlBotonAD += '</div></div>';
+		}
+		htmlOtraInformacion += '<div class="panel panel-default" id="linkAD" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+		htmlOtraInformacion += '<a class="btn btn-link" title="VerAD" onclick="muestraAd(' + idADoc + ',&quot;datos&quot;)"  data-toggle="modal"  data-target="#analisisDocumental"> Otra Informaci&oacute;n </a>';
+		htmlOtraInformacion += '</div></div>';
+		
+		htmlBotonAD += '</div>';	
+		
+		$("#divAnalisisDocumental").html(htmlBotonAD);
+		$("#divAnalisisDocumentalBottom").html(htmlBotonAD);
+		//$('#panelADoc').collapse();
+		conAD = true;	
+		$.ajax({
+			url: "/sjconsulta/sumarios/getSumariosAnalisis.html?idAnalisis="+idADoc,
+	        type: 'GET',        
+	        success: listarSumariosADLinks,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+	    });
+	}
+	
+	function listarSumariosADLinks(data){
+		sumarios = data;		
+		if(data  && data.length > 0){
+			var htmlBotonAD = '<div class="panel panel-default"  style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+			htmlBotonAD += '<a class="btn btn-link" title="VerSumario" onclick="muestraAd(' + idADoc + ',&quot;sumarios&quot;)"  data-toggle="modal"  data-target="#analisisDocumental"> Sumarios</a>';
+			htmlBotonAD += '</div></div>';
+			$("#divAnalisisDocumental").append(htmlBotonAD);			
+			$("#divAnalisisDocumentalBottom").append(htmlBotonAD);
+		}
+		$.ajax({
+	        url: "/sjconsulta/fallos/getSintesisAnalisis.html?idAnalisis="+idADoc,
+	        type: 'GET',        
+	        success: rtaMuestraSintesis,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	    	}
+	    });	
+	}
+	
+	function checkHideMenu(){
+		if(!conReferenciantes){
+			if(!conCitas){
+				if(!conDictamenes){
+					if(!conTomo){
+						if(!conAD){
+							ocultarMenu();
+						}
+					}
+				}
+			}			
+		}
+	}
+	
+	function rtaMuestraDictamenes(data){	
+		var htmlDictamenes = "";		
+		if(data && data.length > 0){	
+			conDocumentos = true;
+			htmlDictamenes = '<div id="acordeonDictamenes" class="panel-group" role="tablist" aria-multiselectable="true">'
+				+'<div class="panel panel-default">'
+				+'<div class="panel-heading" role="tab" aria-expanded="true" id="tituloDictamenes" style="padding: 0px; background-color:white;">'
+					+'<a data-toggle="collapse" data-parent="#acordeonDictamenes" href="#panelDictamenes" aria-expanded="true" aria-controls="panelDictamenes" onclick="habilitaDictamenes()">'
+						+'<h4 class="panel-title" style="padding: 10px;">&nbsp;Dictamen: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4>'
+					+'</a>'
+				+'</div>'
+				+'<div id="panelDictamenes" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="tituloCitados" style="padding: 5px;">';	
+			for(var i = 0; i < data.length; i++){
+				htmlDictamenes += '<div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+				htmlDictamenes += 	'<a class = "btn btn-link" onclick="return VerDict('+data[i].codigo+',&quot;'+data[i].analisisDocumental.expediente.caratula+'&quot;)">'+data[i].fechaString+' '+data[i].tipoDocumento.valor+'</a>';
+				htmlDictamenes += '</div></div>';
+			}			
+			htmlDictamenes += '</div></div></div></div>';		
+			$("#divAnalisisDocumental").append(htmlDictamenes);			
+			$("#divAnalisisDocumentalBottom").append(htmlDictamenes);
+			$('#panelDictamenes').collapse();
+		}
+		$.ajax({
+	        url: "/sjconsulta/documentos/getCitantes.html?idDocumento="+idDoc,//idADoc,
+	        type: 'GET',        
+	        success: rtaMuestraReferenciates,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+		});	
+		VerEnlaces(idADoc);
+		return;
+	}
+	
+	function rtaMuestraSintesis(data){	
+		var htmlSintesis = "";		
+		if(data && data.length > 0){	
+			conDocumentos = true;
+			htmlSintesis = ''
+			for(var i = 0; i < data.length; i++){
+				htmlSintesis += '<div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+				htmlSintesis += 	'<a class = "btn btn-link" onclick="return VerSintesis('+data[i].codigo+',&quot;'+data[i].analisisDocumental.expediente.caratula+'&quot;)">'+jsUcfirst(data[i].tipoDocumento.valor)+'</a>';
+				htmlSintesis += '</div></div>';
+			}
+		}	
+		$("#divAnalisisDocumental").append(htmlSintesis);			
+		$("#divAnalisisDocumentalBottom").append(htmlSintesis);
+		$.ajax({
+	        url: "/sjconsulta/fallos/getDictamenesAnalisis.html?idAnalisis="+idADoc,
+	        type: 'GET',        
+	        success: rtaMuestraDictamenes,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	    	}
+	    });	
+		return;
+	}
+	
+	function rtaMuestraCitas(data){
+		if(data && data.length > 0){
+			var	htmlContenidoReferidos = '<div id="acordeonCitados" class="panel-group" role="tablist" aria-multiselectable="true">'
+				+'<div class="panel panel-default">'
+				+'<div class="panel-heading" role="tab" aria-expanded="true" id="tituloCitados" style="padding: 0px; background-color:white;">'
+					+'<a data-toggle="collapse" data-parent="#acordeonCitados" href="#panelCitados" aria-expanded="true" aria-controls="panelCitados" onclick="habilitaCitados()">'
+						+'<h4 class="panel-title" style="padding: 10px;">&nbsp;Este fallo cita a: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4>'
+					+'</a>'
+				+'</div>'
+				+'<div id="panelCitados" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="tituloCitados" style="padding: 5px;">';
+			for (var i = 0; i < data.length; i++) {					
+				htmlContenidoReferidos += '<div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+				var str = data[i].alias;
+				var deskLink = str.replace("#", "</br>");
+				htmlContenidoReferidos += 	'<a class="btn btn-link" style="padding-left: 2px; text-align: left;" href="/sjconsulta'+data[i].link+'" target="_blank" onclick="registra(&quot;cita&quot;)" >'+deskLink+'</a>';
+				htmlContenidoReferidos += '</div></div>';
+			}			
+			htmlContenidoReferidos += '</div></div></div></div>';
+			$("#divAnalisisDocumental").append(htmlContenidoReferidos);
+			$("#divAnalisisDocumentalBottom").append(htmlContenidoReferidos);
+			$('#panelCitados').collapse();
+		}else{
+			conCitas = false;
+			checkHideMenu();			
+		}
+		if(htmlOtraInformacion != ''){
+			$("#divAnalisisDocumental").append(htmlOtraInformacion);
+			$("#divAnalisisDocumentalBottom").append(htmlOtraInformacion);
+		}
+		$("#divSpinner").hide();
+	}
+	
+	function rtaMuestraReferenciates(data){
+		if(data){
+			var	htmlContenidoReferidos = '<div id="acordeonReferenciantes" class="panel-group" role="tablist" aria-multiselectable="true">'
+				+'<div class="panel panel-default">'
+				+'<div class="panel-heading" role="tab" aria-expanded="true" id="tituloReferenciantes" style="padding: 0px; background-color:white;">'
+					+'<a data-toggle="collapse" data-parent="#acordeonReferenciantes" href="#panelReferenciantes" aria-expanded="true" aria-controls="panelReferenciantes" onclick="habilitaReferenciantes()">'
+						+'<h4 class="panel-title" style="padding: 10px;">&nbsp;Citan este fallo: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4>'
+					+'</a>'
+				+'</div>'
+				+'<div id="panelReferenciantes" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="tituloReferenciantes" style="padding: 5px;">';
+							
+			htmlContenidoReferidos += data;
+					
+			htmlContenidoReferidos += '</div></div></div></div>';
+			$("#divAnalisisDocumental").append(htmlContenidoReferidos);
+			$("#divAnalisisDocumentalBottom").append(htmlContenidoReferidos);
+			$('#panelReferenciantes').collapse();
+		}else{
+			conReferenciantes = false;
+			checkHideMenu();
+		}
+		$.ajax({
+	        url: "/sjconsulta/documentos/getCitas.html?idDocumento="+idDoc,
+	        type: 'GET',        
+	        success: rtaMuestraCitas,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+	    });
+	}
+	
+	function VerEnlaces(idAnalisis){
+		$.ajax({
+	        url: "/sjconsulta/enlaces/getEnlacesAnalisis.html?idAnalisis="+idADoc,
+	        type: 'GET',        
+	        success: showEnlacesAnalisis,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+	    });
+	    return false;
+	}
+	
+	function showEnlacesAnalisis(data){
+		var htmlEnlaces = "";
+		if (data && data.length > 0) {
+			htmlEnlaces = '';
+			if(!($( "#panelDictamenes" ).length > 0)){
+				htmlAcordeonEnlaces = '<div id="acordeonDictamenes" class="panel-group" role="tablist" aria-multiselectable="true">'
+					+'<div class="panel panel-default">'
+					+'<div class="panel-heading" role="tab" aria-expanded="true" id="tituloDictamenes" style="padding: 0px">'
+						+'<a data-toggle="collapse" data-parent="#acordeonDictamenes" href="#panelDictamenes" aria-expanded="true" aria-controls="panelDictamenes" onclick="habilitaDictamenes()">'
+							+'<h4 class="panel-title" style="padding: 10px;"> Dictamen: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4>'
+						+'</a>'
+					+'</div>'
+					+'<div id="panelDictamenes" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="tituloCitados" style="padding: 5px;">';	
+				$("#divDictamenes").html(htmlAcordeonEnlaces);
+				$("#divDictamenesBottom").html(htmlAcordeonEnlaces);
+				$('#panelDictamenes').collapse();
+			}
+			var idAnalisis = data[0].idAnalisis;
+			for (var i = 0; i < data.length; i++) {
+				var desc= data[i].descripcion;
+				//var shortText = jQuery.trim(desc).substring(0, 25).split(" ").slice(0, -1).join(" ") + "...";
+				var shortText = jQuery.trim(desc).substring(0, 26);
+				htmlEnlaces += '<div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;">';
+				htmlEnlaces += 	'<a class="btn btn-link" style="padding-left: 0px;" href='+data[i].enlace+' target="_blank" >'+shortText+'</a>';			
+				htmlEnlaces += '</div></div>';
+			}
+			$( "#panelDictamenes" ).append(htmlEnlaces);
+		}else{
+			if(!conDocumentos){
+				conDictamenes = false;
+				checkHideMenu();
+			}
+		} 		
+		return;	
+	}
+	
+	function habilitaAD(){
+		if ($('#panelReferenciantes').length){
+			$('#panelReferenciantes').collapse('hide');
+		}
+		if ($('#panelCitados').length){
+			$('#panelCitados').collapse('hide');
+		}
+		if ($('#panelDictamenes').length){
+			$('#panelDictamenes').collapse('hide');
+		}
+		if ($('#panelSintesis').length){
+			$('#panelSintesis').collapse('hide');
+		}
+		return;
+	}
+	
+	function habilitaDictamenes(){
+		if ($('#panelReferenciantes').length){
+			$('#panelReferenciantes').collapse('hide');
+		}
+		if ($('#panelCitados').length){
+			$('#panelCitados').collapse('hide');
+		}
+		if ($('#panelADoc').length){
+			$('#panelADoc').collapse('hide');
+		}
+		if ($('#panelSintesis').length){
+			$('#panelSintesis').collapse('hide');
+		}
+		return;
+	}
+	
+	function habilitaSintesis(){
+		if ($('#panelReferenciantes').length){
+			$('#panelReferenciantes').collapse('hide');
+		}
+		if ($('#panelCitados').length){
+			$('#panelCitados').collapse('hide');
+		}
+		if ($('#panelADoc').length){
+			$('#panelADoc').collapse('hide');
+		}
+		if ($('#panelDictamenes').length){
+			$('#panelDictamenes').collapse('hide');
+		}
+		return;
+	}
+	
+	function habilitaCitados(){
+		if ($('#panelReferenciantes').length){
+			$('#panelReferenciantes').collapse('hide');
+		}
+		if ($('#panelDictamenes').length){
+			$('#panelDictamenes').collapse('hide');
+		}
+		if ($('#panelADoc').length){
+			$('#panelADoc').collapse('hide');
+		}
+		if ($('#panelSintesis').length){
+			$('#panelSintesis').collapse('hide');
+		}
+		return;
+	}
+	
+	function habilitaReferenciantes(){
+		if ($('#panelCitados').length){
+			$('#panelCitados').collapse('hide');
+		}
+		if ($('#panelDictamenes').length){
+			$('#panelDictamenes').collapse('hide');
+		}
+		if ($('#panelADoc').length){
+			$('#panelADoc').collapse('hide');
+		}
+		if ($('#panelSintesis').length){
+			$('#panelSintesis').collapse('hide');
+		}
+		return;
+	}
+	
+	function ocultarMenu(){
+		$('#divInfo').removeClass();
+		$('#divInfo').hide();		
+		//$('#botonShow').show();
+		$('#botonShow').css( "display", "block")
+		$('#pdfObj').removeClass();
+		$('#pdfObj').addClass('col-xs-11');
+		//$('#pdfObj').addClass('col-xs-offset-1');
+		
+		return;
+	}
+	
+	function mostrarMenu(){
+		$('#divInfo').addClass('visible-md-block');
+		$('#divInfo').addClass('visible-lg-block');
+		$('#divInfo').addClass('col-md-3');
+		$('#divInfo').show();
+		$('#pdfObj').removeClass();
+		$('#pdfObj').addClass('col-md-9');
+		$('#botonShow').hide();
+		return;
+	}
+	
+	function VerDict(idDocumento, nombre){
+		//closePopupIfOpen('Dictamen');
+		ga('send', {
+			  hitType: 'event',
+			  eventCategory: 'DocumentosEmb',
+			  eventAction: 'Ver',
+			  eventLabel: 'Dictamen'
+		});
+		link = "/sjconsulta/documentos/verDocumentoById.html?idDocumento="+idDocumento+"&cache="+ new Date().getTime();    
+	    var w = window.open(link, nombre.substring(0, 20)+' '+idDocumento);
+		w.focus();
+		return false;
+	}
+	
+	function VerSintesis(idDocumento, nombre){
+		//closePopupIfOpen('Dictamen');
+		ga('send', {
+			  hitType: 'event',
+			  eventCategory: 'DocumentosEmb',
+			  eventAction: 'Ver',
+			  eventLabel: 'Sintesis'
+		});
+		link = "/sjconsulta/documentos/verDocumentoById.html?idDocumento="+idDocumento+"&cache="+ new Date().getTime();    
+	    var w = window.open(link, nombre.substring(0, 20)+' '+idDocumento);
+		w.focus();
+		return false;
+	}
+	
+	function closePopupIfOpen(popupName){
+		  if(typeof(window[popupName]) != 'undefined' && !window[popupName].closed){
+		    window[popupName].close();
+		  }
+		}
+	
+	function muestraAd(idAnalisis, seccion) {
+		$("#contenidoAnalisis").html('<div style="text-align:center;"><img id="img-spinner" src="/sjconsulta/images/ajax-loader.gif" alt="Cargando"/>Cargando</div>');
+		rtaMuestraADvisorDocumento(analisisDocumental, seccion);	   
+	    return;
+	}
+	
+	function registra(label){
+		ga('send', {
+			  hitType: 'event',
+			  eventCategory: 'DocumentosEmb',
+			  eventAction: 'Ver',
+			  eventLabel: label
+		});
+		return;
+	}
+
+	function buscaAd(idAnalisis) {		
+		$.ajax({
+	        url: "/sjconsulta/fallos/abrirAnalisis.html?idAnalisis="+idAnalisis,
+	        type: 'GET',        
+	        success: respuestaAD,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+	    });
+	    return;
+	}
+	
+	
+	function jsUcfirst(string) 
+	{
+	    return string.charAt(0).toUpperCase() + string.slice(1).toLowerCase();
+	}
+/* 	String.prototype.trunc = String.prototype.trunc ||
+    function(n){
+        return (this.length > n) ? this.substr(0,n-1)+'&hellip;' : this;
+    }; */
+	
+	</script>
+<!-- 	 -->
+	<div class="row" style="height: 100%; overflow: auto;background-color: #F0F0F0;">		
+			
+			 
+			<div style="display: none; background-color: #F0F0F0; min-height:100%; padding-right: 0px;" id="botonShow" class="col-xs-1">
+				<div class="miniSubtitulo" style="margin: 10px;">
+				<a class="btn btn-default" onclick="mostrarMenu();">
+					<i class="fa fa-chevron-right" aria-hidden="true"></i>
+				</a>
+				</div>
+			</div>
+			<div class="visible-md-block visible-lg-block col-md-3 " id="divInfo" style="background-color: #F0F0F0;min-height:100%; padding-right: 0px;">
+			<div id="subtitulo" class="row" style="margin: 10px;">
+			<div class="col-xs-10 col-lg-10">
+				Análisis Documental: 
+			</div>
+			<div class="col-xs-2 col-lg-1" style="padding-left: 0px;">
+				<a class="btn btn-default" onclick="ocultarMenu();">
+					 <i class="fa fa-chevron-left" aria-hidden="true"></i>
+				</a>
+			</div>
+			</div>
+			
+			<div class="col-xs-12" id="divPublicado" style="padding: 10px;text-align: center; color:  #444444">Publicado en Fallos: 337:611</div>
+			<div class="col-xs-12" id="divAnalisisDocumental" style="padding: 10px;"><div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;"><a class="btn btn-link" title="VerVotos" onclick='muestraAd(711378,"votos")' data-toggle="modal" data-target="#analisisDocumental"> Votos</a></div></div><div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;"><a class="btn btn-link" title="VerSumario" onclick='muestraAd(711378,"sumarios")' data-toggle="modal" data-target="#analisisDocumental"> Sumarios</a></div></div><div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;"><a class="btn btn-link" onclick='return VerSintesis(7113785,"SISNERO MIRTHA GRACIELA Y OTROS c/ TALDELVA SRL Y OTROS s/AMPARO")'>Reseña</a></div></div><div id="acordeonDictamenes" class="panel-group" role="tablist" aria-multiselectable="true"><div class="panel panel-default"><div class="panel-heading" role="tab" aria-expanded="true" id="tituloDictamenes" style="padding: 0px; background-color:white;"><a data-toggle="collapse" data-parent="#acordeonDictamenes" href="#panelDictamenes" aria-expanded="false" aria-controls="panelDictamenes" onclick="habilitaDictamenes()" class="collapsed"><h4 class="panel-title" style="padding: 10px;">&nbsp;Dictamen: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4></a></div><div id="panelDictamenes" class="panel-collapse collapse" role="tabpanel" aria-labelledby="tituloCitados" style="padding: 5px; height: 10px;" aria-expanded="false"><div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px;"><a class="btn btn-link" onclick='return VerDict(7113784,"SISNERO MIRTHA GRACIELA Y OTROS c/ TALDELVA SRL Y OTROS s/AMPARO")'>24/06/2013 DICTAMEN MPF</a></div></div></div></div></div><div id="acordeonReferenciantes" class="panel-group" role="tablist" aria-multiselectable="true"><div class="panel panel-default"><div class="panel-heading" role="tab" aria-expanded="true" id="tituloReferenciantes" style="padding: 0px; background-color:white;"><a data-toggle="collapse" data-parent="#acordeonReferenciantes" href="#panelReferenciantes" aria-expanded="true" aria-controls="panelReferenciantes" onclick="habilitaReferenciantes()" class=""><h4 class="panel-title" style="padding: 10px;">&nbsp;Citan este fallo: <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4></a></div><div id="panelReferenciantes" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="tituloReferenciantes" style="padding: 5px;" aria-expanded="true"><div id="acordeonReferenciantesAnio2017" class="panel-group" role="tablist" aria-multiselectable="true" style="margin-bottom:5px;"><div class="panel panel-default"><div class="panel-heading" role="tab" aria-expanded="true" id="tituloReferenciantesAnio2017" style="padding: 0px"><a data-toggle="collapse" data-parent="#acordeonReferenciantesAnio2017" href="#panelReferenciantesAnio2017" aria-expanded="false" aria-controls="panelReferenciantesAnio2017"><h4 class="panel-title" style="padding: 10px;">2017&nbsp;&nbsp;<span style="vertical-align: middle; margin-top: -0.4em;" id="cantidadCitasDelAnio" class="badge">1</span> <span class="glyphicon glyphicon-chevron-down" aria-hidden="true" style="float: right;"></span></h4></a></div><div id="panelReferenciantesAnio2017" class="panel-collapse collapse" role="tabpanel" aria-labelledby="tituloReferenciantesAnio2017" style="padding: 5px;"><div class="panel panel-default" style="padding: 2px;"><div class="panel-body" style="padding: 1px; color:#333"><a class="btn btn-link" style="word-wrap: break-word; padding-left: 0px;" target="_lang" href="http://sjconsulta.csjn.gov.ar/sjconsulta/documentos/getDocumentosExterno.html?idAnalisis=742359" onclick='registra("citantes")'>Fallos: 340:1795</a></div></div></div></div></div></div></div></div><div class="panel panel-default" id="linkAD" style="padding: 2px;"><div class="panel-body" style="padding: 1px;"><a class="btn btn-link" title="VerAD" onclick='muestraAd(711378,"datos")' data-toggle="modal" data-target="#analisisDocumental"> Otra Información </a></div></div></div>			
+			<div class=" col-xs-12" id="divSpinner" style="padding: 10px; display: none;">
+				<div class="panel panel-default" style="text-align:center;"><img id="img-spinner" src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/ajax-loader.gif" alt="Cargando">Cargando</div>
+			</div>
+			</div> 
+			
+		
+		<div class="col-md-9" id="pdfObj" style="padding-left: 0px;">
+		 	<object data="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/verDocumentoById.pdf" type="application/pdf" height="100%" width="100%">
+			<param name="src" value="https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=7113781">
+			<a href="https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoById.html?idDocumento=7113781"></a></object> 
+		<!--	 
+			  <iframe style="display: block; width: 100%; height: 100%" src='https://sjconsulta.csjn.gov.ar/sjconsulta/pdf/web/viewer.html?file=%2Fsjconsulta%2Fdocumentos%2FverDocumentoById.html%3FidDocumento%3D7113781&cache=1521641182026'></iframe> 
+		-->
+		</div>
+	</div>
+		<div class="hidden-md hidden-lg">
+			<div id="subtitulo" class="col-xs-12">
+				Referencias: 
+			</div>
+			<div class=" col-xs-12" id="divPublicadoBottom" style="padding: 10px; color:  #444444">Publicado en Fallos: 337:611</div>
+			<div class=" col-xs-12" id="divAnalisisBottom" style="padding: 10px;">
+				
+			</div>			
+		</div>
+		
+	
+<script type="text/javascript">
+//var listarEnlaces = true;
+var mostrarDatos = true;
+var mostrarSumarios = true;
+var mostrarVotos = true;
+
+
+function rtaMuestraADvisorDocumento(data, seccion){
+	ga('send', {
+		  hitType: 'event',
+		  eventCategory: 'Analisis Documental',
+		  eventAction: 'Ver',
+		  eventLabel: 'AD VISOR DOCUMENTO'
+	});	
+	listarEnlacesAD = false;
+	if(seccion == 'votos'){
+		mostrarDatos = false;
+		mostrarSumarios = false;
+		mostrarVotos = true;
+	}
+	if(seccion == 'sumarios'){
+		mostrarDatos = false;
+		mostrarSumarios = true;
+		mostrarVotos = false;
+	}
+	if(seccion == 'datos'){
+		mostrarDatos = true;
+		mostrarSumarios = false;
+		mostrarVotos = false;
+	}
+	rtaMuestraAd(data);
+	return;
+}
+
+function rtaMuestraAd(data){
+	ga('send', {
+		  hitType: 'event',
+		  eventCategory: 'Analisis Documental',
+		  eventAction: 'Ver',
+		  eventLabel: 'AD Fallos'
+	});	
+	
+	idAnalisis = data.id;
+	identificacionExpediente = data.recursoExpediente.identificacionExpediente;
+	
+	var htmlContenidoAnalisis = '';
+	
+	if(mostrarDatos){
+		
+	htmlContenidoAnalisis += '<div class="row" id="rowIdExpediente"><div class="col-sm-4"><div class="blackLine"></div></div>';
+	htmlContenidoAnalisis += '<div class="col-sm-8"><div class="blackLine"></div></div></div>';
+	htmlContenidoAnalisis += '<div class="row" ><div class="col-sm-4 expediente">'+identificacionExpediente+'</div>';
+	htmlContenidoAnalisis += '<div class="col-sm-8">'+data.expediente.caratula+'</div></div>';
+
+	htmlContenidoAnalisis += '<div class="row"><div class="col-sm-6"><div class="blackLine"></div></div>';
+	htmlContenidoAnalisis += '<div class="col-sm-6"><div class="blackLine"></div></div></div>';
+	htmlContenidoAnalisis += '<div class="row"><div class="col-sm-6">'+data.reciboEntrada.secretaria.descripcion+'</div>';
+	if(data.competencia){
+		htmlContenidoAnalisis += '<div class="col-sm-6">'+data.competencia.valor+'</div>';
+	}
+	htmlContenidoAnalisis += '</div>';
+	
+	var classReglon = 'col-xs-12';
+	if(data.tipoRecurso && data.formulas.length > 0){
+		classReglon = 'col-sm-6';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-sm-6"><div class="blackLine"></div></div>';
+		htmlContenidoAnalisis += '<div class="col-sm-6"><div class="blackLine"></div></div></div>';	
+		htmlContenidoAnalisis += '<div class="row">';
+	}else{
+		if(data.tipoRecurso || data.formulas.length > 0){
+			classReglon = 'col-xs-12';
+			htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+			htmlContenidoAnalisis += '<div class="row">';
+		}
+	}
+	if(data.tipoRecurso){
+		htmlContenidoAnalisis += '<div class="'+classReglon+'">'+data.tipoRecurso.valor+'</div>';
+	}
+	if(data.formulas.length > 0){
+		htmlContenidoAnalisis += '<div class="'+classReglon+'"><table width="90%">';
+		for(var i = 0; i < data.formulas.length; i++){
+			htmlContenidoAnalisis +='<tr><td>'+data.formulas[i].tipoFormula.valor+'</td></tr>';	 
+		}
+		htmlContenidoAnalisis +='</table></div>';
+	}
+	if(data.tipoRecurso || data.formulas.length > 0){
+		htmlContenidoAnalisis += '</div>';
+	}
+	
+	var tieneChecks = data.inicializacion == "S" || data.amicue_curie == "S" ||data.audPublica == "S" || data.articulo16Ley48 == "S";
+	if(data.sentidoPronunciamiento != null && tieneChecks){
+		classReglon = 'col-sm-6';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-sm-6"><div class="blackLine"></div></div>';
+		htmlContenidoAnalisis += '<div class="col-sm-6"><div class="blackLine"></div></div></div>';	
+		htmlContenidoAnalisis += '<div class="row">';
+	}else{
+		if(data.sentidoPronunciamiento != null || tieneChecks){
+			classReglon = 'col-xs-12';
+			htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+			htmlContenidoAnalisis += '<div class="row">';
+		}
+	}
+	if(data.sentidoPronunciamiento != null){
+		htmlContenidoAnalisis += '<div class="'+classReglon+'">'+data.sentidoPronunciamiento.valor+'</div>';
+	}
+	if(tieneChecks){
+		htmlContenidoAnalisis += '<div class="'+classReglon+'">';	
+		var contenidoChecks = (data.inicializacion == "S"?" Iniciales -":"");
+		contenidoChecks += (data.amicue_curie == "S"?" Amicus Curiae -":"");
+		contenidoChecks += (data.audPublica == "S"?" Audiencia P&uacute;blica -":"");
+		contenidoChecks += (data.articulo16Ley48 == "S"?"Art. 16 Ley 48 -":"");		
+		contenidoChecks = contenidoChecks.slice(0, -1);
+		htmlContenidoAnalisis += contenidoChecks+'</div>';	
+	}
+	if(data.sentidoPronunciamiento != null || tieneChecks){
+		htmlContenidoAnalisis += '</div>';
+	}
+	
+	
+	/* if(data.materia){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">'+data.materia.valor+'</div></div>';
+	} */
+	
+	/*var tribunal = "";
+	if(data.tribunalProcedencia){
+		tribunal = data.tribunalProcedencia.descripcion+"   ";
+	}
+	if(data.tribunalProcedenciaHijo){
+		tribunal += data.tribunalProcedenciaHijo.descripcion;
+	}
+	if(tribunal != ""){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">'+tribunal+'</div></div>';
+	}
+	
+	 if(data.tipoAccion){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-sm-3"><b>Tipo de Acci&oacute;n<b></div><div class="col-sm-9">'+data.tipoAccion.valor+'</div></div>';
+		htmlContenidoAnalisis += '<div class="blackLine"></div>';
+	} */
+	if(data.cuestionesFederales.length > 0){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">';
+		var htmlCuestiones = '';
+		for(var i = 0; i < data.cuestionesFederales.length; i++){
+			htmlCuestiones +=' '+data.cuestionesFederales[i].tipoCuestionFederal.valor+' -';	 
+		}
+		htmlContenidoAnalisis += htmlCuestiones.slice(0, -1);
+		htmlContenidoAnalisis +='</div></div>';
+		
+	}
+	
+	}//fin mostrarDatos
+	
+	if(mostrarVotos){
+		
+	if(data.stringVotosAnalisis != ""){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">'+data.stringVotosAnalisis+'</div></div>';
+	}else{
+		var tieneVotos =  data.stringMayoria != "" || data.stringVoto != "" || data.stringDisidencia != "" || data.stringDisidenciaParcial != "";
+		if(tieneVotos){
+			htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+			htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">';
+		}	
+		if(data.stringMayoria != ""){
+			htmlContenidoAnalisis += ' '+data.stringMayoria+' (Mayoria) -';
+		}
+		if(data.stringVoto != ""){
+			htmlContenidoAnalisis += ' '+data.stringVoto+' (Voto) -';
+		}
+		if(data.stringDisidencia != ""){
+			htmlContenidoAnalisis += ' '+data.stringDisidencia+' (Disidencia) -';
+		}
+		if(data.stringDisidenciaParcial != ""){
+			htmlContenidoAnalisis += ' '+data.stringDisidenciaParcial+' (Disidencia Parcial) -';
+		}
+		if(tieneVotos){
+			htmlContenidoAnalisis = htmlContenidoAnalisis.slice(0, -1);
+			htmlContenidoAnalisis += '</div></div>';
+		}
+	}
+	if(data.recusExcus && data.recusExcus.length > 0){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">';
+		for(var i = 0; i < data.recusExcus.length; i++){
+			htmlContenidoAnalisis +=' '+data.recusExcus[i].ministro.descripcion+',';	 
+		}
+		htmlContenidoAnalisis = htmlContenidoAnalisis.slice(0, -1);
+		htmlContenidoAnalisis +=' (Recusaciones y Excusaciones)</div></div>';		
+	}
+	
+	} //finVotos
+	
+	if(mostrarDatos){
+	
+	if(data.voces.length > 0){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">';
+		for(var i = 0; i < data.voces.length; i++){
+			htmlContenidoAnalisis +=' '+data.voces[i].tipoVoz.valor+' -';	 
+		}
+		htmlContenidoAnalisis = htmlContenidoAnalisis.slice(0, -1);
+		htmlContenidoAnalisis += '</div></div>';
+	}	
+	if(data.observaciones != null && data.observaciones != ""){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">'+data.observaciones+'</div></div>';
+	}
+	
+	if(data.remision != null){
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoAnalisis += '<div class="row"><div class="col-xs-12">'+data.remision.valor+'</div></div>';
+	}
+	
+	} //fin mostrarDatos
+	
+	if(mostrarSumarios){
+	
+	if(typeof sumarios !== 'undefined' && sumarios){
+		htmlContenidoAnalisis += '<div class="row" id="divSumarios" style="text-align:center;">'+contentListarSumariosAnalisis(sumarios)+'</div>';
+	}else{
+		htmlContenidoAnalisis += '<div class="row" id="divSumarios" style="text-align:center;"><img id="img-spinner2" src="/sjconsulta/images/ajax-loader.gif" alt="Cargando"/></div>';
+		$.ajax({
+			url: "/sjconsulta/sumarios/getSumariosAnalisis.html?idAnalisis="+idAnalisis,
+	        type: 'GET',        
+	        success: listarSumariosAnalisis,
+	        error: function (e) {
+	       	 alert('Error: ' + e);
+	        }
+	    });
+	}
+	
+	}//fin mostrarSumarios
+	
+	if(mostrarDatos){
+	
+	if(data.referenciasNormativas != null && data.referenciasNormativas.length > 0){
+		htmlContenidoAnalisis += listarReferenciasNormativas(data.referenciasNormativas);
+	}
+	if(data.enlaces != null && data.enlaces.length > 0){
+		htmlContenidoAnalisis += '<div class="row" id="divEnlaces">';
+		htmlContenidoAnalisis += listarEnlaces(data.enlaces);
+		htmlContenidoAnalisis += '</div>';
+	}
+	
+	} //fin muestraDatos
+	
+	/*
+	if(data.recursoExpediente.expediente.hijos  && data.recursoExpediente.expediente.hijos.length > 0){
+		htmlHijos = "<button title='Ver Hijos' onclick='return VerHijos("+data.id+")' >Ver Hijos</button>"
+	}
+	$("#botonHijos").html(htmlHijos);	*/
+	$("#contenidoAnalisis").html(htmlContenidoAnalisis);
+	$("#analisisDocumental").show();
+}
+
+function listarEnlaces(data){	
+	var htmlEnlaces = "";
+	htmlEnlaces += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+	htmlEnlaces += '<div class="col-sm-3"><b>Enlaces</b></div><div class="col-sm-9">';
+	for (var i = 0; i < data.length; i++) {
+		htmlEnlaces += '<div class="row" ><a href="'+data[i].enlace+'" target="_blank" class="btn btn-link">'+data[i].descripcion+'</a></div>';			   
+	}
+	htmlEnlaces += "</div>";
+	return htmlEnlaces;
+}
+
+function listarReferenciasNormativas(data){
+		var htmlReferenciasNormativas = "";
+		for (var i = 0; i < data.length; i++) {	
+			htmlReferenciasNormativas += '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+			htmlReferenciasNormativas += '<div class="row">';
+			htmlReferenciasNormativas += '<div class="col-xs-12">' + data[i].norma.valor + '</div>';
+			if(data[i].numeroNorma){
+				htmlReferenciasNormativas += '<div class="col-xs-6">N&uacute;mero: ' +(data[i].numeroNorma?data[i].numeroNorma:"")+ '</div>';
+				htmlReferenciasNormativas += '<div class="col-xs-6">A&ntilde;o: ' +(data[i].anioNorma?data[i].anioNorma:"") + '</div>';
+			}				
+			if(data[i].denominacion){
+				htmlReferenciasNormativas += '<div class="col-xs-12">' + data[i].denominacion.valor + '</div>';
+			}
+			if(data[i].emisor){
+				htmlReferenciasNormativas += '<div class="col-xs-12">' + data[i].emisor.valor + '</div>';
+			}
+			if(data[i].jurisdiccion){
+				htmlReferenciasNormativas += '<div class="col-xs-12">'  + data[i].jurisdiccion.valor + '</div>';
+			}
+			if(data[i].articulo || data[i].parrafo || data[i].inciso || data[i].apartado){
+				htmlReferenciasNormativas += '<div class="col-sm-3">Art&iacute;culo: ' + (data[i].articulo?data[i].articulo:"") + '</div>';
+				htmlReferenciasNormativas += '<div class="col-sm-3">P&aacute;rrafo: ' + (data[i].parrafo?data[i].parrafo:"") + '</div>';
+				htmlReferenciasNormativas += '<div class="col-sm-3">Inciso: ' + (data[i].inciso?data[i].inciso:"") + '</div>';
+				htmlReferenciasNormativas += '<div class="col-sm-3">Apartado: ' + (data[i].apartado?data[i].apartado:"") +'</div>';
+			}
+			htmlReferenciasNormativas += "</div>";
+		}		
+		return htmlReferenciasNormativas;	
+}
+
+function listarSumariosAnalisis(data){
+	$( "#divSumarios").html(contentListarSumariosAnalisis(data));
+	$.ajax({
+        url: "/sjconsulta/sumarios/getCitantesPorFallo.html?idAnalisis="+idAnalisis,
+        type: 'GET',        
+        success: showReferencias,
+        error: function (e) {
+       	 alert('Error: ' + e);
+        }
+    });	
+	return;
+}
+
+
+function contentListarSumariosAnalisis(data) {			
+	var htmlSumariosAnalisis = '';
+	if (data && data.length > 0) {
+		//$( "#divSumarios").before('<div class="blackLine"></div>');		
+		for (var i = 0; i < data.length; i++) {
+			htmlSumariosAnalisis += '<div class="col-xs-12"><div class="blackLine"></div></div>';	
+			htmlSumariosAnalisis += '<div class="col-xs-12">'+ data[i].voces + '</div>';
+			htmlSumariosAnalisis += '<div class="col-xs-12" style="text-align: justify;">'+ data[i].texto + '</div>';
+		}		
+	} 	
+	return htmlSumariosAnalisis;
+}
+
+function showReferencias(data){
+	if (data && data.length > 0 && listarEnlacesAD) {
+		var htmlReferencias = '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlReferencias += '<div class="row"><div class="col-xs-12"> <b> Este fallo es referido por la Corte en: *</b> ';
+		
+		htmlReferencias += data;
+		htmlReferencias += '</div></div>';
+		$( "#rowIdExpediente").before(htmlReferencias);
+		$("#leyendaReferidos").show();
+	}
+	return;
+}
+
+function rtaMuestraReferenciasADPrivado(data){
+	if(data){
+		var htmlContenidoReferidos = '<div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div>';
+		htmlContenidoReferidos += '<div class="row"><div class="col-xs-12"><b>Este fallo es referido por la Corte en: *</b> ';
+		htmlContenidoReferidos += data;
+		htmlContenidoReferidos += '</div></div>';
+		$("#contenidoAnalisis").html(htmlContenidoReferidos);
+		$("#analisisDocumental").show();
+		$("#leyendaReferidos").show();		
+	}
+}
+
+function VerFalloExt(idAnalisis){
+	link = "/sjconsulta/documentos/getDocumentosExterno.html?idAnalisis="+idAnalisis;    
+    var w = window.open(link,'Fallo CSJN '+idAnalisis);
+	w.focus();
+	return false;
+}
+
+function VerHijos(idAnalisis,recurso){
+	$.ajax({
+        url: "/sjconsulta/expedientes/getHijos.html?idAnalisis="+idAnalisis,
+        type: 'GET',        
+        success: showHijos,
+        error: function (e) {
+       	 alert('Error: ' + e);
+        }
+    });
+	identificacionExpediente = recurso;
+    return false;
+}
+
+
+function volverAD(){
+	$( "#analisisDocumental" ).attr("style", "display: none;");	
+	$("#tablaFallosDivCompleto").removeAttr("style");
+}
+
+function imprimirAnalisis(){
+	var win = window.open("/sjconsulta/impresiones/analisisDocumental.html?idAnalisisDocumental="+idAnalisis, 'Imprimir An&aacute;lisis Documental');
+	win.focus();
+	return false;
+}
+
+
+</script>
+
+<div class="modal fade" id="analisisDocumental" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" style="display: none;" aria-hidden="true">
+	<div class="modal-dialog  modal-lg" role="document">
+		<div class="modal-content">
+			<div class="modal-header">
+				<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">×</span></button>
+			    <h4 class="modal-title" id="myModalLabel"><img src="SISNERO%20MIRTHA%20GRACIELA%20Y%20OTROS%20c_%20TALDELVA%20SRL%20Y%20OTROS%20s_AMPARO_archivos/icono_pluma3.png" style="padding-bottom: 5px;"> Análisis Documental</h4>
+			</div>
+			<div class="modal-body" style="margin: 5px;" id="contenidoAnalisis"><div class="row"><div class="col-xs-12"><div class="blackLine"></div></div></div><div class="row"><div class="col-xs-12">  LORENZETTI, HIGHTON, FAYT, PETRACCHI, MAQUEDA (Mayoria) </div></div></div>			
+	      	<div class="modal-footer" id="footerAnalisis">
+	      		<span id="leyendaReferidos" style="float: left; display: none;">(*) A partir de Septiembre de 2016</span>
+			 	<a class="btn btn-default" onclick="return imprimirAnalisis()">Imprimir Análisis Documental</a>
+			 	<a class="btn btn-default" data-dismiss="modal">Cerrar</a>	
+			</div>
+		 </div>
+	</div>
+</div>
+
+</body></html>

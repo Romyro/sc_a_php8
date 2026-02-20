@@ -1,0 +1,110 @@
+
+#biblios, #servicios, #historia, #enlaces{
+margin:0; 
+padding:16px 1px 6px 16px;
+border:4px solid #b5c9e8;
+}
+
+#historia p{padding:10px 20px 10px 10px; text-align:justify; font-size:14px; line-height:125%; text-indent:10%; letter-spacing:-1px; }
+
+div .titulos{
+display:block;
+font-weight:bold;
+font-size:2.5em;
+padding-bottom:0.5em;
+line-height:92%;
+color:#05405E;
+text-shadow:2px 2px 0px #9B9B9B;
+zoom:1;
+filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color=#9B9B9B);
+border-bottom-color: #EDF7FC;
+border-bottom-style: ridge;
+border-bottom-width: 3px;
+}
+
+.circuns{font-weight:bold; font-size:15px; display:block; padding:1em; text-decoration:underline; }
+.nom{font-size:14px; font-weight:bold; }
+#biblios ul li{padding-bottom:0px; padding-top:0px; }
+#biblios ul li ul{margin:5px 0; padding-left: 15px;}
+#biblios ul li ul li a{font-size:12px; font-weight:bold; color:#0000FF; margin-right:1px;}
+#biblios ul li ul li ul li {font-size:12px; }
+
+#biblios ul{margin-left:0px; padding-left:0px; }
+#biblios ul li{list-style-type:none; }
+#biblios ul li ul{margin-left:25px; padding-left:0px;}
+#biblios ul li ul li{list-style-type:square; }
+
+#servicios ul li, #enlaces ul li{
+font-size:14px; padding:5px; list-style-type:square; }
+
+.der{display:block; text-align:right; padding:5px 5px 5px 0; color:#05405E; }
+
+#historia p:first-letter{font-weight:bold; font-size:x-large; }
+
+#enlaces ul li a, #enlaces ul li a:link, #enlaces ul li a:visited, #enlaces ul li a:hover{
+color:#0000FF; font-weight:bold; font-size:16px; text-decoration:none;
+}
+
+#enlaces ul li a:hover{text-decoration:underline; font-size:18px; }
+
+#enlaces ul li .aclaracion{font-size:12px; }
+#enlaces ul li .aclaracion a, #enlaces ul li .aclaracion a:link, 
+#enlaces ul li .aclaracion a:visited, #enlaces ul li .aclaracion a:hover{
+font-size:12px; font-weight:bold; }
+
+
+#enlaces ul li a.comoboton{font-size:11px; padding:5px; background-color:#f0ece5; border:1px solid #E5E5E5; text-decoration:none; color:#1c1811; }
+
+#enlaces ul li a.comoboton:hover{background-color:#F6F4F0; color:#262117; }
+
+p.datos label {
+    color: #243d55;
+    font-size: 12px;
+    font-weight: bold;
+}
+* {
+    font-family: Arial,Helvetica,sans-serif;
+    font-size: 16px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 0;
+    text-align: justify;
+}
+p.datos {
+    font-size: 15px;
+}
+
+
+#neocodigo{
+margin:0; 
+padding:16px 1px 6px 5px;
+border:1px solid #b5c9e8;
+}
+
+#neocodigo div.leyenda{
+    background-color:#f9f9f9;
+	border:1px solid #cccccc;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 1px;
+    padding-top: 15px;
+	color: #f37a1f;
+    font-size:170%;
+    font-weight: bold;
+	text-align:left;
+	margin:5px 3px 20px 2px;
+}
+/*
+#neocodigo h2{
+color:#243d55;
+color:#f37a1f;
+font-size:160%;
+font-weight:bold;
+padding-left: 12px;
+
+}*/

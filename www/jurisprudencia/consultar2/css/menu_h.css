@@ -1,0 +1,50 @@
+/*Credits: Dynamic Drive CSS Library */
+/*URL: http://www.dynamicdrive.com/style/ */
+@media screen, projection{
+.indentmenu{
+font: bold 12px Arial;
+width: 100%; /*leave this value as is in most cases*/
+overflow: hidden;
+margin-top:10px;
+margin-bottom:10px;
+}
+
+.indentmenu ul{
+margin: 0;
+padding: 0;
+float: left;
+width: 100%; /*width of menu*/
+border: 1px solid #006699; 
+border-width: 2px 0;
+/*border-left:1px solid #AAAAAA;
+border-right: 1px solid #FFFFFF; */
+background:url(/jurisprudencia/n/images/fondo_h_1.png) center center repeat-x;
+}
+
+.indentmenu ul li{display: inline; }
+
+.indentmenu ul li a{
+float: left;
+color: #003366; /*text color*/
+padding: 5px 11px;
+text-decoration: none;
+border-right: 1px solid #AAAAAA; 
+border-left:1px solid #FFFFFF;
+}
+
+.indentmenu ul li a.vacio_ini {border-left:0px solid #AAAAAA;}
+.indentmenu ul li a.vacio_fin {border-left:1px solid #FFFFFF; border-right:0px solid #AAAAAA; }
+
+.indentmenu ul li a:visited{color: #003366;}
+
+.indentmenu ul li a:hover, .indentmenu ul li .current{
+color: #003366 !important;
+padding-top: 5px; /*shift text down 1px for selected and active item*/
+padding-bottom: 3px; /*shift text down 1px for selected and active item*/
+background: #EAEAEA url(/jurisprudencia/n/images/fondo_h_2.png) center center repeat-x;
+border-bottom:2px solid #006699;
+}
+
+.indentmenu ul li a.vacio_fin:hover,
+.indentmenu ul li a.vacio_ini:hover{background:url(/jurisprudencia/n/images/fondo_h_1.png) center center repeat-x; cursor:default; border-bottom-width:0px; padding-top:5px; padding-bottom:5px;}
+}

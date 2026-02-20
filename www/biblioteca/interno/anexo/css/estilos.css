@@ -1,0 +1,69 @@
+@charset "utf-8";
+
+/* esRespuesta */
+
+#esRespuesta{padding:30px 0; }
+
+.coincidencias{padding: 5px 0 8px 5px; border-bottom: 1px solid #2980B9; }
+
+.trabajo {
+	color:#2980B9;
+	font-size:13px;
+    background-attachment: scroll;
+    background-clip: border-box;
+    background-image: none;
+    background-origin: padding-box;
+    background-position: 0 0;
+    background-repeat: repeat;
+    background-size: auto auto;
+	background-color:#EEE;
+	/*border: 1px solid #FAF9F9;
+    border-top: 1px solid #2980B9 !important;
+    border-bottom: 1px solid #DCDCDC !important;*/
+	text-align: right;    
+	padding:3px 13px 3px 1px;
+}
+
+.ejemplar {
+    text-align: justify;
+   	padding: 20px 5px;
+    border: 1px solid #E7F2FA;
+	margin-top:2px;
+	margin-bottom:10px;
+	border-radius: 5px;
+}
+
+.renglon {
+    border-bottom: 0px dotted #F1F1F1;
+	padding-left:20px;
+}
+
+.titulo {
+    font-weight: bold;
+    line-height: 150%;
+    font-size: 17px;
+    border-bottom: 1px dotted #F1F1F1;
+	padding-left:20px;
+}
+
+
+.eti{color:#2980b9; font-weight:normal; font-size:14px; padding:0 5px 0 0;  display:inline-block; }
+
+
+.pag{text-align:right; padding-right:5px; }
+
+.observa{font-size:14px; line-height:normal; padding-top:5px; padding-bottom:5px;}
+
+.indice{padding:10px 20px 15px 20px; border-top:1px dotted #C4E0F2; text-align:justify }
+
+
+.indice .row div.c90{font-size:16px; }
+.tit{text-align:justify; padding-right:5px; font-size:16px!important }
+.unidad{margin:15px 0 20px 0; }
+a, .trabajo{color:#2980B9; font-size:inherit; }
+a:hover{color:#3997D3; }
+
+.conteo{font-size:12px; text-align:left; color:#999999; padding:2px 0px; }
+
+
+#Derecha, #Izquierda{float:left; margin-top:3px; width:50%; }

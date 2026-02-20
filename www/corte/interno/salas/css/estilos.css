@@ -1,0 +1,139 @@
+
+/* DISPLAY */
+#esAntes{display:none; }
+
+/* COLOR */
+#datosTop, label, .eti{color:#737373; } /*label = eti*/
+
+#sonDatosS{background-color:#FFF9F4; }
+
+
+
+#datosTop{padding:5px 0; }
+
+#esListado {background-color:#FFFFFF; border:1px solid silver; }
+#intoLista{padding:20px 40px; }
+
+#encabeza{padding:10px 0; font-weight:bold;  }
+
+#laLista{padding:5px 0; height:auto; min-height:50px; max-height:250px; overflow-y:auto; }
+
+#laLista a{padding:7px 0; display:block; }
+#laLista a:hover{background-color:#f0f0f0; }
+
+#laLista a .subcolumns div{ }
+
+
+.container, #sonDatosS{border:1px solid silver; border-radius:3px; padding:20px; /*background-color:#f2f2f2;*/ }  
+#sonDatosS{padding:0; }
+
+#sonDatosF .subcolumns{margin:5px 0; }
+  
+#esAntes{width:70%; margin:0 auto 0 20%; border-radius:3px; border:1px solid silver;}
+
+#esAntes h6{padding:5px; }
+
+#esAntes > div:nth-child(1){background-color:#F2F2F2; padding:5px; border-bottom:1px solid #ccc; margin-top:0;  }
+#esAntes > div:nth-child(2){}
+
+#sonAnteriores a{display:block; text-align: right; padding:5px 20px; text-decoration:none; cursor:pointer; }
+
+
+/*MENUS */
+#menuh{display:flex; background-color: #FF9148; }
+#menuh a{padding:5px 20px; text-decoration:none; text-align:center; cursor:pointer; font-weight:bold; color:#FFFFFF; border-left:1px solid #CCCCCC; }
+#menuh a.activo{background-color:#E0691A; }
+#menuh a:hover{background-color:#FF9148; color: #012D5A; }
+
+#menuLista{background-color:#F0F0F0; margin:0 0 0px 0; }
+#menuLista ul{list-style-type: none; overflow: hidden; }
+#menuLista ul li{float:left; }
+#menuLista a{padding:10px 15px; text-decoration:none; text-align:center; cursor:pointer; font-weight:normal; border-right:1px solid #FFFFFF; display:block;}
+#menuLista a:hover{font-weight:bold; }
+
+
+#menuF, #menuS{overflow:hidden; background-color:#A8CEC9; }
+#menuF a, #menuS a{float:right; color:#000000; text-align:center; padding:10px 16px; text-decoration:none; }
+#menuF a:hover {background-color:#8DBFB8; color:#FFFFFF; }
+
+#menuS{background-color:#59839D; }
+#menuS a:hover{background-color:#7297AF; color:#FFFFFF; }
+
+/* FORMULARIOS */
+
+input[type=text], select, textarea {
+  width:100%;
+  padding:12px; padding:5px;
+  border:1px solid #ccc;
+  border-radius:3px;
+  resize:vertical;
+}
+
+label{
+  padding: padding:5px;
+  display: inline-block;
+}
+
+input[type=button]{
+  background-color:#F2F2F2;
+  padding:9px;
+  border:1px solid #ccc;
+  border-radius:3px;
+  cursor: pointer;
+  width:20%;
+  margin:20px 0;
+}
+
+input[type=button]:hover {
+  background-color: #FFFFFF;
+}
+
+#sonDatosS input[type=text], #sonDatosS select, #sonDatosS textarea{margin-bottom:5px; }
+#sonDatosS input[type=button]{margin:5px 0; }
+#fecha, #ubicacion {background-color:#F2F2F2; }
+
+
+a.bx{padding:5px 7px; text-decoration:none; color:#FF0000; font-weight:bold; display:block; background-color:#F2F2F2; display:inline-block; margin:0 5px; border:1px solid #ccc; border-radius:3px; }
+a.bx:hover{background-color:#FFFFFF; } 
+
+a#lanzador{padding:0x; text-decoration:none; display:inline-block; margin:0 5px; border:0px solid #ccc; border-radius:3px; }
+
+
+
+
+/*//////*/
+
+.renglon{padding:5px 0; text-align:justify; }
+.derecha{text-align:right; }
+.negrita{font-size:inherit; font-weight:bold; }
+a.bmSum{color:#E0691A; display:inline; padding:5px 10px; text-align:center;}
+a.bmSum:hover{color:#0000FF; }
+
+
+#elFallo{padding:20px; border:1px solid #A8CEC9; }
+#losSumarios{padding:0; border:1px solid #59839D; }
+.ficha{padding:20px; border-bottom:1px solid #59839D; }
+
+
+#lasVoces{padding:10px 5px 20px 20px; }
+#lasVoces div{padding:5px 0; font-weight:bold; }
+
+#lasVoces div a{display:inline; cursor:pointer; padding:5px; text-decoration:none; font-weight:normal; }
+#lasVoces div a.sube{color:#0000FF; }
+#lasVoces div a.sube:hover{color:#0066FF; }
+#lasVoces div a.saca{color:#FF0000; }
+#lasVoces div a.saca:hover{color:#FF6600; }
+
+
+
+#contador{padding:10px 0; font-weight:bold; }
+#listadoV{margin:5px 0; padding:5px 5px 5px 10px; height:auto; min-height:200px; max-height:400px; overflow:auto;  }
+#listadoV a{display:inline-block; color:#0000FF; cursor:pointer; text-decoration:none; padding:1px 0 2px 0; }
+#listadoV a:hover{text-decoration:underline; }
+
+a.agrega{font-size:small; }
+
+#listadoV .generico li{list-style-type:none; }
+
+#listadoV .determinado, #listadoV .usadopor{padding-left:20px; }
+.especifico{padding-left:40px; }

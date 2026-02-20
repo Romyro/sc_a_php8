@@ -1,0 +1,4 @@
+C20'Base de DATOS: CLAVES DE ACCESO',##'Nombre Completo',c16': ',v10,/'Usuario',
+c16': ',v20,/'Password',c16': ',v30,/C25if (v40='s') or (v40='S') or (a(v40)) th
+en 'USUARIO <<- ACTIVO ->>',else 'USUARIO <<- NO ACTIVO ->>',FI,/IF P(V50) THEN 
+'Observaciones',c16': ',v50,FI,/'-----------------------------------------',//

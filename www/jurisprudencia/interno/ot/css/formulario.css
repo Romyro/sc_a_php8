@@ -1,0 +1,42 @@
+/* CSS Document */
+@charset "iso-8859-1";
+	.subcl input{
+		padding:1px; 
+		margin:0.5px;
+		width:97%;
+	}
+	
+	.subc input{
+		padding:1px;
+		margin:0.5px;
+		width:90%; 
+	}
+	
+	.subcr input{
+		padding:1px; 
+		margin:0.5px;
+		width:10%;
+	}
+	
+	.subcl textarea{
+		padding:1px;
+		margin:0.5px 0 0.5px 0.5px;		
+		width: 97%;
+		height: 50px;
+		overflow-x: auto;
+		overflow-y: auto;
+	}
+	
+	.subcl select{
+		padding:1px;		
+		margin:0.5px;		
+		width: 98%;		
+	}
+	
+	.boton{font-size:90%; font-weight:bold; color:#666666; width:20%; }
+		
+	.menor{font-size:80%; font-weight:normal;}
+	
+	.mayu{text-transform:uppercase;}
+	.capi{text-transform:capitalize;}
+

@@ -1,0 +1,88 @@
+#elFallo, #losSumarios {
+	width:98%;
+	margin:10px auto;
+}
+	
+#elFallo .caja{ 
+	border: 1px solid #45A1B3;
+	border-top: 0;
+	border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 10px; /* Sin redondeo en la esquina inferior derecha */
+    border-bottom-left-radius: 10px;
+}
+
+a.subido {
+	/*background-color:#FFF !important;
+	color:#f68a6f !important;*/
+	font-weight: bold;
+	cursor:inherit;
+}
+
+
+#elFallo #bNeoS.topnav{
+	margin-top: 20px;
+	margin-bottom: 20px;
+	border-radius: 5px;
+}
+
+#esMenuF.topnav {
+	background-color: #45A1B3 !important;
+	border: 1px solid #45A1B3;
+}
+
+#elFallo table {
+	border-collapse: collapse;
+  	width: 100%;
+	margin: 0px auto; 
+	/*border: 1px solid #CEB380;	*/
+}
+
+#elFallo table td {
+  padding: 10px 16px 10px 32px;
+  text-align: left;
+  border-bottom: 1px dotted #CEB380;
+  line-height: 1.5;
+}
+
+
+
+#losSumarios .caja {	
+	border: 1px solid #456AB3;
+	border-radius:10px;
+	padding: 0 32px;
+}
+
+
+#losSumarios .caja .fichaS {
+	border-bottom: 1px dotted #456AB3;
+	padding:32px 16px 16px 32px;
+	margin-bottom:16px;
+	line-height:1.5;
+}
+
+#losSumarios .caja .fichaS .row .linea{
+	padding: 0.5em 0.5em 0.2em 0.5em;
+	text-align:justify;
+}
+
+#losSumarios .caja .fichaS .row .materia{
+	text-align:right !important;
+}
+
+
+#losSumarios .fichaS  .topnav {
+	background-color: #FFF !important;
+	
+}
+
+#losSumarios .fichaS  .topnav  a{color:#06F; }
+
+.eti { 
+	font-size:12px;
+	font-weight:bold;
+	color: #666666;
+}
+
+
+.alerta{color:#B35645; }

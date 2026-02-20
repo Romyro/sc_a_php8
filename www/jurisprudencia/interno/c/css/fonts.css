@@ -1,0 +1,19 @@
+@charset "iso-8859-1";
+body{
+font-family: arial, helvetica, sans-serif;
+font-size: 100.1%;	/* font sizing recommended */
+}
+
+#cuerpo{font-size: 80%;}
+#pie{text-align: center; }
+
+/* :root is an invalid pseudo class but mozilla knows it */
+:root code{font-size: 120%;	/*monospace fonts are typically smaller that 'normal' fonts under Mozilla.*/
+}
+
+h1{font-size: 210%;}
+h2{font-size: 180%;}
+h3{font-size: 140%;}
+h4{font-size: 126%;}
+h5{font-size: 110%;}
+h6{font-size: 100%;}

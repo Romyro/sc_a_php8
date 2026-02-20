@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_sum" value="name:sumario;datatype:integer,name:fichero;datatype:varchar,name:materia;datatype:varchar,name:thesauro;datatype:varchar,name:voces;datatype:text,name:texto;datatype:text,name:fallo;datatype:varchar" />
+	<infoitem key="UD_ref" value="name:id;datatype:integer,name:norma;datatype:char,name:numero;datatype:varchar,name:articulo;datatype:varchar,name:ano;datatype:varchar,name:inciso;datatype:varchar,name:provincia;datatype:char,name:sumario;datatype:integer" />
+	<infoitem key="UD_fal" value="name:id;datatype:integer,name:fallo;datatype:varchar,name:relacionados;datatype:varchar,name:fecha;datatype:date,name:expediente;datatype:varchar,name:actor;datatype:varchar,name:demandado;datatype:varchar,name:objeto;datatype:varchar,name:magistrados;datatype:varchar,name:disidentes;datatype:varchar,name:referencias;datatype:varchar,name:publicacion;datatype:varchar,name:instancia;datatype:varchar,name:sala;datatype:char,name:circunscripcion;datatype:char,name:tipo;datatype:varchar,name:libro;datatype:varchar,name:fojas;datatype:char" />
+</info>

@@ -1,0 +1,116 @@
+#botonTop {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 5px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  color:#306196;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 4px;    
+}
+
+#botonTop:hover {
+  background-color:#306196;
+  background-color:#306196;
+  color:#FFF;
+}
+
+#listaBus {
+  padding: 0px 10px 0px 0px;
+  resize: vertical;
+  height: auto;
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+#listaBus .enlace{
+	padding:0 2px 0 10px;	
+	cursor:pointer;
+}
+
+#listaBus .enlace div i.fas{
+	font-family:'Font Awesome 5 Free' !important; 
+	font-size:10px;
+	padding-right:5px;
+	color: transparent;
+}
+
+#listaBus .enlace:hover div i.fas{
+	color: #4366AB;
+}
+
+a.reb {}
+
+#esRespuesta .eti{color: #808080 !important; }
+#esRespuesta .tipo{
+	color: #306296;
+	font-size:14px;
+	font-weight:bold; 
+}
+
+.dato, .datot {
+	padding: 5px 15px;
+	border-bottom: 1px solid #CAD8E9;
+	text-align: justify;
+}
+
+
+.datot div i.fas.fa-book-open{
+	padding-right:5px; color: #306296;
+}
+
+
+#esRespuesta a{
+	color: #306296; 
+	text-decoration: none; 
+	position: relative;
+}
+
+#esRespuesta a::before{
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 1px;
+  background-color: #306296;
+  transition: width 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+#esRespuesta a.autT {
+	font-size:16px !important; 
+}
+
+
+
+#esRespuesta input[type="checkbox"] {
+	
+}
+
+#esRespuesta input[type="checkbox"]::before {
+ 
+}
+
+#esRespuesta input[type="checkbox"]:checked::before {
+  
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #esRespuesta a:hover::before{
+    left: 0;
+    right: auto;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+	#dLis{display:none; }
+	#esRespuesta *{
+		font-size:14px; 
+		text-align:left;
+	}
+}

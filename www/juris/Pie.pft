@@ -1,0 +1,23 @@
+IF (val(V1091) = 7) or (val(v1091)=3) THEN '<html><head>',
+'<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Resultados de Búsqueda</title>
+</head>'
+'<body background="/images/rock.gif" bgcolor="#cccc99" text="#000000" link="#0033FF" vlink="#6600CC" alink="#FF3333"><font face="times new roman, times">'
+'<body>'
+
+IF VAL(V1091)=7 THEN '<center><b><u>NO HAY REGISTROS PARA VISUALIZAR</b></u></center><br><br><hr>',
+'<b>Base de Datos: </b>'v1051,'<br>',
+'<b>Búsqueda&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp: ',if v1021='' then 'EN BLANCO',else v1021,fi,'<br><hr>',
+'<center><b><u><font color="#000FFF">Por favor Intente de Nuevo</center></b></u></font>',
+FI,
+
+
+IF VAL(V1091)=3 THEN '<center><b><u>ERROR EN EXPRESION DE BUSQUEDA</b></u></center><br><hr>'
+'<b>Base de Datos: </b>'v1051,'<br>',
+'<b>Búsqueda&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp: ',if v1021='' then 'EN BLANCO',else v1021,fi,'<br><hr>',
+'<center><b><u><font color="#000FFF">Por favor Verifique la expresión de Búsqueda</center></b></u></font>',FI,
+'<br>
+<center>
+<input type="button" name="salir" value="Volver a intentarlo" onclick="history.back()">'
+'</body></html>'/,fi
+

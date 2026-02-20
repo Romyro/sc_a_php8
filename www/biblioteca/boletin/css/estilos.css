@@ -1,0 +1,15 @@
+/* CSS Document */
+
+#esBoletin{padding:0px; }
+
+#esFecha{background-color:#F9F9F9; padding:15px; border:1px solid #CCCCCC; color:#F37A1F; }
+
+#esListado{padding:15px; }
+
+.item{padding:5px; text-align:justify; margin:5px 0; border-bottom:1px dotted #000; }
+
+.renglon{margin:5px 0 5px 0; font-size:15px;}
+
+.renglon .eti{color:#999999; font-weight:bold; font-size:12px; }
+
+

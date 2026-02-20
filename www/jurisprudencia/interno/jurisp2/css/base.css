@@ -1,0 +1,74 @@
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;  }
+html, body{background-color:#009060;  }
+#cuerpo{width:760px; margin:10px auto; background-color:#FFFFFF; }
+/* TESAURO */
+#tes{text-transform:uppercase;}
+.rojo a, .rojo a:visited, .rojo a:focus, .rojo a:hover, .rojo a:active
+{font-weight:bold; color:#FF0000; text-decoration:none; }
+.blanco a, .blanco a:visited, .blanco a:focus, .blanco a:hover, .blanco a:active
+{color:#CCCCCC; text-decoration:none; font-size:11px; font-weight:bold; }
+
+/* LINKS */
+#contenedor #f1 #esFallo.capa #link a, #contenedor #f1 #esFallo.capa #link a:link,
+#contenedor #f1 #esFallo.capa #link a:visited, #contenedor #f1 #esFallo.capa #link a:hover, 
+#contenedor #f1 #esFallo.capa #link a:active{font-weight:bold; font-size:14px; font-weight:bold;
+color:#0000FF; text-decoration:underline; }
+#contenedor #f1 #esFallo.capa #link a:hover{color:#0099FF; }
+
+/* BACKGROUND-COLOR */
+#contenedor #f1 #esFallo.capa{background-color:#ECE8D4; }
+
+/*BORDER */
+#titulo{border-bottom:5px solid #009060; }
+
+/* COLOR */
+#contenedor #f1 table{background-color:#FFFFFF; }
+#contenedor #f1 table tbody tr td div.col1{color:#565656; }
+.rojo{color:#FF0000; }
+
+/* FONT-SIZE */
+#contenedor #f1 #esFallo.capa p .eti,
+#contenedor #f1 table tbody tr td input.boton,
+#contenedor #f1 table tbody tr td.celTit{font-size:11px; }
+#contenedor #f1 table tbody tr td div.col1{font-size:12px; }
+#contenedor #f1 #esFallo.capa p .dato{font-size:14px; }
+
+
+/* FONT-WEIGHT */
+#contenedor #f1 table tbody tr td.celTit,
+#contenedor #f1 table tbody tr td div.col1,
+#contenedor #f1 #esFallo.capa #link,
+#contenedor #f1 #esFallo.capa p.voces, 
+#contenedor #f1 #esFallo.capa p .expte,
+#contenedor #f1 #esFallo.capa p .dato
+{font-weight:bold; }
+
+/* MARGIN */
+#contenedor #f1 table{margin:0; }
+#contenedor #f1 table tbody tr td input.texto,
+#contenedor #f1 table tbody tr td select{margin:2px 1px 2px 0; }
+#contenedor #f1 table tbody tr td input.boton{margin:10px 0 0 0; }
+#contenedor #f1 table tbody tr td div.col1{margin:3px 0px 0px 0; }
+
+/* PADDING */
+#titulo, #contenedor{padding:5px 15px 5px 15px; }
+#contenedor #f1 table{padding:10px 0; }
+#contenedor #f1 table tbody tr td.celTit{padding:2px 5px 2px 15px; }
+#contenedor #f1 table tbody tr td#elTe{padding:2px 0 10px 0; }
+#contenedor #f1 #esFallo.capa, #contenedor #f1 .botones {padding:10px 15px; }
+
+/* TEXT-ALIGN */
+#contenedor #f1 table tbody tr td.celTit,
+#contenedor #f1 #esFallo.capa #link{text-align:right; }
+#contenedor #f1 table tbody tr td.botones,
+#contenedor #f1 .botones {text-align:center; }
+
+/* WIDTH */
+#contenedor #f1 table{width:100%; }
+#contenedor #f1 table tbody tr td.celTit{width:15%; }
+#contenedor #f1 table tbody tr td input.texto{width:95%; }
+#contenedor #f1 table tbody tr td select{width:96%; }
+#contenedor #f1 table tbody tr td input.boton,
+#contenedor #f1 .botones input.boton{width:20%; }
+
+

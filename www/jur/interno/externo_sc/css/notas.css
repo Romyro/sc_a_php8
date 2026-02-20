@@ -1,0 +1,143 @@
+#notepad-modal {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+	z-index: 1000;
+}
+
+#notepad-modal .modal-content {
+    background: #fff;
+    padding: 20px;
+	margin: auto;
+    border-radius: 10px;
+    text-align: center;
+    width: 650px;
+	width: 60%;
+    position: relative;
+    /*height: 90vh;  90% del alto de la pantalla */
+    max-height: 90vh; /* También limita su altura */
+	overflow-y: auto; 
+}
+
+#notepad-modal .close {
+    position: absolute;
+	top: 15px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#notepad-modal #nota-titulo,
+#notepad-modal #nota-nueva {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+#notepad-modal #nota-titulo{
+	border-bottom: none; 
+}
+#notepad-modal #nota-nueva {
+    height: 110px;
+}
+
+#notepad-modal #char-warning, 
+#notepad-modal #char-count {
+    font-size: 14px;
+    color: #666;
+    margin: 5px;
+	text-align: left;
+}
+
+
+#notepad-modal button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#notepad-modal #save-nota {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#notepad-modal #search-button {
+    background-color: #3498db;
+    color: white;
+}
+
+
+
+
+.post-it-container {
+    display:flex;
+	flex-wrap: wrap;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    /*grid-template-columns: repeat(2, 1fr);
+
+    grid-template-rows: auto auto;*/
+	
+    gap: 20px;
+    max-width: 600px;	
+	max-width:100%;
+    margin: 20px auto;
+    background-color: #f8f8f8; 
+    background-image: linear-gradient(#ccc 1px, transparent 1px), 
+                      linear-gradient(90deg, #ccc 1px, transparent 1px);
+    background-size: 30px 30px;
+    padding: 20px;
+    border: 5px solid #ddd;
+}
+
+/* Si el contenedor está vacío, elimina bordes, fondo y padding */
+.post-it-container:empty {
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+.post-it {
+    width: 250px;
+	width: 45%;
+    height: 320px;
+    background: #B5E3C7;
+    padding: 10px;
+    font-size: 16px;
+    font-family: "Comic Sans MS", cursive;
+	border-radius: 3px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    position: relative;
+	overflow-y: auto; 
+}
+
+.delete-note {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.post-it .nota-info{ 
+	text-align:left;
+	font-size:small;
+}

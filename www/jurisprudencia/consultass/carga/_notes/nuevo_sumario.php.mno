@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_Recordset1" value="name:id;datatype:integer,name:sumario;datatype:varchar,name:fichero;datatype:varchar,name:materia;datatype:varchar,name:thesauro;datatype:varchar,name:voces;datatype:text,name:texto;datatype:text,name:fallo;datatype:varchar" />
+	<infoitem key="UD_Recordset2" value="name:id;datatype:integer,name:sumario;datatype:integer" />
+	<infoitem key="UD_sumarios" value="name:sumario;datatype:integer,name:fichero;datatype:varchar,name:materia;datatype:varchar,name:thesauro;datatype:varchar,name:voces;datatype:text,name:texto;datatype:text,name:fallo;datatype:varchar" />
+	<infoitem key="UD_voces" value="name:id;datatype:integer,name:voces;datatype:varchar" />
+	<infoitem key="UD_materia" value="name:id;datatype:integer,name:materia;datatype:varchar" />
+</info>

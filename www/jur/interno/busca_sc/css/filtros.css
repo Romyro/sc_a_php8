@@ -1,0 +1,296 @@
+.buscador {
+    width: 100%;
+    padding: 15px 20px;
+    background-color: #f8f9fa; /* Un tono blanco grisáceo moderno */
+    border-radius: 5px;
+    border: 1px solid #ccc; /* Bordes sutiles */
+	margin-top: 10px;
+}
+
+
+.buscador_principal {
+    display: flex;
+    align-items: center;
+    width: 100%;
+	gap: 5px;
+    /* flex-wrap: wrap; Permite que los elementos se ajusten en móviles */
+	flex-wrap: nowrap; /* Evita que los elementos se desplacen a una nueva línea */
+}
+
+#verMas, #borraTes {
+    width: 30px; /* Establece un ancho fijo para ambos botones */
+    height: 40px;
+    padding: 5px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#verMas:hover, #borraTes:hover {
+    background: #2980b9;
+}
+
+#da_voz {
+    flex: 1; /* Hace que el input ocupe todo el espacio restante */
+    height: 40px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+
+#masBuscador {
+	padding: 10px 45px;
+    display: none; /* Oculto por defecto */
+}
+
+
+#masBuscador .contenedor-columnas {
+    display: flex;
+	gap: 5px; /* Espaciado entre columnas */
+    width: 100%;
+    flex-wrap: nowrap; /* Permite que los elementos se ajusten en móviles */
+    justify-content: space-between; /* Separa izquierda y derecha */
+}
+
+#masBuscador .contenedor-columnas .columna {    
+	gap: 5px 5px; /* Primero vertical, luego horizontal */
+    padding: 5px 5px 5px 5px;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+    flex: 1; /* Asegura que cada columna se ajuste */
+}
+
+#masBuscador .contenedor-columnas  .columna-izquierda {
+	flex: 0 0 30%; /* Ocupa el 30% del ancho */   
+	/*background-color:#0C9;*/
+}
+
+#masBuscador .contenedor-columnas .columna-derecha {
+    flex: 0 0 70%; /* Ocupa el 70% del ancho */    
+	/*background-color:#FC0;*/
+}
+
+
+#masBuscador .contenedor-columnas input,
+#masBuscador .contenedor-columnas select {
+    flex: 1;
+    height: 32px;
+    padding: 2px 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    outline: none;
+}
+
+#masBuscador .contenedor-columnas button {
+    width: 30px;
+    height: 30px;
+    padding: 5px 3px;
+    background: #3498db;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	text-align:center;
+}
+
+#masBuscador .contenedor-columnas button:hover {
+    background: #2980b9;
+}
+
+#masBuscador .contenedor-columnas button i {
+	font-size: 16px;
+}
+#masBuscador .fila-botonera {
+    width: 100%; /* Ocupará todo el ancho disponible */
+    display: flex;
+    justify-content: center; /* Centra los botones horizontalmente */
+    margin-top: 15px;
+}
+
+#masBuscador .botonera {
+    display: flex;
+    gap: 10px;
+}
+
+#masBuscador .botonera button {
+	flex-grow: 1; /* Hace que ambos botones ocupen el mismo espacio disponible */
+    padding: 10px 30px;
+	height: 30px;
+    /*font-size: 16px;*/
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#masBuscador .botonera button:hover {
+    background: #2980b9;
+}
+
+
+#masBuscador .contenedor-columnas #da_libro,
+#masBuscador .contenedor-columnas #da_fojas {
+	width: 30%;
+}
+
+/* Ajuste de tamaño en móviles */
+@media (max-width: 768px) {
+	.buscador {
+		padding: 15px 5px;
+		font-size: 14px;
+	}
+    .buscador_principal {
+        /*flex-direction: column;*/
+        align-items: center; 
+		justify-content: flex-start; /* Mantiene alineación */
+    }
+	
+    .buscador_principal input {
+        width: 100%;
+    }
+	
+	#verMas, #borraTes { 
+		display:inline; 
+		width: 20px; 
+		font-size: 14px;
+	}
+	
+	#verMas i, #borraTes i {
+		font-size: inherit;	
+	}
+	
+    #da_voz {
+       	display:inline; 
+	  	width: auto; 
+		font-size: 14px;
+    }
+	
+	#masBuscador {
+		padding: 5px 0;
+	}
+		
+    #masBuscador .contenedor-columnas {
+        /* flex-direction: column; Poner las columnas en una sola fila */
+		display: block;
+		background-color:#0C9;
+		/* justify-content: flex-start; Mantiene alineación 
+        align-items: center;
+		padding: 5px;*/
+    }
+	
+	#masBuscador .contenedor-columnas .columna-izquierda,
+	#masBuscador .contenedor-columnas .columna-derecha {
+		display: flex;
+		width: 100%;
+	}
+
+	#masBuscador .contenedor-columnas input, 
+	#masBuscador .contenedor-columnas select, 
+	#masBuscador .contenedor-columnas button { 
+		display: inline;
+		font-size: 14px;
+		padding: 5px; 
+	}
+	#masBuscador .contenedor-columnas #borraComp{
+		display: none;
+	}
+	#masBuscador .contenedor-columnas input,
+	#masBuscador .contenedor-columnas select {
+		/*width:150px;
+		max-width: 150px; */
+	}
+	
+	#masBuscador .contenedor-columnas button i{ 
+		font-size: inherit;		
+	}
+    
+	.botonera {
+        /* flex-direction: column; Botones en columna para móviles */
+    }
+	
+	#masBuscador .botonera button {
+		padding:5px;
+		font-size: 14px;
+	}
+}
+
+.son_filtros { 
+	position:relative;
+	padding: 20px 20px 20px 0;
+	margin-top:10px;
+}
+
+
+.son_filtros #i_borraTodo{
+	position: absolute;
+	right: 10px;
+	top: 40%;
+	padding: 5px 5px;
+ 	color: #2897D4;
+	display: none;
+}
+
+.son_filtros #i_borraTodo:hover{
+  cursor: pointer;
+  color: #D5283E;
+}
+
+.son_filtros .tag.is-info {
+}
+
+.son_filtros .tag.is-info.is-medium{
+
+}
+
+
+
+
+#esTesauro{ 
+	position:absolute;
+	top: 80px;
+	left:30px;
+	right:20px;
+	overflow:auto;
+	background-color:#f8f9fa;;
+	z-index:100;
+	border: 1px solid #CCC;
+	border-top:none;
+	border-bottom-left-radius: 5px;
+	border-bottom-right-radius: 5px;
+	height: 60vh;
+}
+
+#esTesauro:empty {
+	height: 0;
+	margin: 0;
+	border: none;
+
+}
+
+
+#esTesauro a.vozT {
+	display: block;
+	line-height: 1.2;
+	padding: 5px 30px;	
+	text-decoration: none;
+	font-size: 15px;
+	color: #4256FF;
+}
+
+
+#esTesauro a.vozT:hover { 
+	background-color:#0062A9;
+	color: #FFFFFF;
+}

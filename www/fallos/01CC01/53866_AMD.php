@@ -1,0 +1,249 @@
+<?php
+include("../funciones/ip.php");
+//$edi="actualidad";
+//$edi="eldial";
+//$edi="erreius";
+//$edi="ij";
+//$edi="laley";
+//$edi="microjuris";
+$edi="rubinzal";
+$Ip = getRealIpAddr();
+//$Ip=1;
+switch($edi){
+	case "actualidad": $web="http://www.actualidadjuridica.com.ar"; break;
+	case "eldial": $web="https://www.eldial.com"; break;
+	case "erreius": $web="https://www.erreius.com/"; break;
+	case "ij": $web="https://ar.lejister.com/index.php"; break;
+	//case "laley": $web="informacionlegal.com.ar"; $mas=""; break;
+	case "microjuris": $web = "http://ar.microjuris.com"; break;
+	case "rubinzal": $web="http://www.rubinzalonline.com.ar"; break;
+}//end switch
+if($Ip==""){header("Location: $web"); exit; }
+
+?>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A. M. D.</title>
+
+<style>
+
+*{box-sizing:border-box; font-family:Arial, Helvetica, sans-serif; font-size:16px; margin:0; padding:0; }
+body{width:90%; margin:2px auto; padding:0 20px;  }
+
+#top{background-color:#023E68; color:#FFFFFF; }
+#top h1, #top h2{display:block; }
+#top h1{background-color:#023E68; padding:10px 20px; font-size:22px; font-weight:bold; }
+#top h1 .poju{font-size:19px; font-weight:normal; }
+#top h2{background-color:#034F84; padding:5px 20px; font-size:18px; font-weight:normal; text-align:right; }
+
+#pie p{text-align:right; font-size:12px; color:#012640; }
+#pie p .mas{font-size: 10px; }
+#pie p .mas a{font-size: inherit; color: inherit; }
+
+p{font-size:15px; text-align:justify; }
+b{font-family:inherit; font-size:inherit; font-weight:bold; color:inherit; }
+.centro{text-align:center; }
+
+.datos{margin:5px 0 10px 0; padding:15px 40px 0px 40px; border:1px solid #EEEEEE; }
+
+.expediente, .fecha, .tribunal{font-weight:bold; padding:5px 0; }
+.expediente{font-size:20px;  /*text-transform:uppercase; */}
+.tribunal{/*text-transform:uppercase;*/ }
+
+#ediOrigen div p{padding:5px 0 5px 0; }
+
+p > a{font-size:16px; font-weight:bold; text-decoration:none; color:inherit; }
+p .cita{font-size:14px; }
+
+#actualidad, #eldial, #ij, #microjuris, #rubinzal{margin-top:20px; line-height:100%; }
+
+#ediOrigen div .sumarios{margin:5px 0; padding:5px 0; }
+#ediOrigen div .sumarios p{margin:10px 0; }
+
+#actualidad .rojo {color:#A1161A; }
+
+#eldial .rojo{color:#BF2126; }
+#eldial .azul{color:#08517C; }
+#eldial .celeste{color:#3A77BB; }
+#eldial .sumarios{border-top:1px dotted #CCCCCC; margin:15px 0 10px 0; }
+
+#erreius > p:nth-child(2){margin:10px 0; padding:10px 5px; border-top:1px solid #666666; border-bottom:1px solid #666666; font-size:14px; font-style:italic; font-weight:bold; }
+
+#ij .rojo{color:#B93020; }
+#ij .sumarios ol{font-size:15px; }
+#ij .sumarios ol li{text-align:justify; font-size:15px; }
+#ij .sumarios ol li{margin:0px 16px; padding: 0 5px;}
+#ij p label{font-size:inherit; }
+
+#microjuris .azul{color:#075084;  }
+#microjuris .celeste{color:#01adf2; }
+
+#rubinzal .azul, #rubinzal .sumarios h4{color:#337AB7; padding-top:15px; }
+#rubinzal .sumarios p{line-height:120%; }
+
+#texto p{line-height:150%; padding:10px 0; }
+
+</style>
+
+
+</head>
+
+<body>
+
+<div id="top">  
+	<h1>BIBLIOTECA MART&Iacute;N ZAPATA <br><span class="poju">- PODER JUDICIAL DE MENDOZA -</span> </h1>
+	<h2>Jurisprudencia</h2>
+</div>
+
+<div class="datos">	
+	<div class="expediente">A., M. D. vs. Castro, Mario Rosario s. Da&ntilde;os y perjuicios</div>
+	<div class="fecha">10/12/2018</div>
+	<div class="tribunal">Primera C&aacute;mara en lo Civil , Mendoza </div>
+		
+	<div id="ediOrigen">		
+		<div id="rubinzal">			
+			<p class="azul";><a href="<?php echo $web; ?>" title="Rubinzal Online" target="_blank">RUBINZAL ONLINE</a> - <span class="cita">Cita: RC J 2258/19</span></p>	
+			<div class="sumarios">
+				<h4> Responsabilidad civil por accidentes de tr&aacute;nsito - Falta de uso del cintur&oacute;n de seguridad</h4>
+				<p>Teni&eacute;ndose en cuenta la atribuci&oacute;n de responsabilidad a la v&iacute;ctima respecto de los da&ntilde;os que ha provocado su fallecimiento debido a la falta de uso del cintur&oacute;n de seguridad, lo cual es una responsabilidad compartida con el conductor del veh&iacute;culo que, adem&aacute;s, soporta el mayor peso de la responsabilidad por su conducci&oacute;n negligente que es la que ocasion&oacute; el choque del rodado contra un poste y por el hecho de no haber exigido el uso del cintur&oacute;n de seguridad a la v&iacute;ctima, corresponde rechazar tanto el agravio de la citada en garant&iacute;a y de la parte actora y confirmar la atribuci&oacute;n de responsabilidad en aquellos da&ntilde;os, dispuesta por la a quo, asign&aacute;ndole un 20 % a la v&iacute;ctima y un 80 % al demandado.</p>
+				<h4> Responsabilidad civil por accidentes de tr&aacute;nsito </h4>
+				<p>Resulta irrazonable desconocer que el uso de cintur&oacute;n de seguridad, en general, suele atenuar las consecuencias da&ntilde;osas de un choque, lo cual se hace patente en el caso bajo an&aacute;lisis en el que la &uacute;nica persona que sufri&oacute; lesiones graves fue el familiar de los reclamantes, pero, al mismo tiempo, se considera que la responsabilidad de su utilizaci&oacute;n le corresponde en forma compartida, tanto a la v&iacute;ctima, como a quien conduce el rodado, que tiene el deber ineludible de asegurarse que las personas por &eacute;l transportadas utilicen dichos elementos de seguridad, y si se niegan a ello, no debe transportarlos, pero si no obstante esa negativa igualmente lo hace, asume el mayor riesgo que se deriva de dicha situaci&oacute;n</p>
+				<h4> Responsabilidad civil por accidentes de tr&aacute;nsito </h4>
+				<p>No resulta ser una cuesti&oacute;n controvertida que, tal como lo sostiene la sentenciante en el fallo en crisis, el uso o la omisi&oacute;n de utilizar ese elemento de seguridad no guarda relaci&oacute;n causal con la producci&oacute;n del accidente, pero que s&iacute; la tiene a nivel de la adecuaci&oacute;n del da&ntilde;o resarcible, ya que existen perjuicios que sufren las v&iacute;ctimas o que se pueden agravar por esa falta. Es que es en la extensi&oacute;n del perjuicio indemnizable donde debe valorarse el no uso del cintur&oacute;n de seguridad, pues no influye normalmente y, por ende, no participa como causa eficiente en la producci&oacute;n del acontecimiento del cual se originan los menoscabos a la v&iacute;ctima. Es incorrecto colocar a tal omisi&oacute;n en el plano de las causas productoras del da&ntilde;o.</p>
+				<h4> Responsabilidad civil por accidentes de tr&aacute;nsito </h4>
+				<p>No se desconoce que la prueba de la eximente de responsabilidad invocada por la citada en garant&iacute;a (falta de uso del cintur&oacute;n de seguridad por parte de la v&iacute;ctima y de la relaci&oacute;n causal que ello tuvo con su deceso) resulta ser una cuesti&oacute;n de interpretaci&oacute;n restrictiva, por lo que debe probarse de manera fehaciente por quien la invoca, pero ello no impide esa prueba pueda satisfacerse con la del hecho mismo y la de las consecuencias ocurridas. En este caso, la forma en la que se produjo el accidente y las lesiones que provocaron la muerte del familiar de los reclamantes, arrima la convicci&oacute;n suficiente para afirmar que no llevaba, al momento del accidente, el cintur&oacute;n de seguridad colocado.</p>
+		  </div>				
+	  </div>
+				
+	</div><!--ediOrigen-->		
+</div><!-- datos -->
+
+	
+		
+<div id="texto" class="datos">
+<p>&nbsp;<br><b>Fallo</b></p>
+	
+<p>En Mendoza, a los diez d&iacute;as del mes de diciembre de dos mil dieciocho,  reunidas en la Sala de Acuerdo las Juezas de C&aacute;mara Alejandra Orbelli y  Marina Isuani, no as&iacute; la Dra. Silvina Miquel por encontrarse en uso de  licencia, trajeron a deliberar para resolver en definitiva los autos  "250.954/53.866", caratulados "A., M. D. C/ CASTRO MARIO ROSARIO P/ D. Y  P.", originarios del 1&deg; Tribunal de Gesti&oacute;n Asociada, de la Primera  Circunscripci&oacute;n Judicial de Mendoza, venidos a esta instancia en virtud  del recurso de apelaci&oacute;n interpuesto por el perito ingeniero Luis Uceda a  fs, 304, por los actores a fs. 306 y por la Citada en garant&iacute;a a fs.  312, a fs.; contra la sentencia de fs. 292/300.</p>
+<p>Practicado el sorteo de ley, queda establecido el siguiente orden de estudio: Juezas de C&aacute;mara: Orbelli, Miquel e Isuani</p>
+<p>En cumplimiento de lo dispuesto por los art&iacute;culos 160 de la Constituci&oacute;n  Provincial y 141 del C.P.C., se plantean las siguientes cuestiones a  resolver:</p>
+<p>Primera cuesti&oacute;n: &iquest;Es justa la sentencia apelada? En su caso, &iquest;qu&eacute; soluci&oacute;n corresponde?</p>
+<p>Segunda cuesti&oacute;n: costas.</p>
+<p>Sobre la primera cuesti&oacute;n propuesta la Sra. Juez de C&aacute;mara Alejandra Orbelli dijo:</p>
+<p>I.- En primera instancia se hizo lugar parcialmente a la demanda  planteada en autos por los se&ntilde;ores M. D. A., D. E. N. y R. A. N. en  contra del Sr. Mario Rosario Castro y, en consecuencia, se conden&oacute; al  demandado a hacer efectivo a los actores, en el t&eacute;rmino de diez d&iacute;as de  quedar ejecutoriada la presente, el pago de la suma de pesos novecientos  cincuenta y un mil novecientos veinte ($ 951.920) con m&aacute;s los intereses  correspondientes, seg&uacute;n lo establecido en los considerandos. Se hizo  extensiva la condena, en forma concurrente, a la citada en garant&iacute;a R&iacute;o  Uruguay Cooperativa de Seguros Limitada, quien deber&aacute; responder s&oacute;lo  dentro de los l&iacute;mites y condiciones que surgen de la p&oacute;liza  correspondiente y conforme los lineamientos establecidos en los  considerandos. Se impuso costas y se regul&oacute; honorarios.</p>
+<p>En su sentencia el Juez de grado tuvo en cuenta la mec&aacute;nica del  accidente, en base al acta de procedimiento vial labrada el 17/11/2012,  el A. E. V. Penal, la historia cl&iacute;nica obrante en autos, el Informe  t&eacute;cnico de la Polic&iacute;a cient&iacute;fica y la pericia mec&aacute;nica efectuada por el  Ingeniero Uceda.</p>
+<p>Consider&oacute; el monto de condena sobre los rubros admitidos ascendiera a la  suma total de pesos un mill&oacute;n ciento ochenta y nueve mil novecientos ($  1.189.900 ). Sin embargo, atento la participaci&oacute;n causal que, seg&uacute;n  juzg&oacute; tuvo la v&iacute;ctima en el hecho, al no haber utilizado el cintur&oacute;n de  seguridad, la demanda prosper&oacute; por el 80 % de ese monto, es decir, la  suma de pesos novecientos cincuenta y un mil novecientos veinte ($  951.920), con m&aacute;s los intereses que se determinaran.</p>
+<p>Sobre la p&eacute;rdida de vida humana consider&oacute; oportuno hacer presente en  primer lugar que la vida humana no tiene valor econ&oacute;mico per se, sino en  consideraci&oacute;n a lo que produce o puede producir. Por ello, la supresi&oacute;n  de una vida, adem&aacute;s de los efectos de &iacute;ndole afectivo, ocasiona otros  de orden patrimonial que se miden con signos econ&oacute;micos, cuales son las  consecuencias que sobre los patrimonios acarrea la brusca interrupci&oacute;n  de una actividad creadora, productora de bienes. Se trata de reconocer  una reparaci&oacute;n proporcional a la p&eacute;rdida sufrida, extendi&eacute;ndose a lo que  hubiera podido representar para su familia como sost&eacute;n y ayuda  econ&oacute;mica la persona fallecida, de acuerdo con los ingresos que por su  trabajo hubiere podido aportar.</p>
+<p>Repar&oacute; que los hijos reclamantes eran ya mayores de edad al momento del  hecho (D. tenia 18 a&ntilde;os y R. A. 22 a&ntilde;os seg&uacute;n las partidas de fs. 285 y  286), aunque ambos eran solteros y conviv&iacute;an con sus padres seg&uacute;n la  encuesta ambiental de fs. 113. Tambi&eacute;n surge de dicha encuesta que D. E.  es ama de casa mientras que Mauro A. trabaja en una empresa de  limpieza. En ese marco, puede conceder que su difunto padre les aportaba  alg&uacute;n sustento econ&oacute;mico, en mayor medida a su hija por ser m&aacute;s joven y  no tener una fuente de ingresos propios.</p>
+<p>Con respecto a la petici&oacute;n de la viuda, el da&ntilde;o se presume fundado en el  deber alimentario que genera el v&iacute;nculo conyugal. En base a ello,  considera que el reclamo resulta procedente, correspondiendo ingresar en  la tarea de su cuantificaci&oacute;n.</p>
+<p>Cit&oacute; jurisprudencia y sobre la base dada, pondera que el Sr. N. ten&iacute;a 43  a&ntilde;os a la fecha de su fallecimiento (Conforme fs. 8), es decir que le  restaban 22 a&ntilde;os para jubilarse. Con respecto a los hijos, entiende que  su deber alimentario solo puede tomarse hasta los 25 a&ntilde;os como tope de  los mismos, por lo que con respecto a D. toma un plazo de 7 a&ntilde;os y a R.  A. un plazo de 3 a&ntilde;os. En relaci&oacute;n a este &uacute;ltimo entiende tambi&eacute;n que la  indemnizaci&oacute;n debe ser menor, habida cuenta de que ten&iacute;a sus propios  ingresos.</p>
+<p>Con respecto a los ingresos del fallecido, se&ntilde;ala la parte actora en la  demanda que el Sr. N. trabajaba en una carnicer&iacute;a, con un salario de $  4000 (fs. 13 vta.). Sin embargo, no se ha rendido prueba al respecto.  Por ello, al no contar con datos ciertos, toma como pauta el salario  m&iacute;nimo vital y m&oacute;vil que, a la fecha asciende a la suma de $ 9500,  conforme Resoluci&oacute;n 3-E/2017 del CSMVM.</p>
+<p>Juzg&oacute; razonable admitir el rubro en trato por la suma total de pesos  setecientos ochenta mil novecientos ($ 780.900), correspondiendo la suma  de $ 627.000 para la Sra. M. A., la suma de $ 119.700 para D. E. N. y  la suma de $ 34.200 para R. A. N., a la fecha y con m&aacute;s los intereses  que seguidamente determinar&aacute;.</p>
+<p>Expres&oacute; que, en su demanda, los actores han reclamado por este rubro  sumas menores a las concedidas. Sin embargo, estas estimaciones fueron  hechas al momento de presentarse la demanda en el mes de julio de 2013 y  sujetas a lo que en m&aacute;s o en menos resultara de la prueba a rendirse y  del arbitrio judicial.</p>
+<p>Entendi&oacute; por ello, que la soluci&oacute;n dada no implica de modo alguno violar  el principio de congruencia, atento que, durante el tiempo transcurrido  desde la interposici&oacute;n de la demanda hasta la fecha la moneda nacional  ha sufrido fluctuaciones que deben ser consideradas al momento de  resolver, m&aacute;xime teniendo en cuenta que se trata de una obligaci&oacute;n de  valor y el principio de reparaci&oacute;n plena o integral (art. 19 CN), a los  efectos de lograr la indemnizaci&oacute;n m&aacute;s justa para la v&iacute;ctima. (Ver:  CC2&deg;, causa N&deg; 21.427/50.094, caratulados: "Schefferdzt Marian Liliana  C/ Osvaldo Stefanich P/ D. Y P. (Accidentes De Tr&aacute;nsito)", 08/09/2014).</p>
+<p>Consider&oacute; admisible el da&ntilde;o moral, teniendo en cuenta la realidad  econ&oacute;mica en la que debo emitir este pronunciamiento, la gravedad del  da&ntilde;o moral cuya indemnizaci&oacute;n aqu&iacute; se reclama y los montos otorgados por  la jurisprudencia local en aplicaci&oacute;n de las pautas dispuestas por el  C&oacute;digo Civil y Comercial de la Naci&oacute;n, juzga razonable admitir el  reclamo efectuado por en la suma de pesos doscientos mil ($ 200.000)  para la Sra. A. y pesos cien mil ($ 100000) para cada uno de los hijos.</p>
+<p>Estim&oacute; que el monto otorgado, a la fecha de la presente, le puede  permitir a la actora recurrir, a trav&eacute;s de las funciones satisfactivas  del dinero, a otros bienes o servicios que les mitiguen de alguna  manera, el padecimiento sufrido, los cuales no se determinan en concreto  en esta resoluci&oacute;n por carecer en el caso de elementos objetivos que  acrediten las preferencias o necesidades personales de la reclamante a  tal fin.-</p>
+<p>II.- A fs. 322/4 expresa agravios la Citada en Garant&iacute;a.</p>
+<p>Se agravia en primer lugar respecto al 20 % de responsabilidad otorgado  por el a quo a la v&iacute;ctima en el lamentable accidente. Manifiesta que  este porcentaje fue producto de su voluntad, ya que no efectu&oacute; un  an&aacute;lisis concreto de la incidencia real y causal que tuvo la falta de  utilizaci&oacute;n del cintur&oacute;n de seguridad en los traumas sufridos por el  occiso que determinaron su muerte</p>
+<p>Sostiene que la ausencia de motivaci&oacute;n del fallo apelado, provocada por  el apartamiento de prueba id&oacute;nea producida en autos (pericia mec&aacute;nica,  necropsia obrante en el expediente penal), y por la ausencia de  valoraci&oacute;n de las circunstancias particulares de la causa que demuestran  que los dos sujetos que circulaban en la parte delantera del rodado  sufrieron lesiones menores (no fueron ni siquiera internados), habiendo  recibido el impacto en primer lugar y de manera m&aacute;s directa.</p>
+<p>Acota que el perito ingeniero mec&aacute;nico dijo a fs. 132 y ss. que las  lesiones sufridas por el occiso demuestran que no viajaba con el  cintur&oacute;n colocado, y que este dispositivo de seguridad sirve para  "reducir riesgos de lesiones graves, tales como golpes con objetos duros  en el interior del veh&iacute;culo.</p>
+<p>Pondera que la muerte, se produjo por la omisi&oacute;n en el uso del cintur&oacute;n  de seguridad. No por el impacto. Afirma que es cierto que el impacto se  atribuye a la conducta del conductor del rodado, pero la muerte en s&iacute;,  como da&ntilde;o sufrido y objeto de indemnizaci&oacute;n, debe atribuirse causalmente  y en la misma proporci&oacute;n al occiso que pudiendo haber usado el cintur&oacute;n  de seguridad, no lo hizo.</p>
+<p>Puntualiza que no hay dudas de que el occiso falleci&oacute; por no llevar  colocado el cintur&oacute;n de seguridad, omisi&oacute;n que le provoc&oacute; traumatismo de  cr&aacute;neo y la fractura de la columna vertebral que fueron las  determinantes de la muerte de N.. Su parte acredit&oacute; la eximente parcial  alegada al resistir la acci&oacute;n.</p>
+<p>Entonces agravia a su parte que el inferior haya considerado que esa  negligencia, esa omisi&oacute;n, esa falta grave, solo haya contribuido en un  20 % a la producci&oacute;n de tan tremendo da&ntilde;o.</p>
+<p>Entiende que est&aacute; probado con la pericia mec&aacute;nica y las constancias de  la causa penal, que la muerte se produjo por traumatismo de cr&aacute;neo y  quebradura de la columna vertebral. Entonces, la conducta de la v&iacute;ctima  contribuy&oacute; en un 50 % a la producci&oacute;n del da&ntilde;o, y no en un 20 % como  fij&oacute; el juzgador, porque insiste, no fue el impacto en s&iacute; lo que caus&oacute;  la muerte, sino la conjunci&oacute;n de esa circunstancia con la omisi&oacute;n de no  usar cintur&oacute;n de seguridad. Y la parte actora no ha podido enervar el  informe pericial mec&aacute;nico que s&iacute; confirm&oacute; que de haberlo utilizado las  lesiones hubieran sido de poca entidad.</p>
+<p>Aclara que no est&aacute; discutiendo la responsabilidad en la producci&oacute;n del  impacto y p&eacute;rdida de dominio del rodado. Si discute la participaci&oacute;n  causal que tuvo la v&iacute;ctima en el desenlace final que fue su deceso.</p>
+<p>Se agravia en segundo lugar sobre la cuant&iacute;a del rubro p&eacute;rdida de chance.</p>
+<p>Se&ntilde;ala que el a quo conden&oacute; a pagar la suma de $ 780.900 m&aacute;s intereses,  monto superior a los ingresos que al momento de interponer la demanda  denunciaron los actores como el que percib&iacute;a el occiso. Tambi&eacute;n conden&oacute; a  pagar esa suma de dinero a favor de dos hijos mayores de edad, con el  agravante de que el c&aacute;lculo tambi&eacute;n lo hizo respecto de un hijo que  acredit&oacute; trabajar y ser soltero, es decir, que ning&uacute;n gasto proveniente  de su trabajo deb&iacute;a aportar a alg&uacute;n familiar directo, m&aacute;xime cuando de  la encuesta ambiental surge que este hijo viv&iacute;a con los padres, lo que  hace suponer que el dinero que ganaba por su trabajo lo destinaba a su  uso exclusivo pudiendo, en consecuencia, ayudar tambi&eacute;n a sus padres en  el mantenimiento del hogar, contrariamente a lo supuesto por el a quo en  la sentencia que se impugna.</p>
+<p>Destaca que no se acredit&oacute; trabajo estable y remunerado en el occiso. Se  aleg&oacute; una circunstancia al demandar que no fue probada a lo largo del  proceso, por lo que hacer aplicaci&oacute;n del SMVM actual (del a&ntilde;o 2017),  para retrotraerlo al d&iacute;a del accidente (cuatro a&ntilde;os antes), para  finalmente incrementarlo con una tasa de inter&eacute;s desde el hecho a la  fecha de sentencia, no solo vulnera el derecho de defensa de los  demandados, sino que atenta contra el patrimonio de los condenados al  pago.</p>
+<p>Especifica que se parte de una suma de dinero que no guarda ninguna  relaci&oacute;n con las circunstancias de la causa. No se ha acreditado que el  occiso tuviese una entrada de dinero mensual, fijo y estable.</p>
+<p>Solicita por lo tanto, se haga lugar al presente agravio y se modifique  la sentencia apelada, desestimando el reclamo del Sr. R. A. por las  razones alegadas. Y respecto de la viuda y de la actora D., disminuya  sustancialmente lo fijado, con costas, a las sumas que surgen de aplicar  el salario denunciado al demandar ($ 4.000), descontando lo que el  occiso destinar&iacute;a a su subsistencia y dem&aacute;s gastos comunes (50 %), y  dividiendo el resto en un 30 % para la c&oacute;nyuge, y en un 20 % para la  hija. Por tal motivo, efectuando el mismo c&aacute;lculo lineal del juzgador,  tienen que $ 316.000 corresponder&iacute;an a la viuda y $ 67.200 le  corresponder&iacute;an a la hija D..</p>
+<p>III.- Corrido el traslado de ley a fs. 328/31, contesta la parte actora,  solicitando el rechazo del mismo, por los argumentos que expone, que  doy por reproducidos en honor a la brevedad.</p>
+<p>Asimismo adhiere al recurso planteado y se agravia en primer lugar de la  atribuci&oacute;n de responsabilidad en un 20 % en la causaci&oacute;n del accidente a  la v&iacute;ctima fatal del mismo, por no llevar colocado el cintur&oacute;n de  seguridad.</p>
+<p>Advierte que el hecho de que el Sr. N. no llevara el cintur&oacute;n de  seguridad es una simple interpretaci&oacute;n que efect&uacute;a el facultativo sobre  la base de conjeturas que formula a partir de las lesiones padecidas por  el occiso, materia en la cual -va de suyo- que no se especializa.</p>
+<p>Indica que a&uacute;n cuando V.E. compartiera con el decisorio atacado que el  causante no llevaba puesto el cintur&oacute;n de seguridad, ello no puede nunca  desembocar en una atribuci&oacute;n a la v&iacute;ctima de responsabilidad en la  causaci&oacute;n del infortunio. La ausencia de cintur&oacute;n de seguridad no act&uacute;a  de ninguna manera como concausa para la producci&oacute;n de un accidente, si  eliminamos mentalmente tal circunstancia nos encontramos con que el  fatal episodio se hab&iacute;a producido de todas formas, ello determina que no  puede atribuirse ni en un 1 % responsabilidad o culpabilidad a la  v&iacute;ctima en el accidente del cual sigue siendo en un 100 % responsable el  conductor demandado.</p>
+<p>Solicita en consecuencia a lo expuesto ut supra, se modifique la  sentencia de grado y se declare culpable en un 100 % al demandado en la  producci&oacute;n del accidente, con la consiguiente condena a la contraria a  pagar en un 100 % los rubros indemnizatorios admitidos y dejando sin  efecto la condena en costas a los actores.</p>
+<p>Se agravia en segundo lugar del exiguo monto otorgado en concepto de  da&ntilde;o moral, el cual si bien es superior al solicitado en el escrito de  demanda no resulta satisfactorio ni sustitutivo en los t&eacute;rminos  perfilados por el CCyCC.</p>
+<p>Plantea que resulta indiscutible que dos adolescentes que pierden a un  padre joven de 47 a&ntilde;os de edad, poco podr&aacute;n ver mejorada su situaci&oacute;n  con $ 100.000 ni tampoco podr&aacute;n adquirir con ello bienes que  probablemente les resultar&iacute;an de mucha utilidad - atendiendo a la nueva  situaci&oacute;n familiar - como podr&iacute;a ser un autom&oacute;vil.</p>
+<p>Concluye que por lo expuesto y siendo coherentes con la realidad  econ&oacute;mica de nuestro pa&iacute;s que los actores solicitan se les aumente el  rubro por da&ntilde;o moral a $ 250.000 cada uno o lo que V.E. estime prudente  acorde a las circunstancias del caso.</p>
+<p>IV.- Corrido el traslado de ley a fs. 356/7, contesta la citada en  garant&iacute;a, solicitando el rechazo del agravio esgrimido por los actores,  por los argumentos que expone, que doy por reproducidos en honor a la  brevedad.</p>
+<p>V.- A fs. 365/6 corren agregados los alegatos del perito ingeniero  mec&aacute;nico Luis Alberto Uceda, quien manifiesta que se le ha regulado  honorarios por una suma menor a la que considera justa (art. 40 del  C.P.C.C. y T.).</p>
+<p>Expresa que desarroll&oacute; su labor con absoluto profesionalismo y lo present&oacute; en tiempo y forma.</p>
+<p>Sostiene que el a quo no aplica los criterios que la doctrina y jurisprudencia indican para el caso.</p>
+<p>Acota que no se tuvo en cuenta la importancia que tuvo la pericia en la resoluci&oacute;n del caso, dado que esta fue fundamental.</p>
+<p>Concluye que los honorarios de cada perito debe guardar una relaci&oacute;n  justa con el monto de sentencia y con los honorarios de los dem&aacute;s  profesionales intervinientes en la causa. Por lo que solicita se le  regule un 4 % del monto actualizado de la sentencia.</p>
+<p>IV.- La soluci&oacute;n.</p>
+<p>La entrada en vigencia del C&oacute;digo Civil y Comercial de la Naci&oacute;n obliga a  determinar en primer lugar, si el presente debe analizarse a la luz de  sus normas.-</p>
+<p>Conforme lo preceptuado por el art. 7 CCCN. dado que en los presentes el  objeto del litigio (da&ntilde;os y perjuicios derivados de una mala praxis)  surge de una relaci&oacute;n extinguida antes de la entrada en vigencia del  C&oacute;digo Civil y Comercial de la Naci&oacute;n Argentina, su an&aacute;lisis debe  efectuarse a la luz de la normativa que reg&iacute;a en aquel momento (C.C.),  ya que el desafortunado hecho ocurri&oacute; el 02/01/2010. (Kemelmajer de  Carlucci, La aplicaci&oacute;n del C.C.yC. a las situaciones jur&iacute;dicas  existentes (Rubinzal Culzoni de. 2015, p&aacute;g. 100 y sgtes).-</p>
+<p>Atento al contenido de los agravios de los apelantes debo decir que  tratar&eacute; en forma conjunta el agravio de la parte actora y demandada en  relaci&oacute;n al uso del cintur&oacute;n de seguridad y la relaci&oacute;n causal con los  da&ntilde;os sufridos por la v&iacute;ctima.-</p>
+<p>No resulta ser una cuesti&oacute;n controvertida que, tal como lo sostiene la  sentenciante en el fallo en crisis, el uso o la omisi&oacute;n de utilizar ese  elemento de seguridad no guarda relaci&oacute;n causal con la producci&oacute;n del  accidente, pero que s&iacute; la tiene a nivel de la adecuaci&oacute;n del da&ntilde;o  resarcible, ya que existen perjuicios que sufren las v&iacute;ctimas o que se  pueden agravar por esa falta.-</p>
+<p>Es que, tal como lo ha sostenido Alferillo, es en la extensi&oacute;n del  perjuicio indemnizable donde debe valorarse el no uso del cintur&oacute;n de  seguridad, pues no influye normalmente y, por ende, no participa como  causa eficiente en la producci&oacute;n del acontecimiento del cual se originan  los menoscabos a la v&iacute;ctima. Es incorrecto colocar a tal omisi&oacute;n en el  plano de las causas productoras del da&ntilde;o (cfr. Alferillo, Pascual E.,  "La omisi&oacute;n de usar el cintur&oacute;n de seguridad como eximente de  responsabilidad", LL Gran Cuyo, 2006 [noviembre], 1233).</p>
+<p>En similar sentido se ha resuelto que: "La no utilizaci&oacute;n del cintur&oacute;n  de seguridad en el momento del accidente, lo cual facilita que la  v&iacute;ctima salga despedida del veh&iacute;culo y que la magnitud de las lesiones  se increment&oacute; notoriamente, constituye comportamiento con incidencia  causal en el resultado da&ntilde;oso." (C. Nac. Civ., sala D; 20/12/2005;  Aronovich, Ana G. v. Ortega, Diego E. y otro; Lexis N&ordm; 1/70022321-1) y  tambi&eacute;n que: "...el transportado ben&eacute;volamente viajara sin cintur&oacute;n de  seguridad lo hace pasible de cierto grado de culpa, siempre que el da&ntilde;o  tenga relaci&oacute;n causal con ese hecho imprudente." (C. Civ. y Com.  C&oacute;rdoba, 6&ordf;; 19/10/2005; S&aacute;nchez, Patricia A. v. Torres, A. y otros;  Lexis N&ordm; 1/70022172-9).-</p>
+<p>La falta de uso del cintur&oacute;n de seguridad por parte del Sr. R. N. fue  alegada por la citada en garant&iacute;a al contestar la demanda, como una  eximente de la responsabilidad del demandado, circunstancia que no fue  expresamente negada, ni reconocida, por la actora al contestar su  traslado (fs. 61), en donde se limit&oacute; a efectuar una ratificaci&oacute;n de lo  expresado en la demanda y una negativa gen&eacute;rica de los hechos alegados  por la aseguradora.</p>
+<p>Ahora bien, la prueba de ese hecho, en la mayor&iacute;a de los casos, no es  sencilla, debiendo recurrirse, generalmente, a las constancias que  surgen del expediente penal; a las apreciaciones de los peritos; a los  dichos de los testigos y, tambi&eacute;n, a los indicios que puedan emerger a  partir del tipo de lesiones padecidas por la v&iacute;ctima.-</p>
+<p>En el caso concreto en el expediente penal ofrecido como prueba no hace  referencia alguna respecto de los sistemas de seguridad del rodado.-</p>
+<p>Del Acta de Procedimiento labrada por personal policial el d&iacute;a del hecho  surge "...desplazado a calle Acceso Norte a cincuenta metros  aproximadamente de calle Pedro Pascual Segura hacia el Norte donde se  abr&iacute;a producido un accidente vehicular, al llegar al lugar observan un  veh&iacute;culo marca Peugeot modelo partner color blanca con dominio HZV-023,  la cual se encontraba incrustada de frente contra un poste de luz con  direcci&oacute;n hacia el Norte, como as&iacute; tambi&eacute;n se observa en el interior de  las misma tres ciudadanos lesionados."</p>
+<p>Por su parte a fs. 132/133el perito ingeniero mec&aacute;nico Luis Alberto  Uceda expresa que "atento a que en las actuaciones se ha consignado las  siguientes lesiones en el Sr. Neira traumatismo de cr&aacute;neo y columna  vertebral quebrada se puede pensar seriamente en que no viajaba con el  cintur&oacute;n colocado o de llevarlo no lo hac&iacute;a con el mismo debidamente  colocado".-</p>
+<p>Agrega el perito que el cintur&oacute;n de seguridad sirve para reducir los  riesgos de lesiones graves, tales como golpes con objetos en el interior  del veh&iacute;culo. Estima que de haber llevado colocado el cintur&oacute;n de  seguridad habr&iacute;a sufrido lesiones menores en las extremidades inferiores  y laceraciones y opresi&oacute;n del t&oacute;rax.-</p>
+<p>A fs. 35 de las actuaciones penales obra informe m&eacute;dico realizado por la  Dra. Rodr&iacute;guez del Cuerpo M&eacute;dico Forense al se&ntilde;or Neira el d&iacute;a  19/11/2012 cuando se encontraba internado en el hospital Central.-</p>
+<p>En el mismo la doctora refiere que el paciente ingresa el d&iacute;a 17/11/12 a  las 11:48 hrs. con diagn&oacute;stico de politraumatismo por accidente vial,  con traumatismo raquimedular cervical severo, luxaci&oacute;n de C7-T1 con  lesi&oacute;n medular completa.-</p>
+<p>Al examen f&iacute;sico el paciente se encuentra en buen estado y describe  escoriaciones en cada labio de cavidad oral, en regi&oacute;n malar izquierda,  en hombro izquierdo y en mano derecha.- </p>
+<p>No desconozco que la prueba de la eximente de responsabilidad invocada  por la citada en garant&iacute;a (falta de uso del cintur&oacute;n de seguridad por  parte de la v&iacute;ctima y de la relaci&oacute;n causal que ello tuvo con su deceso)  resulta ser una cuesti&oacute;n de interpretaci&oacute;n restrictiva, por lo que debe  probarse de manera fehaciente por quien la invoca (Mosset Iturraspe,  Jorge, "Las eximentes en los accidentes de automotores, en  "Responsabilidad Civil en materia de accidentes de automotores", Santa  Fe, Rubinzal Culzoni, 1985, p&aacute;g. 175; Zavala de Gonz&aacute;lez, M.,  "Responsabilidad por riesgo", Buenos Aires, Hammurabi, 1997, p&aacute;g. 78 y  sgtes.), pero ello no impide esa prueba pueda satisfacerse con la del  hecho mismo y la de las consecuencias ocurridas.</p>
+<p>En este caso, la forma en la que se produjo el accidente y las lesiones  que provocaron la muerte del Sr. Neira, me arrima la convicci&oacute;n  suficiente para afirmar que el mismo no llevaba, al momento del  accidente, el cintur&oacute;n de seguridad colocado.-</p>
+<p>En definitiva, resulta irrazonable desconocer que el uso de cintur&oacute;n de  seguridad, en general, suele atenuar las consecuencias da&ntilde;osas de un  choque, lo cual se hace patente en el caso bajo an&aacute;lisis en el que la  &uacute;nica persona que sufri&oacute; lesiones graves fue el se&ntilde;or Neira, pero, al  mismo tiempo, considero que la responsabilidad de su utilizaci&oacute;n le  corresponde en forma compartida, tanto a la v&iacute;ctima, como a quien  conduce el rodado, que tiene el deber ineludible de asegurarse que las  personas por &eacute;l transportadas utilicen dichos elementos de seguridad, y  si se niegan a ello, no debe transportarlos, pero si no obstante esa  negativa igualmente lo hace, asume el mayor riesgo que se deriva de  dicha situaci&oacute;n.-</p>
+<p>Po lo tanto, teniendo en cuenta la atribuci&oacute;n de responsabilidad a la  v&iacute;ctima respecto de los da&ntilde;os que ha provocado su fallecimiento debido a  la falta de uso del cintur&oacute;n de seguridad, lo cual como dije es una  responsabilidad compartida con el conductor del veh&iacute;culo que, adem&aacute;s,  soporta el mayor peso de la responsabilidad por su conducci&oacute;n negligente  que es la que ocasion&oacute; el choque del rodado contra un poste y por el  hecho de no haber exigido el uso del cintur&oacute;n de seguridad a la v&iacute;ctima,  considero que corresponde rechazar tanto el agravio de la citada en  garant&iacute;a y de la parte actora y confirmar la atribuci&oacute;n de  responsabilidad en aquellos da&ntilde;os, dispuesta por la juez de grado  asign&aacute;ndole un 20 % a la v&iacute;ctima y un 80 % al demandado.-</p>
+<p>La citada en garant&iacute;a se agravia por el monto otorgado por la juez de grado en concepto de p&eacute;rdida de chance.-</p>
+<p>Al respecto debo decir que para la tasaci&oacute;n del da&ntilde;o econ&oacute;mico producido  por la p&eacute;rdida de la vida humana la merituaci&oacute;n deber&aacute; hacerse sobre  determinadas circunstancias como lo son: la edad de la v&iacute;ctima, sexo,  las edades de sus hijos (si los hubiere), de su esposa, situaci&oacute;n  econ&oacute;mica dentro del da&ntilde;o legal presumido -arts 1084 y 1085 del C&oacute;d.  Civil entonces vigente.</p>
+<p>El hombre no es solamente el "productor" o el "trabajador" y su val&iacute;a no  remite exclusivamente a esa aptitud. Como se dijera en el II Congreso  Internacional de Derecho de Da&ntilde;os, celebrado en Buenos Aires en 1991, la  persona debe ser protegida no s&oacute;lo por lo que tiene y pueda obtener,  sino por lo que es y en la integridad de su proyecci&oacute;n y,  consecuentemente, la reparaci&oacute;n debe ser plenamente adecuada a la  magnitud de lo que &eacute;sta representa, descartando las indemnizaciones  simb&oacute;licas. Porque el enfoque meramente patrimonialista del da&ntilde;o se  encuentra divorciado de las pautas axiol&oacute;gicas que informan el derecho  en nuestros d&iacute;as.</p>
+<p>La Corte Suprema de la Naci&oacute;n ha dicho: "Cabe recordar, entonces, que el  valor de la vida humana no resulta apreciable con criterios  exclusivamente econ&oacute;micos. Tal concepci&oacute;n materialista debe ceder frente  a una comprensi&oacute;n integral de los valores materiales y espirituales,  unidos inescindiblemente en la vida humana y a cuya reparaci&oacute;n debe, al  menos, tender la justicia. No se trata, pues, de medir en t&eacute;rminos  monetarios la exclusiva capacidad econ&oacute;mica de las v&iacute;ctimas, lo que  vendr&iacute;a a instaurar una suerte de justicia distributiva de las  indemnizaciones seg&uacute;n el capital de aqu&eacute;llas o seg&uacute;n su capacidad de  producir bienes econ&oacute;micos con el trabajo. Resulta incuestionable que en  tales aspectos no se agota la significaci&oacute;n de la vida de las personas,  pues las manifestaciones del esp&iacute;ritu insusceptibles de medida  econ&oacute;mica integran tambi&eacute;n aquel valor vital de los hombres. Es, lo  transcripto, la ratio decidendi expuesta ya para el 26 de agosto de 1975  (Fallos: 292:428, 435, considerando 16; asimismo: Fallos: 303:820, 822,  considerando 2&deg;; 310:2103, 2111, considerando 10, y 312:1597, 1598,  entre muchos otros), y que el paso del tiempo y las condiciones de vida  que lo acompa&ntilde;aron no han hecho m&aacute;s que robustecer, sobre todo ante la  amenaza de hacer del hombre y la mujer, un esclavo de las cosas, de los  sistemas econ&oacute;micos, de la producci&oacute;n y de sus propios productos (Juan  Pablo II, Redemptor hominis, 52); la "incapacidad debe ser objeto de  reparaci&oacute;n, al margen de lo que pueda corresponder por el menoscabo de  [la] actividad productiva y por el da&ntilde;o moral, pues la integridad f&iacute;sica  en s&iacute; misma tiene un valor indemnizable" (A 2652. XXXVIII. "Recurso de  Hecho: Aquino Isacio", sent. del 21 de septiembre de 2004; "El Derecho",  tomo 209, p&aacute;g. 559).</p>
+<p>Es sabido que al tiempo de determinar prudencialmente el monto  indemnizatorio, todo tribunal debe suministrar los elementos necesarios  que permitan deducir las razones que mediaron para que arribara a dicha  suma dineraria y no a otra. Es decir, que ha de explicitarse de qu&eacute;  manera las pautas que se mencionan en las consideraciones del  pronunciamiento han incidido en la ulterior determinaci&oacute;n.-</p>
+<p>La carencia de la concreta acreditaci&oacute;n de la cifra de ingresos que  percib&iacute;a el fallecido, no reviste de alg&uacute;n modo impedimento en la  fijaci&oacute;n reparatoria que nos incumbe, pues m&aacute;s all&aacute; de que en el  ejercicio de establecer cuant&iacute;as indemnizatorias de este orden no debe  acudirse a c&aacute;lculos actuariales, tampoco es imprescindible esa prueba de  ingresos, pues son bastantes algunos elementos indispensables (vgr.  modo de vida, v&iacute;nculo familiar, labor desarrollada, etc.), para fijar  estas compensaciones, y, en definitiva, esa carencia de prueba del  quantum de las rentas del fallecido, impone -en el ejercicio  discrecional de la tarifaci&oacute;n- que el sentenciante acuda a criterios de  prudencia y equidad que regulan la materia (art. 165 tercera parte del  C.P.C.C.; arts. 1068, 1072, 1083, 1084, 1085 del C.Civil). (CCC. San  Nicol&aacute;s, 03/11/2015, Magall&aacute;n, Francisco Timoteo y otro c/ Juarez,  Fernando Roberto y otros s/ Da&ntilde;os y Perjuicios, JUBA SUM. B860904).-</p>
+<p>"...Cabe se&ntilde;alar que los art&iacute;culos 1084 y 1085 del C&oacute;digo Civil  establecen que tanto la c&oacute;nyuge como los hijos de la v&iacute;ctima -sin  distinguir si son menores o mayores- gozan de una presunci&oacute;n de da&ntilde;o,  determinando el primero lo que se debe resarcir y el segundo las  personas que pueden reclamar tales indemnizaciones, sin necesidad de  probar el da&ntilde;o que la ley presume, siendo el demandado quien debe  demostrar la inexistencia de este perjuicio econ&oacute;mico...".</p>
+<p>"...la dependencia del grupo familiar numeroso, su condici&oacute;n como jefe  del hogar, y teniendo en cuenta las carencias propias de los hogares  humildes, imponen un insoslayable esfuerzo en conjunto, que lejos de  habilitar una disminuci&oacute;n resarcitoria, ha de interpretarse en sentido  contrario, dado que &eacute;l tiene a su cargo el mayor peso productivo y su  muerte hace incierto el desempe&ntilde;o y el destino de todos los integrantes  del clan familiar . ..." CCC. San Mart&iacute;n, sala 2, 71088 11 RSD-320/16,  14/11/2016, BRIZUELA, NORA NIEVES C/ LA PRIMERA DE GRAND BOURG SATCI S/  DA&Ntilde;OS Y PERJUICIOS, JUBA SUM. B2005496.-</p>
+<p>La juez de grado al momento de cuantificar el rubro tiene en cuenta  todos los aspectos rese&ntilde;ados raz&oacute;n por la cual el monto fijado debe ser  confirmado.-</p>
+<p>A continuaci&oacute;n tratar&eacute; el agravio de la parte actora en cuanto  consideran exiguo el monto otorgado en concepto de da&ntilde;o moral a cada uno  de los hijos.-</p>
+<p>Que con relaci&oacute;n al da&ntilde;o moral, se ha destacado que &eacute;ste consiste en el  menoscabo de los sentimientos, los padecimiento f&iacute;sicos y espirituales,  las inquietudes y, en general, el sufrimiento o el dolor que padece la  persona como consecuencia del hecho perjudicial, independientemente de  cualquier repercusi&oacute;n de orden patrimonial (conf. Llamb&iacute;as, Jorge J.,  Tratado de derecho civil- Obligaciones, T&ordm; I, p&aacute;gs. 297 y ss., ed.  Perrot, Bs. As., 1983).-</p>
+<p>Se observa, entonces, que el da&ntilde;o moral va mucho m&aacute;s all&aacute; del pretium  doloris y no s&oacute;lo se traduce en sentimientos, situaciones ps&iacute;quicas  dolorosas, sino tambi&eacute;n en la p&eacute;rdida de afectos puntuales y hasta en la  aptitud para experimentar afectividad o en una imposibilidad para  encontrarse o arribar a una condici&oacute;n an&iacute;mica deseable, valiosa o  siquiera normal (Zavala de Gonz&aacute;lez, M., "Tratado de da&ntilde;os a las  personas - Disminuciones psicof&iacute;sicas", T&ordm; 2, p&aacute;g. 394, Astrea, 2009).  Con tal entendimiento, comprende las repercusiones espirituales y  ps&iacute;quicas del da&ntilde;o en la persona, en la inteligencia de que la persona  es un todo y no se puede separar completamente su psiquis de su faz  espiritual o existencial, etc. Se ha referido que el concepto de da&ntilde;o es  uno s&oacute;lo, m&aacute;s all&aacute; de todas las dimensiones, clasificaciones y  proyecciones del da&ntilde;o que los hombres del derecho realizan, precisamente  para aprehender su verdadera dimensi&oacute;n en las personas (Fr&uacute;goli, Mart&iacute;n  A., "Da&ntilde;o: conceptos, clasificaciones y autonom&iacute;as", Publ. DJ  05/01/2011, 1).-</p>
+<p>Por su propia naturaleza, de da&ntilde;o inmaterial, deviene de dif&iacute;cil  acreditaci&oacute;n, raz&oacute;n por la cual generalmente es presumido de las  circunstancias y efectos del hecho da&ntilde;oso.-</p>
+<p>En el presente caso, el v&iacute;nculo familiar lleva a colegir sin duda alguna  la verificaci&oacute;n de profundos padecimientos, dolor y sufrimiento en los  damnificados directos, que deben ser resarcidos por imperio del art.  1078 del C&oacute;d. Civ..</p>
+<p>Sobre la valuaci&oacute;n de este da&ntilde;o, el m&aacute;s alto Tribunal ha dejado asentado  que a los fines de la fijaci&oacute;n de su quantum debe tenerse en cuenta el  car&aacute;cter resarcitorio de este rubro, la &iacute;ndole del hecho generador de la  responsabilidad y la entidad del sufrimiento causado (CSJN, Fallos:  311:1018), y que no tiene necesariamente que guardar relaci&oacute;n con el  da&ntilde;o material, pues no se trata de un da&ntilde;o accesorio a &eacute;ste (CSJN,  Fallos: 312:1597).-</p>
+<p>Siendo ello as&iacute;, en este caso la muerte prematura del progenitor  conlleva un dolor cuya prueba deviene innecesaria por presumirse del  hecho de tratarse de damnificados directos contemplados por la norma del  citado art. 1078.-</p>
+<p>Aplicando los conceptos vertidos al rubro en an&aacute;lisis entiendo que la  suma fijada por la juez de grado se revela como exigua, raz&oacute;n por la  cual corresponde modificar el mismo y fijar el rubro en la suma de pesos  ciento cincuenta mil ($ 150.000) para cada uno de los hijos.</p>
+<p>Por ultimo corresponde trata el agravio del perito ingeniero mec&aacute;nico en relaci&oacute;n al monto de los honorarios regulados.</p>
+<p>Se se&ntilde;ala, en primer lugar que las pautas que deben guiar la regulaci&oacute;n  de los honorarios de los peritos en juicio son: a) proporci&oacute;n con la  regulaci&oacute;n de los dem&aacute;s profesionales intervinientes; b) complejidad del  trabajo realizado; y c) valor otorgado por el juzgador en la sentencia.</p>
+<p>Adem&aacute;s, siguiendo los precedentes de nuestro Superior Tribunal en casos  an&aacute;logos, los honorarios profesionales se establecen, en principio,  siguiendo las leyes arancelarias locales (S.C. LS 297: 097; LS 316: 038,  entre otros).</p>
+<p>Ello solo en principio pues hay que tener en cuenta, para llegar a una  justa aplicaci&oacute;n de la normativa, la directriz de la proporcionalidad de  los honorarios que corresponden a los t&eacute;cnicos auxiliares de la  justicia en relaci&oacute;n a los montos que se determinan para regular los  honorarios de los abogados. As&iacute; lo tiene dicho nuestro Superior Tribunal  en pac&iacute;fica jurisprudencia seguida por los jueces inferiores (ver  res&uacute;menes de fallos en JA 1994-III: 201).</p>
+<p>Aplicando estas pautas al caso en trato, se estima que los honorarios  regulados al perito debe ser confirmado ya que el mismo guarda relaci&oacute;n  con el monto de los honorarios regulados a los abogados que han  intervenido en el presente.-</p>
+<p>Por lo expuesto y si mi voto es compartido por mis colegas propiciar&eacute; el  rechazo del recurso de la citada en garant&iacute;a y el acogimiento parcial  del recurso de la parte actora.- </p>
+<p>As&iacute; voto.</p>
+<p>La Dra. Marina Isuani adhiere, por sus fundamentos, al voto que antecede.</p>
+<p>Sobre la segunda cuesti&oacute;n propuesta la Sra. Juez de C&aacute;mara Alejandra Orbelli dijo:</p>
+<p>Las costas de alzada deben imponerse a la citada en garant&iacute;a vencida (arts. 35 y 36 del C.P.C.).-</p>
+<p>As&iacute; voto.</p>
+<p>La Dra. Marina Isuani adhiere, por sus fundamentos, al voto que antecede.</p>
+<p>Con lo que se dio por concluido el presente acuerdo dict&aacute;ndose sentencia, la que en su parte resolutiva dice as&iacute;:</p>
+<p>SENTENCIA:</p>
+<p>Y VISTOS: Lo que resulta del acuerdo precedente, el Tribunal </p>
+<p>RESUELVE:</p>
+<p>1&deg;.- Hacer lugar parcialmente al recurso de apelaci&oacute;n de fs. 306 y en  consecuencia modificar el resolutivo de la sentencia de fs.292/300 el  cual quedar&aacute; redactado de la siguiente manera :" I.- Hacer lugar  parcialmente a la demanda planteada en autos por los se&ntilde;ores M. D. A.,  D. E. N. y R. A. N. en contra del Sr. Mario Rosario Castro y, en  consecuencia, condenar al demandado a hacer efectivo a los actores, en  el t&eacute;rmino de diez d&iacute;as de quedar ejecutoriada la presente, el pago de  la suma de pesos un mill&oacute;n treinta y un mil novecientos veinte ($  1.031.920) con m&aacute;s los intereses correspondientes, seg&uacute;n lo establecido  en los considerandos.-II.- Hacer extensiva la condena, en forma  concurrente, a la citada en garant&iacute;a Rio Uruguay Cooperativa de Seguros  Limitada, quien deber&aacute; responder s&oacute;lo dentro de los l&iacute;mites y  condiciones que surgen de la p&oacute;liza correspondiente y conforme los  lineamientos establecidos en los considerandos.- III.- Imponer las  costas a la parte demandada vencida.- IV.- Regular los honorarios  profesionales correspondientes a los Dres. Claudia Alejandra Lucero,  Paula A. Pereira, Federico A. Catanese, Maria Marta Menegazzo, Alejandra  Natalia Lanci, Hugo Nicol&aacute;s Lanci y Mart&iacute;n Vassellucci en las sumas  respectivas de pesos, conforme su efectiva participaci&oacute;n en autos, a la  fecha y sin perjuicio del IVA y complementos que correspondan.- V.-  Regular los honorarios profesionales correspondientes al perito Ing.  Luis Alberto Uceda y Sara Cristina Pesce en la suma de pesos conforme su  efectiva participaci&oacute;n en autos, a la fecha y sin perjuicio del IVA y  aportes previsionales que corresponda.-</p>
+<p>2&deg;. Desestimar el recurso de apelaci&oacute;n de fs. 312.</p>
+<p>3&deg;. Costas en la alzada a la citada en garant&iacute;a vencida.</p>
+<p>4&deg;. Regular los honorarios de la segunda instancia a los Dres. Federico  Catanesse, Mar&iacute;a Marta Menegazzo Alejandra Lanci y Leandro Lanci, en las  sumas de Pesos, a cada uno respectivamente a cargo de la citada en  garant&iacute;a vencido, (arts. 15, 4 y 31 Ley 3641) m&aacute;s I.V.A. respecto de los  profesionales que acrediten su condici&oacute;n de responsables inscriptos  ante la A.F.I.P.</p>
+<p>5&deg;. Desestimar el recurso de apelaci&oacute;n de fs. 304.</p>
+<p>NOTIF&Iacute;QUESE. BAJEN.</p>
+<p>Dra. Marina Isuani - Dra. Alejandra Orbelli.</p>
+<p>SE DEJA CONSTANCIA QUE LA PRESENTE RESOLUCION ES FIRMADA POR DOS  MAGISTRADOS ATENTO A ENCONTRARSE DE LICENCIA LA Dra. SILVINA MIQUEL  (ART. 88 Ap. III del C.P.C. LEY 3800).</p>
+<p>&nbsp;</p>
+</div>
+		
+<div id="pie" class="datos">
+ <p>Biblioteca  Martín Zapata - Informática Documental<br><span class="mas"><!--Desarrollo y Programación: <a href="mailto:aeluani@jus.mendoza.gov.ar">Ing. Amira Eluani</a>--></span></p>
+</div>
+
+<script language="javascript" type="text/javascript">
+
+</script>
+
+</body>
+</html>

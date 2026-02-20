@@ -1,0 +1,79 @@
+/* https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_blog_layout */
+* {
+	box-sizing: border-box;
+}
+
+/* Add a gray background color with some padding */
+body {
+	height: 100vh; 
+	font-family: Arial;
+	/*padding: 5px 20px;*/
+	width: 90%;
+	margin: 5px auto;
+	background: #f1f1f1;
+}
+
+
+/* Create two unequal columns that floats next to each other */
+/* Left column */
+.leftcolumn {   
+  float: left;
+  width: 75%;
+}
+
+/* Right column */
+.rightcolumn {
+  float: left;
+  width: 25%;
+  padding-left: 20px;
+}
+
+/* Fake image */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Add a card effect for articles */
+.card {
+   background-color: white;
+   padding: 20px;
+   margin-top: 20px;
+}
+
+.centrado {
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    
+}
+
+.card_img{
+   background-color: white;
+   padding: 20px 10px;
+   margin-top: 20px;
+}
+
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Footer */
+.footer {
+  padding: 5px 20px;
+  text-align: center;
+  background: #ddd;
+  margin: 20px 0 5px 0;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .rightcolumn {   
+    width: 100%;
+    padding: 0;
+  }
+}

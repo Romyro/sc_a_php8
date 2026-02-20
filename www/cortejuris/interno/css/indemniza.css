@@ -1,0 +1,87 @@
+/* CSS Document */
+#sonDatosI{display:none; margin-top:5px; border-top:4px solid #FFFFFF; padding-top:5px; }
+
+#Indemnizaciones{background-color:#FFFFCC;  }
+
+div.subcolumns{
+margin-top:1px; 
+margin-bottom:1px; 
+padding-top:5px;
+padding-bottom:5px;
+}
+
+.subcolumns div div textarea{height:40px; }
+.subcolumns div div textarea#hechos{height:100px; }
+
+
+.subcolumns div div input{width:90%; }
+.subcolumns div div select{width:95%; }
+
+input#ocupacion, input#reclamante, input#monto{width:97%; }
+
+select#caracter{width:98.5%; }
+
+input#b_abm.boton, input#b_Limpiar.boton, input#b_Cancelar.boton{width:20%; }
+
+div.subcolumns div div label{color: #336699; font-weight:normal; }
+
+#esRespuestaI{text-align:center; }
+
+
+/*.box4*/ .lineaTop{text-align:right; background-color:#F0F8FF; z-index:10; }
+
+/*.box4*/ .lineaTop ul li{margin:3px 1px 3px 0; padding:3px 15px 3px 5px; display:inline; text-align:left; border-left:1px solid #336699; border-right:0px; }
+
+/*.box4*/ div.lineaTop ul li a.linki{font-weight:bold; color:#0000FF; }
+
+img{border:0; }
+
+#cuerpo #esidF{color:#FFFFFF; display:none; }
+
+
+.box4 div.subcolumns div div{font-size:83%; font-weight:bold; border:1px dotted #CCCCCC;padding:5px; border-right-width:0;  }
+.box4 div.subcolumns div div label{font-size:85%; font-weight:normal; }
+/*.box4 {border-top:3px solid #336699; border-right:1px solid #336699; border-bottom:3px solid #336699; border-left:3px solid #336699;   }*/
+.box4 {border:1px solid #336699; margin:20px 8px 20px 15px; }
+
+
+#lasLesiones a, #dLug a, #losHechos a, #datosReclamante a, #losReclamantes div div div div a,
+#lasLesiones a:link, #dLug a:link, #losHechos a:link, #datosReclamante a:link, #losReclamantes div div div div a:link,
+#lasLesiones a:hover, #dLug a:hover, #losHechos a:hover, #datosReclamante a:hover, #losReclamantes div div div div a:hover,
+#lasLesiones a:visited, #dLug a:visited, #losHechos a:visited, #datosReclamante a:visited, #losReclamantes div div div div a:visited
+{color: #0000FF; font-size: 75%; font-weight: bold; text-decoration: none; cursor:pointer; }
+
+#losReclamantes div div div div a{font-size:68.8%;}
+
+
+#lasLesiones a:hover, #dLug a:hover, #losHechos a:hover, #datosReclamante a:hover, #losReclamantes div div div div a:hover{text-decoration:underline; }
+
+.alineaD{text-align:right; }
+.alineaI{text-align:left;}
+
+#agregaI a, #agregaI a:link, #agregaI a:visited, #agregaI a:hover{color: #0000FF; font-weight: bold; text-decoration: none; cursor:pointer; }
+#agregaI a:hover{text-decoration:underline; }
+
+#sonHechosI, #sonLesiones {margin:10px 5% 10px 5%; }
+#sonHechosI, #sonLesiones {display:none; }
+
+select#tipolesion{width:99%; }
+
+#elHecho{font-size:75%; margin-bottom:10px; border-bottom:1px dotted #666666; text-align:justify; padding:10px; }
+
+#elHecho label{font-size:93.8%; margin-bottom:0; padding-bottom:0; font-weight:bold; color:#666666; }
+
+#esAgrega{padding:5px 15px 5px 5px; text-align:right;}
+
+html body div#contenedor div#cuerpo div#sonLesiones div#datosReclamante div#lasLesiones div#dLugares.subcolumns div.c100l div#losLugares.subcc span#Cabeza_Cráneo.listado b{font-size:10px;}
+
+
+/*BOTON*/
+#esAgrega input#b_agregarI{background-image:url(/cortejuris/images/add25x20.gif); background-repeat:no-repeat; background-position:2px; height:28px; padding-left:30px; padding-right:5px; width:80px; font-size:68.8%;}
+
+#botoneraI{display:none; }
+
+
+/*FECHA */
+#fechaI{width:100px; padding:2px 1px; text-align:right; }
+#lanzadorI{width:auto; margin:5px; font-weight:bold; }

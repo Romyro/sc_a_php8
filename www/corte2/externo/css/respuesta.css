@@ -1,0 +1,98 @@
+/* CSS Document */
+
+/* ALINEACION */
+#esRespuesta .ficha{text-align:justify; }
+
+#esRespuesta .ficha .materia,
+#esRespuesta #sonFichas .ficha span.saij,
+#esRespuesta #sonFichas .ficha span.subido
+{text-align:right; }
+
+/* BOLD */
+#esRespuesta .ficha .materia,
+#esRespuesta .ficha .voces, #esGif
+{font-weight:bold; }
+
+/* BACKGROUND-COLOR */
+#esRespuesta div.subcolumns,
+#esRespuesta div.info, #esGif {background-color: #FAFAFA;}
+#esRespuesta #sonFichas .ficha span.saij{background-color:#F9FDFF; }
+/*#esRespuesta #sonFichas .ficha span.subido{background-color:#F3F8F4; }*/
+
+/* BORDES */
+#esRespuesta .ficha{border-bottom:1px solid #000000; }
+
+/* DISPLAY */
+#esRespuesta .ficha span{display:block; }
+#esRespuesta, #esSql, #encontrados, #esGif{display:none; }
+
+/* FONT-COLOR */
+.info,
+#esRespuesta #sonFichas .ficha span.subido{color:#9D9D00; }
+#esSql, #encontrados{color:#FFFFFF; }
+
+/* FONT-SIZE */
+#esRespuesta .ficha span.linea,
+#esGif{font-size:75%; }
+
+#esRespuesta div.info{font-size:81.3%; }
+
+#esRespuesta #sonFichas .ficha span.subido,
+#esRespuesta #sonFichas .ficha span.saij{font-size:68.8%; }
+
+/* MARGENES */
+#esRespuesta,
+#esRespuesta div, 
+#esRespuesta .ficha span,
+#esRespuesta div.subcolumns,
+#esRespuesta div.subcolumns div,
+#esRespuesta div.subcolumns div div.subcl,
+#esRespuesta div.info, #esGif,
+#esRespuesta #sonFichas .ficha span.saij
+{margin:0; }
+
+#esRespuesta div,
+#esRespuesta .ficha span{margin:7px 0; }
+#esRespuesta .ficha span.texto{margin:10px 0; }
+#esRespuesta .ficha span.linea{margin:0; }
+
+#esRespuesta #sonFichas .ficha span.saij{margin-top:-5px; }
+
+
+
+/* PADDING */
+#esRespuesta, #esRespuesta div, #esRespuesta .ficha span,
+#esRespuesta div.subcolumns,
+#esRespuesta div.subcolumns div
+{padding:0; }
+
+#esRespuesta div {padding:5px 10px 20px 10px; }
+
+#esRespuesta div.subcolumns div div,
+#esRespuesta div.info, #esGif{padding:5px; }
+
+#esRespuesta div.info, #esGif{padding-left:10px; }
+
+
+/* LINKS */
+
+
+#esRespuesta div.subcolumns div div a,
+#esRespuesta div.subcolumns div div a:link,
+#esRespuesta div.subcolumns div div a:visited,
+#esRespuesta div.subcolumns div div a:hover,
+#esRespuesta div.subcolumns div div .bt_inactivo{
+background-color: #CCCCCC;
+background-image:url(/corte2/externo/imagenes/bt_gris.png);
+background-repeat: repeat-x;
+margin:1px;
+padding:4px 5px;
+text-align: center;
+text-decoration:none;
+color:#0000FF;
+font-size:81.3%;
+font-weight:normal;
+}
+
+#esRespuesta div.subcolumns div div a code{color:#0000FF; }
+#esRespuesta div.subcolumns div div .bt_inactivo{color:#FFFFFF; }

@@ -1,0 +1,43 @@
+/* CSS Document */
+#sonDatosI{display:none; margin-top:5px; border-top:4px solid #FFFFFF; padding-top:5px; }
+
+#Indemnizaciones{background-color:#FFFFCC;  }
+
+
+#dMasI.subcolumns,
+#dMas1I.subcolumns,
+#dMas2I.subcolumns,
+#dMas3I.subcolumns{
+margin-top:1px; 
+margin-bottom:1px; 
+padding-top:5px;
+padding-bottom:5px;
+}
+
+#dMasI.subcolumns div div input, #dMasI.subcolumns div div select,
+#dMas1I.subcolumns div div input, #dMas1I.subcolumns div div select,
+#dMas2I.subcolumns div div input, #dMas2I.subcolumns div div select,
+#dMas3I.subcolumns div div input, #dMas3I.subcolumns div div select{width:90%; }
+
+div.subcolumns div div label{color: #336699; font-weight: bold; }
+
+#especifico{display:none; }
+
+#esRespuestaI{/*margin:30px 20px 30px 40px; */text-align:center; }
+
+
+/*.box4*/ .lineaTop{text-align:right; background-color:#F0F8FF; z-index:10; }
+
+/*.box4*/ .lineaTop ul li{margin:3px 1px 3px 0; padding:3px 15px 3px 5px; display:inline; text-align:left; border-left:1px solid #336699; border-right:0px; }
+
+/*.box4*/ div.lineaTop ul li a.linki{font-weight:bold; color:#0000FF; }
+
+img{border:0; }
+
+#cuerpo #esidF{color:#FFFFFF; display:none; }
+
+
+.box4 div.subcolumns div div{font-size:83%; font-weight:bold; border:1px dotted #CCCCCC;padding:5px; border-right-width:0;  }
+.box4 div.subcolumns div div label{font-size:85%; font-weight:normal; }
+/*.box4 {border-top:3px solid #336699; border-right:1px solid #336699; border-bottom:3px solid #336699; border-left:3px solid #336699;   }*/
+.box4 {border:1px solid #336699; margin:20px 8px 20px 15px; }

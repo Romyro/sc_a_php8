@@ -1,0 +1,59 @@
+/* CSS Document */
+@charset "iso-8859-1";
+
+.subcolumns{ width:100%; overflow:hidden; text-align:left; }
+  
+.subcolumns_oldgecko { width:100%; float:left; }
+
+.c03l, .c05l, .c06l, .c07l, .c09l, 
+.c10l, .c13l, .c20l, .c30l, .c35l, 
+.c36l, .c40l, .c45l, .c80l {float:left; }
+  
+.c03r, .c05r, .c06r, .c07r, .c09r, 
+.c10r, .c13r, .c20r, .c30r, .c35r, 
+.c36r, .c40r, .c45r, .c80r {float:right; margin-left:-5px; }
+
+.c03l, .c03r {width:3%; }
+.c05l, .c05r {width:5%; }
+.c06l, .c06r {width:6%; }
+.c07l, .c07r {width:7%; }
+.c09l, .c09r {width:9%; }
+.c10l, .c10r {width:10%; }
+.c13l, .c13r {width:10%; }
+.c20l, .c20r {width:20%; }
+.c30l, .c30r {width:30%; }
+.c35l, .c35r {width:35%; }
+.c36l, .c36r {width:36%; }
+.c40l, .c40r {width:40%; }
+.c45l, .c45r {width:45%; }
+.c80l, .c80r {width:80%; }
+
+.subc {padding:0 0.5em; }
+.subcl{padding:0 0 0 0.5em; text-align:left; }
+.subcr{padding:0 0.2em 0 0; text-align:right; font-size:95%; font-weight:bold; color:#666666; }
+  
+.subc h6 {font-size:90%; font-weight:bold; margin:4px 0; padding:0; display:block; }
+.subcl h6 {font-size:90%; font-weight:bold; margin:4px 0 4px -5px; padding:0; display:block; }
+.subc label {font-size:95%; margin:4px 0; padding:0; display:block; }
+.subcl label{font-size:95%; margin:4px 0; padding:0; }
+
+
+
+.equalize, .equalize .subcolumns { overflow:visible; display:table; table-layout:fixed; }
+.equalize > div {
+display:table-cell;
+float:none; 
+margin:0; 
+overflow:hidden;
+vertical-align:top;
+}
+
+.coolsubcol {
+color:#666;
+background: #f9f9f9;
+/*padding-top:15px;*/
+border-top: 2px #efefef solid;
+}
+
+.coolsubcol .subcl {padding: 0 0 0 10px; }
+.coolsubcol .subcr {padding: 0 10px 0 10px; }

@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_bAutores" value="name:id_autor;datatype:int,name:apellido;datatype:string,name:nombre;datatype:string,name:falta;datatype:datetime" />
+	<infoitem key="UD_autorViejo" value="name:id_ejemplar;datatype:int,name:inventario;datatype:int,name:tipo;datatype:blob,name:tomo;datatype:int,name:titulo;datatype:string,name:autor;datatype:blob,name:editorial;datatype:string,name:ano;datatype:year,name:paginas;datatype:int,name:ubicacion;datatype:string,name:unidades;datatype:int,name:isbn;datatype:string,name:direccion;datatype:string,name:coordinacion;datatype:string,name:ej_observaciones;datatype:string,name:ej_fealta;datatype:datetime,name:estado;datatype:blob,name:revista;datatype:string" />
+</info>

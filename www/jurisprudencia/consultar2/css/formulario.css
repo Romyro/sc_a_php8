@@ -1,0 +1,30 @@
+/* CSS Document */
+@media screen, projection{
+.subcr label,
+.subc label{font-size:70%;}
+
+.subc label{width:100%; display:block; text-align:right; }
+
+.subc input{width:99%; font-size:80%; padding:0.1%; }
+
+.subcl input.x{color:#FF0000; font-weight:bold; font-size:75%; padding:1%;}
+
+
+.subc select{width:100%; font-size:80%; padding:0.1%; }
+
+input.menor{width:80%; }
+input.minimo{width:90%; }
+#lanzador.x{width:7%;color:#FF0000; font-weight:bold; font-size:75%; padding:0 1%;}
+
+#sonDatos #dBot.subcolumns{margin-top:20px; padding-top:10px; border-top:1px dotted #7F9DB9; }
+#sonDatos #dBot.subcolumns .c65r .subcl input{width:40%; }
+
+#esSql, #encontrados{display:none;}
+
+
+h3#esFuero{margin-bottom:10px; padding-left:5px; }
+
+input#bBusca,
+input#bBorra, 
+select#mostrar {font-size:0.80em; }
+}

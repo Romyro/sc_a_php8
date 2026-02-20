@@ -1,0 +1,79 @@
+'<html>'
+'<head>'
+'<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Resultados de Búsqueda</title>
+</head>'
+'<body bgcolor="#cccc99" text="#000000" link="#0033FF" vlink="#6600CC" alink="#FF3333"><font face="times new roman, times">'
+'<body>'
+
+IF V103='' THEN 
+'<center><table border="0">
+<tr><td>', if v1031=v1001 then if v115='uno' then '<p><a href="/consultas/juris_1.htm">', else 
+'<p><a href="/consultas/juris_2.htm">',fi, 'Volver a Búsquedas</a></p></td>',fi
+'<td><center>','*** <font color="#000FFF"><u>Mostrando:</u><b> ',v1001,'</b> de un total de: <b>',v1002,'</b></font> ***',
+'</center></td></tr></table></center>','<br><br>',
+
+'<b>"<u> DATOS DEL SUMARIO </u>" Nº: </b>',v17,'&nbsp&nbsp&nbsp   Fallo Nº: ',V104,'&nbsp&nbsp&nbsp&nbspReg.Nº: ',mfn(5)'<br>'
+'<b>Materia   : </b>',IF V20='' THEN ' *** ',else v20,FI,'<br>'
+'<b>Voces &nbsp&nbsp&nbsp : </b>','<b><em>',(V08(13,13)+| - |), '</b></em><br>',
+IF P(V07) THEN '<b>Referencias Normativas: </b><br>',
+(V07^T,| Nº |,V07^N,|: |V07^D,|-|,V07^M,|-|,V07^F,| Art. |,V07^A,
+IF V07^O:'3' THEN ' ter',ELSE IF V07^O='4' THEN ' cuar',ELSE IF V07^O='2' THEN ' bis',ELSE | |V07^O,FI,FI,FI,IF V07^H<>'0000' THEN | al |v07^h,IF V07^X='3' THEN ' ter',ELSE IF V07^X='4' THEN ' cuar',ELSE IF V07^X='2' THEN ' bis',ELSE | |V07^X,FI,FI,Fi,FI,| Inc./Ap.: |V07^I,| Prov.: |,v07^P,'<br>'),
+FI,'<br>',V09,'<br><br>',
+REF(L("F"V104),'<b>','" <u>DATOS DEL FALLO</u> "','</b>','&nbspFecha:', v03^D,'-', v03^M,'-', V03^F,'<br>','<b>Carátula: </b>'V01,'- ',V02,IF P(V18) THEN ' c/ ',V18,FI,' p/ ',V19,'<br>',
+IF V10='SC' THEN 'Suprema Corte Sala: ',V12,ELSE IF V10:'CC' THEN 'Cámara Civil- ',FI,IF V10:'CR' THEN 'Cámara Penal- ',FI,IF V10:'CT' THEN 'Cámara Laboral- ',FI,V10*2,' - Circ.: ',IF V11='' THEN '1',ELSE V11,FI,FI,
+'&nbsp&nbsp- Ubicado en el Libro de ',IF V13='S' THEN 'Sentencias: ',ELSE 'Autos: ',FI,'<b>',V100^L*1,' Pag. ',V100^N,'</b><br>',
+'<b>Magistrados: </b>',(V04+| - |)'<br>',
+IF P(V214) THEN '<b>Disidente: </b>',V214,'<br>',fi,IF V14<>'' THEN 'Otras Ref. : ',V14'<br>',FI,IF P(V15) THEN '<b>Publicaciones: </b>',
+v15,'<br>',FI,'<u><b>',
+'Sumarios Relacionados:</u></b>&nbsp&nbsp',(V103+|-|),'<br>'),'<hr>',
+
+IF (VAL(V1032)=VAL(V1001)) and (val(v1001)<>val(v1002)) THEN 
+'<center><table border="1">
+<tr>
+	<td><center>Salir</center></td>
+	<td><center>Mov. Internos</center></td></tr>
+<tr>
+	<td>', If v115='uno' then '<p><a href="/consultas/juris_1.htm">Volver a Búsquedas</a></p>', else '<p><a href="/consultas/juris_2.htm">Volver a Búsquedas</a></p>',fi,'</td>'
+'<td>'
+IF val(v1032)<val(v1002) then
+'<form name="uno" action=wwwi32.exe/[in=param.in] method=post>
+<p><input type="hidden" name="tag113" size="55" value='v1051,'></p>
+<p><input type="hidden" name="T1" size="55" value='v1021,'></p>
+<p><input type="hidden" name="tag110" size="55" value=',f(val(v1032)+1,0,0)'></p>
+<p><input type="hidden" name="tag111" size="55" value=',f(val(v1032)+10,0,0)'></p>
+<p><input type="hidden" name="tag112" size="55" value=',f(val(v112)+1,0,0)'></p>
+<p><input type="hidden" name="tag115" size="55" value=',v115,'></p>
+<center><input type=submit value="Siguiente Grupo"></center></form>',fi,
+
+IF val(v1031)>5 THEN
+'<form name="dos" action=wwwi32.exe/[in=param.in] method=post>
+<p><input type="hidden" name="tag113" size="55" value='v1051,'></p>
+<p><input type="hidden" name="T1" size="55" value='v1021,'></p>
+<p><input type="hidden" name="tag110" size="55" value=',f(val(v1031)-10,0,0)'></p>
+<p><input type="hidden" name="tag111" size="55" value=',f(val(v1032)-10,0,0)'></p>
+<p><input type="hidden" name="tag112" size="55" value=',f(val(v112)-1,0,0)'></p>
+<p><input type="hidden" name="tag115" size="55" value=',v115,'></p>
+<center><input type=submit value="Grupo Anterior"></center></form>', 
+fi,'</table>',FI,
+
+if (val(v1001)=val(v1002)) and (val(v1031)>2) then
+'<center><table border="1">
+<tr>
+	<td><center>Salir</center></td>
+	<td><center>Mov. Internos</center></td></tr>
+<tr>
+	<td>',if v115='uno' then '<p><a href="/consultas/juris_1.htm">', else 
+'<p><a href="/consultas/juris_2.htm">',fi, 'Volver a Búsquedas</a></p></td>'
+'<td>'
+
+'<form name="dos" action=wwwi32.exe/[in=param.in] method=post>
+<p><input type="hidden" name="tag113" size="55" value='v1051,'></p>
+<p><input type="hidden" name="T1" size="55" value='v1021,'></p>
+<p><input type="hidden" name="tag110" size="55" value=',f(val(v1031)-10,0,0)'></p>
+<p><input type="hidden" name="tag111" size="55" value=',f(val(v1032)-10,0,0)'></p>
+<p><input type="hidden" name="tag112" size="55" value=',f(val(v112)-1,0,0)'></p>
+<p><input type="hidden" name="tag115" size="55" value=',v115,'></p>
+<center><input type=submit value="Grupo Anterior"></center>
+</form></td></tr>',fi,
+FI,

@@ -1,0 +1,134 @@
+/* Lato y Roboto - normales - bold e italic */
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 100%;
+	font-family: 'Lato', sans-serif;;
+	color: #000;
+	line-height:1.5;
+	/*font-size: 18px;*/
+}
+
+body {
+	width: 100%;	
+	background-color: #FFFFFF;
+}
+
+::before, ::after {box-sizing:inherit; }
+
+
+h1{
+	font-size: 2em; 		/* 32 px */
+} 		
+
+h2{
+	font-size: 1.5em;		/* 24 px */ 
+	display:inline-block; 
+}
+
+h3{
+	font-size: 1.17em !important; 		/* 18.72 px */
+	margin-top: 0.83em !important;
+}		
+
+h4{
+	font-size: 1em;			/* 16 px */	
+	margin-top: 0.83em;
+}
+
+h5{
+	font-size: .83em; 		/* 13.28 px */
+/*	margin-top: 1.67em; */
+}
+
+h6{
+	font-size: .67em; 		/* 10.72 px */
+	margin-top: 2.33em;
+}	
+
+
+h1, .h1, h2, .h2, h3, .h3 {
+ /* margin-top: 36px;
+  margin-bottom: 18px;*/
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 46px;
+}
+
+
+.row::after {content: ""; display: table; clear: both; }
+
+.izq {text-align:left; }
+.cen {text-align:center; }
+.der {text-align:right; }
+.jus {text-align:justify }
+
+
+
+.fijo {
+	/*top: 0;
+	overflow: hidden;
+	position: sticky;
+	position: -webkit-sticky;
+	background-image: linear-gradient(to bottom, #b9d9f2, #a8cfee, #96c5eb, #85bce7, #72b2e4);
+	background-color: #BCD2E7;
+	background-color:#F1F1F1;*/
+	padding: 0px 5px 0px 5px;
+}
+
+
+
+.hnav {
+	overflow: hidden;
+	background-color: #92CAEA;
+	background-color: #B5D3E6;
+	border-radius:5px;
+	box-shadow: 5px 5px 5px 0px rgba(149,149,149,0.75);
+	-webkit-box-shadow: 5px 5px 5px 0px rgba(149,149,149,0.75);
+	-moz-box-shadow: 5px 5px 5px 0px rgba(149,149,149,0.75);
+	margin-bottom: 10px;
+}
+
+.hnav a {
+  float: left;
+  color: #000000;
+  text-align: center;
+  padding: 8px 10px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.hnav a:hover,
+.hnav a.active {
+  border-radius: 5px;
+  background-color: #2896D5;
+  color: #FFFFFF !important;
+}
+
+
+.hnav a.nohabil {
+	cursor:default;
+}
+
+.hnav a.nohabil:hover {
+  border-radius: 0;
+  background-color: transparent;
+  color: #000000 !important;
+
+}
+
+
+
+
+#sql { display: none; color:#FFF; background-color:#FFF; }
+

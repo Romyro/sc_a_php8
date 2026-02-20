@@ -1,0 +1,55 @@
+/* CSS Document */
+#sTe{
+z-index:3; 
+position:absolute;
+padding:5px;
+right:0px;
+top:130px;
+left:400px;
+visibility:hidden;
+width:40%;
+background-color:#595959;
+height:353px;
+max-height:352px;
+display:none; 
+margin-right:5px;
+cursor:move;
+}
+
+#sTe div{text-align:right; padding:5px 10px; color:#FFFFFF; font-size:75%; }
+
+#sTe div span.rojo a{color:#FF0000; }
+
+#sTe #internoT{padding:5px; overflow:auto; height:295px; max-height:294px; z-index:3; 
+font-size:75%; text-align:left; }
+
+#sTe #internoT a, #sTe #internoT a:link,
+#sTe #internoT a:visited, #sTe #internoT a:hover{color:#ECE9D8; text-decoration:none; }
+#sTe #internoT a:hover{color:#FFFFFF; background-color:#FAD160; }
+
+#elTe.subl div{font-size:75%; }
+#elTe.subl div a, #elTe.subl div a:link,
+#elTe.subl div a:visited, #elTe.subl div a:hover{color:#FF0000; text-decoration:none; font-weight:bold; }
+
+/*.drag, .list{width:90%; }
+
+.drag{
+z-index: 100;
+position:absolute;
+opacity: .50;
+filter: alpha(opacity=50);
+background-color:#F5F3EA;
+}
+*/
+.list{
+position:relative;
+z-index: 1;
+opacity: 1;
+filter: alpha(opacity=100);
+top: 0px;
+left: 0px;
+background-color:#FFFFFF;
+}
+/*<div id="sTe" style="z-index: 3; position: absolute; padding: 5px; right: 0px; top: 52px; visibility: hidden; width: 40%; background-color: rgb(102, 153, 204); height: 300px; max-height: 299px; display: none; margin-right: 0pt;"></div>
+
+<div id="internoT" style="overflow:auto;height:298px;max-height:277px; z-index:3;font-size:85%;  ">*/

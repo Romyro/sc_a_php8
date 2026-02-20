@@ -1,0 +1,191 @@
+@charset "utf-8";
+*{margin:0; padding:0; box-sizing:border-box; font-family: 'Font Awesome 5 Free', Arial, Helvetica, sans-serif; font-size:100%;   }
+
+body{width:100%; margin:0 auto; border-top:5px solid #5480B9; /*border-bottom:5px solid #5480B9;*/ background-color:#FFFFFF; height:100%; }
+
+::before, ::after{box-sizing:inherit;}
+
+.header{padding:5px 0; }
+
+#navbar {
+  overflow: hidden;
+  background-color: #34495E;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#navbar a {
+  float: left;
+  color: #F2F2F2;
+  text-align: center;
+  padding: 10px 16px;
+  text-decoration: none;
+}
+
+#navbar a:hover{background-color:#2D3E50; }
+#navbar a.active{background-color:#1189DD;  }
+
+
+.content{padding:16px 30px; }
+
+.sticky{position:fixed; top:0; width:100%;  }
+
+.sticky + .content{padding-top:60px; }  
+
+.row::after{content: ""; display: table; clear: both; }
+
+.imagen{height:auto; vertical-align:middle; border:0; }
+
+ul.breadcrumb{background-image:url(../../../sij/doctrina/images/arrow_breadcrumb.png); background-color:#F1F1F1;
+background-repeat:no-repeat; background-position: 7px 12px; background-size: 12px 12px; margin:5px 0 10px 0;
+padding: 5px 5px 5px 25px; font-size:15px; line-height:25.2px; font-weight:500; z-index:0; }
+
+ul.breadcrumb li{display: inline-block; font-size: 15px; color:#939eb4; line-height:180%; }
+
+ul.breadcrumb li+li:before{padding: 5px; color: #939eb4; content: "/\00a0"; }
+
+ul.breadcrumb li a{color: #2980b9; line-height:25.2px; font-size:15px; text-decoration:none; }
+ul.breadcrumb li a:hover{color: #01447e; text-decoration: underline; }
+
+.c01, .c02, .c03, .c04, .c05, .c06, .c07, .c08, .c09, .c10, .c11, .c12, .c13, .c14, .c15, .c16, .c17, .c18, .c19, .c20, .c21, .c22, .c23, .c24, .c25, .c26, .c27, .c28, .c29, .c30, .c31, .c32, .c33, .c34, .c35, .c36, .c37, .c38, .c39, .c40, .c41, .c42, .c43, .c44, .c45, .c46, .c47, .c48, .c49, .c50, .c51, .c52, .c53, .c54, .c55, .c56, .c57, .c58, .c59, .c60, .c61, .c62, .c63, .c64, .c65, .c66, .c67, .c68, .c69, .c70, .c71, .c72, .c73, .c74, .c75, .c76, .c77, .c78, .c79, .c80, .c81, .c82, .c83, .c84, .c85, .c86, .c87, .c88, .c89, .c90, .c91, .c92, .c93, .c94, .c95, .c96, .c97, .c98, .c99, .c100 {float:left; margin-top:3px;}
+
+.c01{width:1%;}
+.c02{width:2%;}
+.c03{width:3%;}
+.c04{width:4%;}
+.c05{width:5%;}
+.c06{width:6%;}
+.c07{width:7%;}
+.c08{width:8%;}
+.c09{width:9%;}
+.c10{width:10%;}
+.c11{width:11%;}
+.c12{width:12%;}
+.c13{width:13%;}
+.c14{width:14%;}
+.c15{width:15%;}
+.c16{width:16%;}
+.c17{width:17%;}
+.c18{width:18%;}
+.c19{width:19%;}
+.c20{width:20%;}
+.c21{width:21%;}
+.c22{width:22%;}
+.c23{width:23%;}
+.c24{width:24%;}
+.c25{width:25%;}
+.c26{width:26%;}
+.c27{width:27%;}
+.c28{width:28%;}
+.c29{width:29%;}
+.c30{width:30%;}
+.c31{width:31%;}
+.c32{width:32%;}
+.c33{width:33%;}
+.c34{width:34%;}
+.c35{width:35%;}
+.c36{width:36%;}
+.c37{width:37%;}
+.c38{width:38%;}
+.c39{width:39%;}
+.c40{width:40%;}
+.c41{width:41%;}
+.c42{width:42%;}
+.c43{width:43%;}
+.c44{width:44%;}
+.c45{width:45%;}
+.c46{width:46%;}
+.c47{width:47%;}
+.c48{width:48%;}
+.c49{width:49%;}
+.c50{width:50%;}
+.c51{width:51%;}
+.c52{width:52%;}
+.c53{width:53%;}
+.c54{width:54%;}
+.c55{width:55%;}
+.c56{width:56%;}
+.c57{width:57%;}
+.c58{width:58%;}
+.c59{width:59%;}
+.c60{width:60%;}
+.c61{width:61%;}
+.c62{width:62%;}
+.c63{width:63%;}
+.c64{width:64%;}
+.c65{width:65%;}
+.c66{width:66%;}
+.c67{width:67%;}
+.c68{width:68%;}
+.c69{width:69%;}
+.c70{width:70%;}
+.c71{width:71%;}
+.c72{width:72%;}
+.c73{width:73%;}
+.c74{width:74%;}
+.c75{width:75%;}
+.c76{width:76%;}
+.c77{width:77%;}
+.c78{width:78%;}
+.c79{width:79%;}
+.c80{width:80%;}
+.c81{width:81%;}
+.c82{width:82%;}
+.c83{width:83%;}
+.c84{width:84%;}
+.c85{width:85%;}
+.c86{width:86%;}
+.c87{width:87%;}
+.c88{width:88%;}
+.c89{width:89%;}
+.c90{width:90%;}
+.c91{width:91%;}
+.c92{width:92%;}
+.c93{width:93%;}
+.c94{width:94%;}
+.c95{width:95%;}
+.c96{width:96%;}
+.c97{width:97%;}
+.c98{width:98%;}
+.c99{width:99%;}
+.c100{width:100%;}
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+#irArriba{display: none; position: fixed; bottom: 20px; right:5px; z-index: 99; font-size:24px; border: none; outline: none; color:#2980B9; cursor:pointer; 
+line-height:normal; margin:0; padding:0; background-color:transparent; }
+
+#irArriba:hover{color:#555; }
+
+#pie{
+	text-align:right; 
+	margin-top: 50px;
+	padding:10px 15px 5px 15px; 
+	font-size:12px; 
+	line-height:normal; 
+	border-top: 2px solid #f1f1f1;
+	/*position:absolute;
+	bottom:0;
+	right:0;
+	width:100%;
+	background-color:#FFF;
+	border-bottom:5px solid #5480B9;*/
+}
+#pie p, #pie p br{color:#939eb4; }
+#pie p a{font-size:inherit; line-height:inherit; }
+
+
+
+
+@media screen and (max-width: 600px){
+
+*{padding:0; margin:0; /*line-height:normal;*/}
+
+.imagen{height:40px; }
+.header, .breadcrumb, #pie{display:none; }
+#navbar a:not(:first-child){display: none; }
+#content.content{padding:25px 0 !important; }
+
+}
+

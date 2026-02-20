@@ -1,0 +1,64 @@
+
+#esLateral {
+position: fixed;
+top: 50%;
+right: 0;
+transform: translateY(-50%);
+z-index: 1000; /* Asegura que el contenedor esté encima de otros elementos */
+
+}
+
+#esLateral button {
+  position: absolute;
+  right: -110px;
+  transition: 0.3s;
+  padding: 10px 5px 10px 20px;
+  width: 130px;
+  text-decoration: none;
+  font-size: 14px;
+  color: white;
+  border-radius: 5px 0 0 5px;
+  border:none;
+}
+
+#esLateral button:hover {
+  right: 0;
+  text-align: left;
+}
+
+
+#scrollToTopBtn {
+  top: 0px;
+  background-color: #04AA6D;
+  opacity: 0; /* Oculto inicialmente */
+}
+
+#scrollToTopBtn.show {
+	opacity: 1; /* Mostrar el botón cuando se desplaza hacia abajo */
+}
+
+#bderechaNeoS {
+  top: 40px;
+  background-color: #2196F3;
+  opacity: 0; /* Oculto inicialmente */
+}
+
+#bderechaNeoS.show {
+	opacity: 1; /* Mostrar el botón*/
+}
+
+#scrollToBottomBtn {
+  top: 80px;
+  background-color: #f44336;
+  opacity: 0; /* Oculto inicialmente */
+}
+
+#scrollToBottomBtn.show {
+	opacity: 1; /* Mostrar el botón cuando se desplaza hacia abajo */
+}
+
+#contact {
+  top: 120px;
+  background-color: #555;
+	display: none;
+}

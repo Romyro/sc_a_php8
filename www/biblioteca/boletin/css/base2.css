@@ -1,0 +1,75 @@
+/* CSS Document */  
+*{box-sizing:border-box; margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; }
+
+body{width:95%; margin:0 auto; padding:0 20px; border-top:4px solid #5480B9 ;}
+
+#top{background-image:url(../images/logo_biblio.png); background-position:0 0; 
+background-repeat:no-repeat; height:auto; min-height:88px; background-size:auto; }
+
+.menuh{
+  overflow: hidden;
+  background-color:#34495E;
+}
+
+.menuh a{font-family:Arial, Helvetica, sans-serif;
+  float: left;
+  display: block;
+  color:#FFFFFF;
+  text-align:center;
+  padding:8px 16px;
+  text-decoration: none;
+  font-size:14px;
+  line-height:24px; 
+}
+
+.menuh a:hover {
+  background-color: #2d3e50;
+  color: #FFFFFF;
+}
+
+.menuh a.active {
+  background-color:#b83e22;
+  color: white;
+}
+
+.menuh .icon {
+  display: none;
+}
+
+.menuh a img{height: auto; border:0;
+vertical-align: middle; max-height:22px; min-width:22px; }
+
+/* Clear floats after the columns */
+.row:after {
+  content:"";
+  display:table;
+  clear:both;
+}
+
+.side {
+    flex: 20%;
+    background-color: #FFFFFF;
+    padding: 20px;
+}
+
+.main{flex: 80%;
+padding: 20px;
+border-left: 1px solid #808080; }
+ 
+
+
+.menuv{width:95%; margin:0 auto; }
+.menuv a{background-color:#34495E; color:#F0F3F7; display: block; padding:10px 40px; text-decoration:none; margin:1px 0; font-size:93.8%;  }
+
+.menuv a.fe{padding:10px 20px 10px 60px; font-size:93.8% }
+
+.menuv a:hover{background-color:#678AAB; /*border-left:20px solid #17a5df;*/  }
+
+
+
+
+@media screen and (max-width:600px) {
+	.menuh{display:none; }
+}
+
+

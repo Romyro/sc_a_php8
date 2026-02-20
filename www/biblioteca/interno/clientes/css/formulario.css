@@ -1,0 +1,146 @@
+/* CSS Document */
+
+/* TABLAS */
+.subcolumns {width: 100%; overflow:hidden; }
+.subcolumns{margin:0 0; }
+
+/* (en) alternative class for optional support of old Mozilla/Netscape browers */ 
+.subcolumns_oldgecko { width: 100%; float:left; }
+
+.c03l, .c02l, .c05l, .c08l, .c10l, .c13l, .c15l, .c20l, .c25l, .c33l, .c38l, .c50l, .c62l, .c66l, 
+.c70l, .c75l, .c80l, .c84l, .c85l, .c90l{float: left; }
+.c03r, .c02r, .c05r, .c08r, .c10r, .c13r, .c15r, .c20r, .c25r, .c33r, .c38r, .c50r, .c62r, .c66r, 
+.c70r, .c75r, .c80r, .c84r, .c85r, .c90r{float: right; margin-left: -5px; }
+
+.c02l, .c02r { width: 2%; }
+.c03l, .c03r { width: 3%; }
+.c05l, .c05r { width: 5%; }
+.c08l, .c08r { width: 8%; }
+.c10l, .c10r { width: 10%; }
+.c13l, .c13r { width: 13%; }
+.c15l, .c15r { width: 15%; }
+.c20l, .c20r { width: 20%; }
+.c25l, .c25r { width: 25%; }
+.c33l, .c33r { width: 33.333%; }
+.c38l, .c38r { width: 38.2%; }
+.c50l, .c50r { width: 50%; }
+.c66l, .c66r { width: 66.666%; }
+.c62l, .c62r { width: 61.8%; }
+.c70l, .c70r { width: 70%; }
+.c75l, .c75r { width: 75%; }
+.c80l, .c80r { width: 80%; }
+.c84l, .c84r { width: 84%; }
+.c85l, .c85r { width: 85%; }
+.c90l, .c90r { width: 90%; }
+
+.subc  { padding: 0 0.5em; }
+.subcl { padding: 0 1em 0 0; }
+.subcl { padding: 1px 1px 2px 0; }
+.subcr { padding: 0 0 0 1em; }
+
+.alin_r{text-align:right; }
+.alin_l{text-align:left; }
+.alin_c{text-align:center; }
+
+/* FORMULARIO */
+
+#accion, #busqueda{color:#666666; }
+
+#sonDatos{
+margin:5px 0;
+padding:0;
+border:1px solid #FFCC00;
+}
+
+label{
+font-size: 10px;
+line-height: 16px;
+margin-top: 15px;
+margin-bottom: 5px; 
+}
+
+input, textarea {width:79%; float:left; }
+select {width:80%; float:left; }
+input.bot{width:auto; height:auto; margin-left:5px; font-size:50%; padding-left:1px; 
+padding-right:1px; color:#FF0000; float:left;}
+#observaciones{height:40px; overflow-y:scroll;}
+#tipodoc{width:17%; float:left; font-size:75%; }
+#dni{width:62%; margin-left:0; margin-right:0;  }
+.button{width:21%; float:none;}
+.caja01{
+font-size:11px;
+font-weight:bold;
+padding:3px 0 3px 10px;
+margin-top:0;
+margin-bottom:10px;
+background-color:#CCC;
+color:#FFF;
+}
+#dNom{margin-bottom:15px; }
+.botonera{text-align:center; padding:5px 0; margin:5px 0; }
+
+#esListado, #esCantidad, #sonDatosC{
+margin:0 5px;
+padding:0 10px;
+font-size:90%;
+}
+
+#esCantidad{padding-top:0; }
+
+#esListado, #sonDatosC{height:225px; padding:5px 10px; }
+#sonDatosC{height:250px; }
+#lista{
+margin:0;
+border:1px solid #FFCC00;
+height:223px; 
+overflow:auto;
+}
+
+.linkC{
+display:block;
+padding:2px 5px;
+}
+
+.linksB{
+margin:0;
+display:block;
+padding:0px 10px 2px 0;
+text-align:right;
+background-color:#CCCCCC;
+color:#0000FF;
+}
+
+.linksB a, .linksB a:link,
+.linksB a:hover, .linksB a:visited, .linksB a:focus{
+font-size:70%;
+font-weight:bold;
+color:#0000FF;
+}
+
+
+.linkC a, .linkC a:link,
+.linkC a:hover, .linkC a:visited, .linkC a:focus{
+text-decoration:none;
+font-size:85%;
+color:#CCCCCC;
+cursor:pointer;
+cursor:hand;
+}
+
+.linkC a:hover, .linkC:hover, .linkC a:focus,
+.linksB a:hover, .linksB:hover{background-color:#CCCCCC; color:#0000FF; }
+
+.esCliente{padding:5px;}
+.esCliente label{font-size:60%; }
+.esCliente label.color{color:#FFCC00; }
+
+b.mayor{font-size:100%; }
+b{font-size:90%; }
+.observaciones{font-size:80%; color:#00CC99; display:block; padding:10px 0; }
+a.correo, a.correo:link, a.correo:hover{color:#00CCFF; font-size:85%;}
+
+.magistrado, .funcionario{text-align:right; padding:1px 5px 1px 1px; }
+.magistrado{color:#33FF00; }
+.funcionario{color:#FFFF66; }
+
+#esEspera{padding:5px; color:#99FF99; display:none; }

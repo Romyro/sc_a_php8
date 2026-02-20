@@ -1,0 +1,50 @@
+/* colores: https://venngage.com/blog/pastel-color-palettes/ */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;	
+	font-family: 'Roboto', sans-serif;
+	/*font-size:16px;*/
+}
+
+body {
+	/*font-family: sans-serif;*/
+	margin: 0;
+	color: #333;
+	color: #000;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	/*background-color: #F7F7F7; 
+    background-color: #E9ECEF;
+	background-color: #E1E8EE;
+	background-color: #DCE3F1;
+	background-color: #E9F4FB;
+	background-color: #EDF3FA;*/
+}
+
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.der { text-align:right !important; }
+.cen { text-align:center !important; }
+.izq { text-align:left !important; }
+.jus {text-align:justify }
+
+
+
+.footer {
+  	background-color: #DCE3F1;
+  	padding: 10px;
+}
+
+
+h2 { 
+	font-size: 24px;
+	font-weight: normal;
+	/*color: #244360;*/
+}
+

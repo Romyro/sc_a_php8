@@ -1,0 +1,123 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>ADOPCI&Oacute;N</title>
+<link href="/biblioteca/boletines/especiales/2011/estilo.css" rel="stylesheet" type="text/css"/>
+</head>
+
+<body>
+		
+<div id="main">				
+			<div style="display: none; visibility: hidden;" id="esProceso" align="center">
+					<br><img src="/biblioteca/boletines/especiales/2011/images/ajax-loader.gif"><br>Buscando...
+			</div><!--esProceso-->
+		  
+		  <div id="sonDatos"><br>
+	  	  	<h3>ADOPCI&Oacute;N INTEGRATIVA. Adopci&oacute;n. Hijo extramatrimonial.</h3>
+	  	    <ul>
+				<li>S., M. P. s/ adopci&oacute;n.</li>
+				<li>01-jun-2000, C&aacute;mara Nacional de Apelaciones en lo Civil. Sala/Juzgado: C</li>
+				<li style="font-size:85%; font-weight:bold; "><a href="http://ar.microjuris.com/home.jsp" title="Microjuris" target="_blank">http://ar.microjuris.com/home.jsp</a> </li>
+	 		</ul>	 
+		  </div><!--sonDatos-->
+		  <hr>			
+		  
+<div id="esTexto">
+      <br>
+      Sumario: <br>
+      1. - La adopci&oacute;n solicitada por el actor respecto de la menor que es hija extramatrimonial de su c&oacute;nyuge no reconocida por su padre biol&oacute;gico, quien conforma un grupo familiar que se integra adem&aacute;s con dos hijos de la pareja, se enmarca dentro del concepto de "adopci&oacute;n integrativa", en el cual es de vital importancia afirmar el principio pro minoris y profundizar el an&aacute;lisis de cada una de las circunstancias que rodean el caso. <br>
+  2. - El instituto de la adopci&oacute;n integrativa no est&aacute; orientado a amparar a un ni&ntilde;o abandonado, sino a su incorporaci&oacute;n a una familia en la que su padre o madre han contra&iacute;do matrimonio y desean que ese hijo de uno de ellos sea un hijo com&uacute;n, un hijo de ambos para integrar o constituir una &uacute;nica familia en lo jur&iacute;dico porque -seguramente- ya la constituyen en la pr&aacute;ctica. <br>
+  <br>
+  3. - Si no se requieren los dieciocho a&ntilde;os de diferencia de edad entre adoptante y adoptado cuando el c&oacute;nyuge sup&eacute;rstite adopta al hijo adoptivo del premuerto, no corresponde efectuar una interpretaci&oacute;n estricta en el supuesto en que se solicita la adopci&oacute;n del hijo extramatrimonial del c&oacute;nyuge, ya que en este supuesto resulta determinante la integraci&oacute;n del menor en el n&uacute;cleo familiar y la cohesi&oacute;n del mismo. <br>
+  <br>
+  4. - Nada justifica que la ley haga una excepci&oacute;n a la diferencia de edad que exige, en el caso de adopci&oacute;n del c&oacute;nyuge sup&eacute;rstite del hijo adoptivo del c&oacute;nyuge premuerto y no la haga respecto del hijo biol&oacute;gico. No puede pensarse que ha querido poner en una mejor situaci&oacute;n al hijo adoptivo que al hijo biol&oacute;gico. La conclusi&oacute;n es que, en el mismo caso, el hijo biol&oacute;gico del c&oacute;nyuge premuerto tambi&eacute;n podr&aacute; ser adoptado por el c&oacute;nyuge sup&eacute;rstite aun cuando no exista la diferencia de edad que se exige como regla; por lo que, si tal es la conclusi&oacute;n no parece adecuado que este hijo y quien se postula para adoptarlo, deban esperar la muerte del padre o madre biol&oacute;gico para uno y c&oacute;nyuge para el otro, para reci&eacute;n constituir el v&iacute;nculo de adopci&oacute;n. <br>
+  <br>
+  5. - El argumento para exigir una diferencia de dieciocho a&ntilde;os de edad entre adoptante y adoptado se fundamenta en la necesidad de establecer una relaci&oacute;n paterno-filial madura para el ejercicio consciente de los roles de cada uno en la familia que se establece en la adopci&oacute;n. Tal razonamiento, reviste importancia en el caso de que la relaci&oacute;n entre adoptante y adoptado comience a partir de la adopci&oacute;n o del inicio de la guarda, pero sin dudas, ofrece otro &aacute;ngulo de visi&oacute;n cuando esa relaci&oacute;n viene precedida por un trato familiar de muchos a&ntilde;os como consecuencia del casamiento entre el adoptante y la madre de la menor y que fructificara en un trato de respeto y cari&ntilde;o que se pretende consolidar con la adopci&oacute;n. <br>
+  <br>
+  6. - Debe ser concedida la adopci&oacute;n de integraci&oacute;n, con car&aacute;cter simple, aunque la diferencia de edad entre adoptante y adoptado sea inferior al m&iacute;nimo legal requerido, pues con esta soluci&oacute;n no se vulnera el orden p&uacute;blico que se pretende resguardar con la sanci&oacute;n de nulidad hoy prevista por el art. 337, inc. 1&ordm; del c&oacute;d. civil, sino que se lo satisface, ya que lo contrario supondr&iacute;a negar el reconocimiento a una relaci&oacute;n paterno-filial respecto de una menor que de hecho convive hace a&ntilde;os en la familia con el peticionante, relaci&oacute;n que merece ser protegida por tratarse de una materia en la que no s&oacute;lo est&aacute; comprometido el inter&eacute;s individual, sino tambi&eacute;n el inter&eacute;s social de consolidar jur&iacute;dicamente esa relaci&oacute;n paterno-filial dentro de una familia que en los hechos vive como tal. <br>
+  <br>
+  7. - La adopci&oacute;n no puede ser otorgada por faltar un requisito insoslayable cual es la diferencia de edad entre el peticionario y la hija de su esposa. Tal exigencia surge de manera expresa del art. 312 del c&oacute;d. civil y resulta aplicable aun en el supuesto de que se adopte al hijo mayor de edad del otro c&oacute;nyuge (del fallo de PRIMERA INSTANCIA, revocado por la C&aacute;mara). <br>
+  <br>
+  8. - El incumplimiento del requisito insoslayable cual es la diferencia de edad contenido en el art. 312 del c&oacute;d. civil, conlleva a la nulidad absoluta de la adopci&oacute;n (del fallo de PRIMERA INSTANCIA, revocado por la C&aacute;mara). <br>
+  <br>
+  9. - Aun cuando no se desconoce que se haya propiciado por la doctrina y aun en precedentes jurisprudenciales la inexigencia del requisito del art. 312 del c&oacute;d. civil en caso de adopci&oacute;n integrativa, debe prevalecer el cumplimiento de la norma, no estando llamado el juez para sustituir la pol&iacute;tica de elecci&oacute;n legislativa sino s&oacute;lo dejarla de lado cuando contrar&iacute;a la Constituci&oacute;n, sin que se advierta concretamente en este caso que exista un conflicto de valores constitucionales sino un modo de tutelar un &uacute;nico valor y de elegir la estrategia que realiza ese valor (del fallo de PRIMERA INSTANCIA, revocado por la C&aacute;mara). <br>
+  <br>
+  10. - El art. 321, inc. d) del c&oacute;d. civil, en cuanto establece que el juez o tribunal valorar&aacute; si la obligaci&oacute;n es conveniente para el menor, teniendo en cuenta los medios de vida y cualidades morales... as&iacute; como la diferencia de edad entre adoptante y adoptado, debe ser entendido con relaci&oacute;n a una diferencia excesiva de edad, a la que la ley no fija un plazo m&aacute;ximo, pero no a la diferencia m&iacute;nima, que no puede ser valorada por el juez, porque la ley establece con absoluta claridad y erige su violaci&oacute;n en causa de nulidad absoluta (del fallo de PRIMERA INSTANCIA, revocado por la C&aacute;mara). M.M.F.L. <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  Fallo: <br>
+  JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CIVIL N&deg; 84. - Buenos Aires, mayo 7 de 1999. - Autos y Vistos; y Considerando: 1. A fs. 13/14 se presenta C. M. B., por derecho propio, y solicita la adopci&oacute;n plena de la menor M. P. S. Manifiesta el peticionario que contrajo matrimonio con B. V. S. A. el 28 de diciembre de 1995 (ver partida de fs. 12), de cuya uni&oacute;n nacieron J. M. y M. M. B. S. <br>
+  <br>
+  Expresa que M. P. S. fue fruto de una relaci&oacute;n anterior de su esposa y nunca fue reconocida por su padre biol&oacute;gico. <br>
+  <br>
+  La progenitora expres&oacute; su conformidad con la adopci&oacute;n requerida, seg&uacute;n surge del acta de fs. 21. <br>
+  <br>
+  2. De los elementos aportados se desprende que C. M. B. ha convivido con la hija de su c&oacute;nyuge desde que &eacute;sta ten&iacute;a aproximadamente 5 a&ntilde;os (ver escrito de fs. 1 y declaraciones de los testigos R. C. a fs. 39 y S. C. J. a fs. 40 en sus respuestas a la 1a y 2a preguntas, respectivamente). <br>
+  <br>
+  Empero, en la especie, la adopci&oacute;n no puede ser otorgada por faltar un requisito insoslayable, esto es, la diferencia de edad entre el peticionario y la hija de su esposa (ver fs. 7: 31/12/1990 y fs. 61: 23/2/1973). Tal exigencia surge de manera expresa del art. 312 del c&oacute;d. civil (ley 24.779 [EDLA, 1997-A-114]), y resulta aplicable aun en el supuesto de que se adopte al hijo mayor de edad del otro c&oacute;nyuge (conf. Belluscio-Zannoni, C&oacute;digo Civil Comentado, Anotado y Concordado, t. 2, p&aacute;g. 424 y coment. cit. bajo n&ordm; 6, al art. 2&deg; de la ley 19.134 [ED, 40-959], antecedente del actual). Adem&aacute;s, su incumplimiento conlleva la nulidad absoluta de la adopci&oacute;n (conf. art. 337, ap. 1, inc. b], c&oacute;d. civil, que tiene como antecedente el art. 30, inc. 1, ap.b] de la ley 19.134; CN Civ., sala G, 10/2/1988, en LL, 1990-A-613; &iacute;d., sala D, 12/1/1988, en LL, 1988-E-235).No se desconoce, sin embargo, que se haya propiciado por la doctrina y aun en precedentes jurisprudenciales, la inexigencia de tal requisito en casos como el que nos ocupa (conf. D Antonio, D., Adopciones de Integraci&oacute;n y Requisitos Legales, Zeus 70-D-21; &iacute;d., DJ/Sec. Doc., p&aacute;g. 221; CC Civ., sala H, 31/3/97; C. G. V. s/adopci&oacute;n, ED, 173-535, con nota desaprobatoria). Empero, en mi opini&oacute;n debe prevalecer el cumplimiento de la norma, no estando llamado el juez para sustituir la pol&iacute;tica de elecci&oacute;n legislativa sino s&oacute;lo a dejarla de lado cuando contrar&iacute;a la Constituci&oacute;n. Y si bien el Sr. agente fiscal propicia la declaraci&oacute;n de inconstitucionalidad, no se advierte concretamente que exista un conflicto de valores constitucionales sino un modo de tutelar un &uacute;nico valor y de elegir la estrategia que realiza ese valor. De lo contrario, se convertir&iacute;a al juez en legislador (conf. cr&iacute;ticas a la jurisprudencia italiana que en ciertos casos an&aacute;logos declar&oacute; la inconstitucionalidad de la norma que exig&iacute;a la diferencia m&iacute;nima de edad, cit. por A&iacute;da Kemelmajer de Carlucci, en De los llamados Requisitos R&iacute;gidos de la ley de Adopci&oacute;n y el Inter&eacute;s Superior del Ni&ntilde;o. Breve Paralelo de la Jurisprudencia Italiana y Argentina, en JA, n&uacute;mero especial del 16/9/98, p&aacute;g. 25). Entre otras argumentaciones, tambi&eacute;n se se&ntilde;ala, con criterio que se comparte, que el derecho est&aacute; lleno de casos en los cuales la edad marca un l&iacute;mite, una separaci&oacute;n no flexible, y si &eacute;ste es razonable en abstracto, a nadie se le ha ocurrido declararlo inconstitucional en el caso concreto. Es como si se declarase inconstitucional la norma que fija cuando se adquiere la mayor&iacute;a de edad porque en un caso un menor tiene aptitudes superiores (ap.g). Por otra parte, en cuanto a la regla del inter&eacute;s superior del ni&ntilde;o -invocada por el Ministerio Fiscal en el caso-, se trata de una formulaci&oacute;n abstracta que no puede hacer soslayar el hecho de que la diferencia de edad fue puesta por el legislador precisamente en protecci&oacute;n del inter&eacute;s del ni&ntilde;o (arg. ap. h). <br>
+  <br>
+  Finalmente, cabe aclarar que el art. 321, inc. d) del c&oacute;d. civil, en cuanto establece que el juez o tribunal valorar&aacute; si la adopci&oacute;n es conveniente para el menor, teniendo en cuenta los medios de vida y cualidades morales. as&iacute; como la diferencia de edad entre adoptante y adoptado, debe ser entendido con relaci&oacute;n a una diferencia excesiva de edad, a la que la ley no fija un plazo m&aacute;ximo, pero no a la diferencia m&iacute;nima, que no puede ser valorada por el juez, porque la ley establece con absoluta claridad y erige su violaci&oacute;n en causa de nulidad absoluta (conf. nota a fallo cit., ED, 173-538; Lloveras, Nora, Nuevo R&eacute;gimen de Adopci&oacute;n, p&aacute;g. 197 y nota citada bajo n&ordm; 195). <br>
+  <br>
+  Ello establecido, corrresponde desestimar el planteo de inconstitucionalidad formulado respecto a la inexistencia de la diferencia de edad entre adoptado y adoptante -el referido al tipo de adopci&oacute;n deviene abstracto- y, en consecuencia, no admitir la presente demanda. <br>
+  <br>
+  Por lo expuesto, y o&iacute;dos los Sres. defensor P&uacute;blico de menores e Incapaces y fiscal, resuelvo: Desestimar la presente demanda. Por su labor obrante a fs. 25 reg&uacute;lanse los honorarios de la asistente social designada, B. A. F. M. Notif&iacute;quese personalmente o por c&eacute;dula y a los Sres. defensor p&uacute;blico de menores y fiscal en sus respectivos despachos. - Mar&iacute;a Berzosa de Naveira. <br>
+  <br>
+  2A INSTANCIA. - Buenos Aires, junio 1 de 2000. - Y Vistos: Considerando: I. La sentencia de fs. 72/73 desestima el planteamiento de inconstitucionalidad formulado por la Fiscal&iacute;a de Primera Instancia y rechaza el pedido de adopci&oacute;n de la menor M. P. S. presentado por C. M. B.La decisi&oacute;n es apelada por el adoptante que funda sus agravios a fs. 80/1 y por la Defensor&iacute;a de Menores y Fiscal&iacute;a, cuyos recursos se mantienen -en forma parcial- a fs. 98/102 y fs. 104/6, respectivamente. <br>
+  <br>
+  II. Sobre dos puntos, uno f&aacute;ctico y otro jur&iacute;dico, se sustenta la decisi&oacute;n apelada; la diferencia de edad entre adoptante y adoptado (menor a 18 a&ntilde;os) y la sanci&oacute;n de nulidad que prev&eacute; el art. 337, inc. 1&ordm;, ap. b) del c&oacute;d. civil. <br>
+  <br>
+  C. M. B., casado con B. V. S. A., solicita la adopci&oacute;n plena (fs. 13) de la hija extramatrimonial de su c&oacute;nyuge, menor que no fue reconocida por su padre biol&oacute;gico. El grupo familiar se integra adem&aacute;s con dos hijos de la pareja, M. (3 a&ntilde;os) y J. M. (6 a&ntilde;os), menores que M., quien en la actualidad cuenta con nueve a&ntilde;os. <br>
+  <br>
+  El tema puntual que presenta el caso a estudio radica en decidir acerca de la pertinencia de: 1) conceder la adopci&oacute;n aun cuando entre adoptante y menor no existen dieciocho a&ntilde;os de edad de diferencia, situaci&oacute;n que a criterio de la juzgadora aparejar&iacute;a la sanci&oacute;n de nulidad prevista por el citado art. 377 del c&oacute;d. civil; 2) en caso de admitirse el pedido, definir su alcance, es decir, adopci&oacute;n plena o simple; 3) declarar inconstitucional el art. 313 del citado cuerpo normativo, en cuanto impone el car&aacute;cter de simple a la adopci&oacute;n del hijo del c&oacute;nyuge. <br>
+  <br>
+  III. En la adopci&oacute;n solicitada, enmarcada dentro del concepto de adopci&oacute;n integrativa, es de vital importancia afirmar el principio pro minoris y profundizar el an&aacute;lisis de cada una de las circunstancias que rodean el caso. <br>
+  <br>
+  Los reg&iacute;menes de adopci&oacute;n, tanto el anterior como el vigente, han establecido como objetivo fundamental lograr padres para menores abandonados, previniendo, superando o reparando el abandono que pueda sufrir un ni&ntilde;o, criterio acorde con las disposiciones contenidas en la Convenci&oacute;n sobre los Derechos del Ni&ntilde;o (arts. 20 y 21, inc.a). En cambio, el instituto en tratamiento -adopci&oacute;n integrativa- no est&aacute; dirigido a amparar a un ni&ntilde;o abandonado, sino a su incorporaci&oacute;n a una familia en la que su padre o madre han contra&iacute;do matrimonio y desean que ese hijo de uno de ellos sea un hijo com&uacute;n, un hijo de ambos para integrar o constituir una &uacute;nica familia en lo jur&iacute;dico, porque -seguramente- ya la constituyen en la pr&aacute;ctica. <br>
+  <br>
+  El art. 312, p&aacute;rr. 2&ordm; del c&oacute;d. civil, dispone: El adoptante debe ser por lo menos dieciocho a&ntilde;os mayor que el adoptado, salvo cuando el c&oacute;nyuge sup&eacute;rstite adopta al hijo adoptado del premuerto. <br>
+  <br>
+  Sobre el punto Gustavo D. Moreno expone: No se entiende entonces por qu&eacute; tal salvedad funcionar&iacute;a &uacute;nicamente en el caso del c&oacute;nyuge sup&eacute;rstite que adopta al hijo adoptivo del esposo premuerto, y no cuando se trata de la adopci&oacute;n del hijo extramatrimonial del otro c&oacute;nyuge, si bien nos encontramos en ambos casos, frente a adopciones integrativas. Por ende, si no se requieren los dieciocho a&ntilde;os de diferencia de edad entre adoptante y adoptado cuando el c&oacute;nyuge sup&eacute;rstite adopta al hijo adoptivo del premuerto, no corresponde efectuar una interpretaci&oacute;n estricta en el supuesto en que se solicita la adopci&oacute;n del hijo extramatrimonial del c&oacute;nyuge, ya que en este supuesto resulta determinante la integraci&oacute;n del menor en el n&uacute;cleo familiar y la cohesi&oacute;n del mismo (ver LL, 1995-D-1357, Sec. Doct.). <br>
+  <br>
+  El citado autor en su obra transcribe los fundamentos vertidos por el magistrado titular del Juzgado Nacional en lo Civil N&ordm; 23 en ocasi&oacute;n de fallar en autos A. D. S., el 30-11-92. Este expres&oacute;: Nada justifica que la ley haga una excepci&oacute;n a la diferencia de edad que exige, en el caso de la adopci&oacute;n del c&oacute;nyuge sup&eacute;rstite del hijo adoptivo del c&oacute;nyuge premuerto y no la haga respecto del hijo biol&oacute;gico.No puede pensarse que ha querido poner en una mejor situaci&oacute;n al hijo adoptivo que al hijo biol&oacute;gico. La conclusi&oacute;n es que, en el mismo caso, el hijo biol&oacute;gico del c&oacute;nyuge premuerto tambi&eacute;n podr&aacute; ser adoptado por el c&oacute;nyuge sup&eacute;rstite aun cuando no exista la diferencia de edad que se exige como regla. Si tal es la conclusi&oacute;n no parece adecuado que este hijo y qui en se postula para adoptarlo, deban esperar la muerte del padre o madre biol&oacute;gico para uno y c&oacute;nyuge para el otro, para reci&eacute;n constituir el v&iacute;nculo de la adopci&oacute;n. <br>
+  <br>
+  La claridad de los t&eacute;rminos expuestos, que el Tribunal comparte, admite efectuar s&oacute;lo algunos comentarios. <br>
+  <br>
+  El argumento para exigir una diferencia de 18 a&ntilde;os de edad entre adoptante y adoptado (en el presente caso, 17 a&ntilde;os, 2 meses y 8 d&iacute;as), se fundamenta en la necesidad de establecer una relaci&oacute;n paterno-filial madura para el ejercicio consciente de los roles de cada uno en la familia que se establece con la adopci&oacute;n. <br>
+  <br>
+  Este razonamiento podr&iacute;a revestir importancia, en el caso de que la relaci&oacute;n entre adoptante y adoptado comience a partir de la adopci&oacute;n o del inicio de la guarda (art. 316, c&oacute;d. civil); pero, sin dudas, ofrece otro &aacute;ngulo de visi&oacute;n cuando esa relaci&oacute;n -como sucede en el caso- viene precedida por un trato familiar de muchos a&ntilde;os como consecuencia del casamiento entre el adoptante y la madre de la menor y que fructificara en un trato de respeto y cari&ntilde;o que se pretende consolidar con la adopci&oacute;n (CN Civ., sala J, G. R y G. A. s/adopci&oacute;n, 8-5-95, voto del Dr. L&eacute;rida). <br>
+  <br>
+  La funci&oacute;n del juez, entonces, se desplaza de la apreciaci&oacute;n de los denominados requisitos de admisibilidad a la valoraci&oacute;n de circunstancias de conveniencia. Resulta as&iacute; aplicable la doctrina emanada del fallo Plenario dictado por la Excma.C&aacute;mara del Fuero el 3 de junio de 1987, en cuanto hace menci&oacute;n de la conveniencia apreciable, caso por caso y a la necesidad de considerar que la adopci&oacute;n de integraci&oacute;n traduce legalmente una relaci&oacute;n vigente en los hechos (D Antonio, D.H., Adopciones de integraci&oacute;n y requisitos legales, Zeus, 70, D-21). <br>
+  <br>
+  Tambi&eacute;n la sala H de esta C&aacute;mara ha decidido en el mismo sentido en el pronunciamiento emitido el 31 de marzo de 1997 in re C., G. V. s/ adopci&oacute;n [ED, 173-539] donde, entre otras cuestiones, puso de resalto que con esta soluci&oacute;n no se vulnera el orden p&uacute;blico que se pretende resguardar con la sanci&oacute;n de nulidad absoluta hoy prevista por el art. 337, inc. 1&ordm; del c&oacute;d. civil, sino que se lo satisface, ya que lo contrario supondr&iacute;a negar el reconocimiento a una relaci&oacute;n paterno-filial respecto de una menor que de hecho convive hace a&ntilde;os en familia con el peticionante, relaci&oacute;n que se merece ser protegida por tratarse de una materia en la que no s&oacute;lo est&aacute; comprometido el inter&eacute;s individual, sino tambi&eacute;n el inter&eacute;s social de consolidar jur&iacute;dicamente esa relaci&oacute;n paterno-filial dentro de una familia que en los hechos vive como tal. <br>
+  <br>
+  Esta sala tambi&eacute;n concuerda con lo expresado en dicho antecedente acerca de que: Cuando el int&eacute;rprete puede optar entre diversas soluciones debe escoger aquella que estime m&aacute;s razonable en funci&oacute;n de los intereses afectados -tanto de las partes directamente involucradas como del todo social, en su caso-. Entre dos interpretaciones posibles ha de optarse por la que se adecue al sentido com&uacute;n y a los fines perseguidos (CN Civ., sala H, in re C., G. V. s/adopci&oacute;n, 31-3-97). <br>
+  <br>
+  Si se analizan las circunstancias informadas en la causa, a tenor de estos lineamientos, no cabe duda acerca de que la adopci&oacute;n debe ser concedida. <br>
+  <br>
+  La relaci&oacute;n de M.con el adoptante -c&oacute;nyuge de su madre- proviene de varios a&ntilde;os, m&aacute;s exactamente desde que la menor ten&iacute;a aproximadamente 2 a&ntilde;os (junio de 1993); luego la familia ha sido integrada por sus otros dos hermanos, J. M. y M, fruto de la uni&oacute;n del recurrente con la progenitora. <br>
+  <br>
+  Seg&uacute;n declaran los testigos a fs. 34, fs. 39 y fs. 40, M. es el pap&aacute;. Ella lo llama pap&aacute;. hay un buen trato entre ellos, lo quiere mucho. A fs. 25 obra el informe presentado por la asistente social del juzgado, dando cuenta de que a su criterio se trata de una familia sana, que est&aacute; tratando muy cuidadosamente la adopci&oacute;n de M., para que, al conocer su verdadera identidad, reciba el menor impacto emocional posible. <br>
+  <br>
+  III(*). Resta considerar el car&aacute;cter en que debe conferirse la adopci&oacute;n de M. <br>
+  <br>
+  Si bien la fiscal&iacute;a de primera instancia apelante plante&oacute; la inconstitucionalidad del art. 313 del c&oacute;d. civil en cuanto impone el car&aacute;cter de simple a la adopci&oacute;n del hijo del c&oacute;nyuge, el Sr. fiscal de C&aacute;mara en orden a los argumentos que expone a fs. 104/6 entiende que no corresponde tal declaraci&oacute;n, y propugna que la adopci&oacute;n se conceda de acuerdo con dicha normativa. <br>
+  <br>
+  Por su parte, el adoptante expres&oacute; en su memorial que se le otorgue .oportunamente la adopci&oacute;n plena o en su defecto se me (le) conceda la adopci&oacute;n simple de la menor. (fs. 80 vta.). La defensor&iacute;a de menores de C&aacute;mara propicia igual soluci&oacute;n. <br>
+  <br>
+  Ello as&iacute;, corresponde tener por desistido el recurso interpuesto por la fiscal&iacute;a y atento lo solicitado por todas las partes interesadas, la adopci&oacute;n pretendida debe concederse con car&aacute;cter simple. <br>
+  <br>
+  Por las consideraciones precedentes, disposiciones legales citadas y de conformidad con lo dictaminado por la fiscal&iacute;a y defensor&iacute;a de C&aacute;mara, se resuelve: revocar el pronunciamiento de fs. 72/3. En consecuencia, conc&eacute;dese a C. M. B. la adopci&oacute;n simple de la menor M. P. S., hija de B. V. S. A., debiendo adicionarse en su partida de nacimiento el apellido del adoptante, por lo que ser&aacute; inscripta como M. P. B. S. (art. 332, CC). A sus efectos l&iacute;brese oficio al Registro del Estado Civil y Capacidad de las Personas. Notif&iacute;quese y a la fiscal&iacute;a y defensor&iacute;a de menores de C&aacute;mara en sus respectivas sedes. Oportunamente, devu&eacute;lvanse los autos al Juzgado de origen. - Jorge H. Alterini. - Jos&eacute; L. Galmarini. - Fernando Posse Saguier. <br>
+  <br>
+  <br>
+</div><!--esTexto-->
+		
+		
+		
+		
+</div><!--main-->
+</body>
+</html>

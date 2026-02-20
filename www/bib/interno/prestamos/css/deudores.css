@@ -1,0 +1,169 @@
+@charset "utf-8";
+
+
+input[type=text], input[type=date], select, textarea {
+  width: 100%;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+label {
+  padding: 12px 12px 12px 0;
+  display: inline-block;
+}
+
+.eti {
+  display: inline-block;
+  
+  color: #4366AB;/*
+  font-weight: normal;
+  font-size: 14px;
+  padding: 0 5px 0 0; */
+}
+
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 10px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+button{
+	font-size: 16px;
+ 	border: 1px solid #ccc;
+	border-radius: 4px;
+	resize: vertical;
+	cursor: pointer;
+	margin: 0 0 0 1px;
+	background-color:transparent;
+	text-align: center;
+}
+
+.borra{
+  color:#F00;
+  padding: 5px 7px;  
+  box-shadow: 0 1px #F7F7F7;
+}
+
+.borra:hover {
+  background-color: #f8f8f8;
+}
+
+.borra:active{
+  background-color: #f8f8f8;
+  transform: translateY(2px);
+}
+
+#lanzador {
+    color: DodgerBlue;	
+    cursor: pointer;
+}
+
+
+
+
+
+
+/*
+
+.borra, .elimina {
+ 
+  color:#F00;
+  padding: 5px 7px;  
+  box-shadow: 0 1px #F7F7F7;
+}
+
+.borra:hover {
+  background-color: #f8f8f8;
+}
+
+.borra:active, #lanzador:active{
+  background-color: #f8f8f8;
+  transform: translateY(2px);
+}
+.icon{padding-top:7px; }
+
+#esRespuesta .lista{max-height:300px; overflow:auto; border:1px solid #D5DEE8; }
+#esRespuesta .lista a{display:block; padding:8px 10px 8px 20px; cursor:pointer; color:#34495E; font-size:12px; font-size:75%; 
+border-left:5px solid transparent; 
+}
+#esRespuesta .lista a:hover{background-color:#F0F3F7; border-left:5px solid #D5DEE8; }
+
+
+
+
+/*
+
+
+.elimina, .noU{border:none !important; }
+.noU{padding:0 !important; color:#F00; }
+ .elimina:active, .noU:active{
+  background-color: #f8f8f8;
+  transform: translateY(2px);
+}
+
+.noU:hover {
+  background-color: #f8f8f8;
+}
+
+
+
+.rojo{color:#F00; }
+
+.shadow {
+    margin: 0 10px 10px 5px;
+    margin: 0 auto 10px auto;
+    width: 95%;
+    background-color: #666666;
+    -moz-box-shadow: 5px 5px 5px #666666;
+    -webkit-box-shadow: 5px 5px 5px #666666;
+    box-shadow: 5px 5px 5px #666666;
+    filter: progid:DXImageTransform.Microsoft.Blur(PixelRadius=3,MakeShadow=true,ShadowOpacity=0.45);
+    -ms-filter: "progid:DXImageTransform.Microsoft.Blur(PixelRadius=3,MakeShadow=true,ShadowOpacity=0.45)";
+    -ms-filter: "progid:DXImageTransform.Microsoft.Shadow(Strength=4, Direction=135, Color='#666666')";
+    filter: progid:DXImageTransform.Microsoft.Shadow(Strength=4, Direction=135, Color='#666666');
+    zoom: 1;
+}
+
+.shadow .caja {
+    position: relative;
+    padding: 5px;
+    background-color: #f8f8f8;
+}
+
+
+input.dias{
+	width: 70% !important;
+	margin:0 auto !important;
+}
+
+
+.eti, .cabecera{color: #828282; }
+
+
+
+.cabecera{padding-top:5px; padding-bottom:5px; border-top:1px solid #E7E7E7; border-bottom: 1px solid #E7E7E7; }
+
+.controles button img{width:20px; height:20px; vertical-align:middle;  }
+.controles button{padding:5px 10px 5px 10px;text-align:left; vertical-align:middle; margin-right:5px;}
+
+
+.fa-check{color:#096; }
+
+*/

@@ -1,0 +1,168 @@
+/* MENUS HORIZONTALES */
+#menuF, #menuS{float:left; width:100%; }
+#menuF{background-color:#A8CEC9; }
+#menuS{background-color:#59839D; }
+#menuF ul, #menuS ul{margin:0; padding:0; list-style-type:none; }
+#menuF ul li, #menuS ul li{list-style-type:none; display:inline; float:right; }
+#menuF ul li{border-right:1px solid #C3DDDA;  }
+#menuF ul li a, #menuS ul li a{text-decoration:none; display:block; text-align:center; padding:5px 10px 5px 10px; font-size:12px; font-weight:bold; }
+#menuF ul li a{color:#0C1614; }
+#menuF ul li a:hover{background-color:#8DBFB8; color:#F7FFFE;}
+#menuS ul li a{color:#0C1216; color:#FAFBFC; font-size:12px; text-decoration:underline;}
+#menuS ul li a:hover{background-color:#7297AF; color:#FAFBFC; }
+
+#menuLista{list-style-type:none; margin:0; padding:0; overflow:hidden; background-color:#F0F0F0; }	
+#menuLista li{float: left; border-right:1px solid #FFFFFF;}
+#menuLista li a{display:block; font-size:81.3%; font-weight:normal; color:#000000; text-align:left;
+padding:5px 16px; text-decoration:none; }
+#menuLista li a.nada{font-weight:bold; cursor:default; }
+#menuLista li a:hover:not(.active),
+#menuLista li a:hover:not(.nada){background-color:#FFFEF2; }
+#menuLista li a.active{color:#FF0000; font-weight:bold; }
+#menuLista li a.active:hover, #menuLista li a.nada:hover {background-color:#F0F0F0; }	
+	
+#menuLista li:last-child {border-right: none; }
+
+	
+
+/*LINKS*/
+a.bx{color:#AA0000; font-size:11px; font-weight:bold; display:inline; padding:2px 4px; background-color:#F6F6F6; text-align:center; }
+a.bx:hover{color:#FF0000; }
+
+#losSumarios .renglon a{color:#E0691A; font-weight:bold; text-decoration:underline; display:inline; padding:3px 10px 3px 10px; font-size:12px; }
+#losSumarios .renglon a:hover{color:#6C757A; }
+
+#listadoV a, #listadoV a:link, #listadoV a:visited, #listadoV a:hover
+{font-size:75%; font-weight:bold; color:#0000FF; cursor:pointer; text-decoration:none; } /*12px*/
+#listadoV a.agrega{font-weight:normal; font-size:62.5%;  } /*10px*/
+#lasVoces a, #lasVoces a:link, #lasVoces a:visited, #lasVoces a:hover
+{font-weight:normal; color:#0000FF; cursor:pointer; text-decoration:none; font-size:81.3%; }/*13px*/
+#lasVoces div a.saca{color:#990000; }
+#listadoV a:hover, #lasVoces div a:hover{text-decoration:underline; }
+#laLista .subcolumns div div a{font-weight:normal; color:#0000FF; cursor:pointer; text-decoration:none; font-size:81.3%; }
+
+/* BACKGROUND */
+#sonAnteriores a:hover{background-color:#A9C0CE; }
+#esTitulo{background-color:#F0F0F0; }
+#esEspere.cont{border-color:#E0691A; background-color:#FF9148; }
+
+/* BORDER */
+div.cont{border:1px solid #EEEEEE; }
+#sonAnteriores{border-top:1px solid #A9C0CE; }
+#sonAnteriores a{border-bottom:1px dotted #A9C0CE; }
+.ficha{border-bottom:1px solid #59839D; }
+#esFallo.cont{border-color:#A8CEC9; }
+#sonSumarios.cont{border-color:#59839D; }
+#esEspere.cont{border-color:#FF9148; }
+#laLista{border-top:2px solid #EEEEEE; }
+#encontrados{border-bottom:1px solid #EEEEEE; }
+
+/* COLOR */
+label{color:#808080; }
+#datosTop, #datosTop span{color:#737373; }
+#sonAnteriores a:hover, #esEspere.cont h6{color:#FFFFFF; }
+.naranja{color:#E0691A; }
+.rojo{color:#FF0000; }
+.verde{color:#84C886; }
+
+/* DISPLAY */
+#esFallo, #esAntes, #sonSumarios, #sonDatosS, #bCancelarF, #esEspere, #intoLista{display:none; }
+#sonAnteriores a{display:block; }
+
+/* FONT-SIZE */
+#datosTop, label{font-size:11px; }
+#sonAnteriores a, #contador{font-size:12px; }
+#texto, .renglon{font-size:14px; }
+.renglon2{font-size:15px; }
+#encontrados{font-size:81.3%;}
+
+#listadoV .nolink, #lasVoces div{font-size:75%; } /*12px*/
+#esListado div.subcolumns div div{font-size:13px; }
+
+/* FONT-WEIGHT */
+label, .negrita, #sonAnteriores a, #contador, #encontrados{font-weight:bold; }
+
+#listadoV .nolink, #lasVoces div, #encabeza .subcolumns{font-weight:bold; }
+
+/* HEIGHT */
+#izqS .cont textarea{height:200px; }
+#listadoV{height:490px; }
+#laLista{height:300px; }
+/* LINE-HEIGHT */
+#listadoV ul li.conestilo{line-height:75%; }
+#lasVoces div{line-height:100%; }
+
+/* LIST-STYLE */
+#listadoV ul li.conestilo{list-style-type:disc; }
+
+/* MARGIN */
+.top{margin:0 0 2px 0; }
+#datosTop{margin:0 auto 0 auto; }
+div.cont, #esAntes{margin:5px auto 5px auto; }
+#sonDatosF input, #sonDatosF select{margin:1px 5px 1px 2px; }
+#izqS .cont select, #izqS .cont textarea{margin:1px auto 10px 0; }
+#menuF{margin:0 0 10px 0; }
+.renglon{margin:2px 0 2px 0; }
+#losSumarios{margin:5px 0 0 0; }
+
+#listadoV{margin:5px 0 0 5px; }
+#listadoV ul li.conestilo, #listadoV div.determinado, #listadoV ul.especifico,
+#listadoV ul.usadopor{margin-left:20px; }
+#listadoV ul.relacionado{margin-left:40px; }
+#listadoV ul.reldoc{margin-left:60px; }
+
+/* OVERFLOW */
+#izqS .cont textarea{overflow:auto; }
+#listadoV, #lasVoces{overflow:auto; }
+#encabeza, #laLista{overflow-y:scroll;}
+
+/* PADDING */
+#esAntes{padding:5px 1% 5px 1%; }
+#datosTop{padding:0; }
+.top{padding:5px 5px 5px 5px; }
+#sonAnteriores a{padding:3px 5px 3px 5px; }
+.renglon{padding:2px 0 2px 0; }
+#elFallo, #sonDatosF, #losSumarios .ficha, #esTitulo h5, #esEspere h6{padding:2px 10px 2px 10px; }
+
+#encabeza{padding:5px 0;}
+#listadoV{padding:5px 5px 5px 5px; }
+#listadoV ul li, #listadoV div{padding:2px 3px; }
+#lasVoces{padding:10px 15px 20px 20px; }
+#lasVoces div{padding:3px 0 4px 0; }
+#encontrados{padding:15px 0px 5px 0px; text-indent:15px; }
+#encabeza .subcolumns{padding:5px 0 2px 0; }
+
+
+/* TEXT-ALIGN */
+.renglon, .renglon2{text-align:justify; }
+.derecha{text-align:right; }
+.centro{text-align:center; }
+
+/* TEXT-DECORATION */
+.bx, #sonAnteriores a{text-decoration:none; }
+
+/* WIDTH */
+#sonDatosF .centro input{width:15%;}
+#izqS .cont .centro input, #derS .cont .centro input{width:20%;}
+#sonDatosF input#fecha{width:72.3%; }
+#sonDatosF input{width:75%; }
+#sonDatosF select{width:75.5%; }
+#esAntes, #izqS .cont textarea, #derS .cont input{width:95%; }
+#izqS .cont select, #derS .cont select{width:95.7%; }
+#datosTop{width:96%; }
+div.cont{width:97%; }
+
+/* ESPECIALES */
+#menuF ul li a.naranja,
+#menuF ul li a.naranja:hover{color:#E16A1A; background-color:#A8CEC9; cursor:default; }
+/* TESAURO */
+/* COLOR 
+#listadoV label, #listadoV .nolink{color:#999999; }*/
+/* FUENTE: FONT-SIZE */
+/*#listadoV{font-size:100%; } 14px*/
+/*#listadoV label{font-size:68.8%; } 11px*/
+/*#lasVoces{height:220px; }*/
+
+
+
+

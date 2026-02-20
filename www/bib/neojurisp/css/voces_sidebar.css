@@ -1,0 +1,43 @@
+.sidebar {
+	height: 100%;
+	width: 30%;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 0;
+	background-color: #ff8000;
+	background-color: #6699cc;
+	overflow-x: hidden;
+	transition: 0.5s;
+	padding-left: 1%;
+	padding-right:1%;
+}
+
+.sidebar #b_open, .sidebar #b_close {
+	position: absolute;
+	top: 0;
+	right: 5px;
+	font-size:32px;
+  	cursor: pointer;
+  	color: #0f63ab;
+}
+
+.sidebar #b_open {display:none; } 
+
+#side_main {
+	position:relative;
+	margin-top: 42px;
+}
+
+#main {
+	transition: margin-left .5s;
+	padding: 0 16px 16px 16px;
+	margin-left: 30%;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  /*.sidebar a {font-size: 18px;}*/
+}
+

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cargar Fallo</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-header {
+            color: #2c3e50; /* Azul oscuro del header principal */
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .form-group label {
+            width: 120px; /* Ancho fijo para las etiquetas */
+            margin-right: 15px;
+            font-weight: bold;
+            color: #555;
+            text-align: right;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="date"],
+        .form-group select {
+            flex-grow: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+
+        .form-group select {
+            appearance: none;
+            background-image: url('data:image/svg+xml;utf8,<svg fill="currentColor" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>');
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 1em;
+        }
+
+        .form-group .input-with-clear {
+            position: relative;
+            display: flex;
+            align-items: center;
+            flex-grow: 1;
+        }
+
+        .form-group .input-with-clear input[type="text"],
+        .form-group .input-with-clear input[type="date"] {
+            flex-grow: 1;
+            margin-right: 0; /* Evitar doble margen */
+        }
+
+        .form-group .clear-button {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #999;
+            cursor: pointer;
+            font-size: 1.2em;
+            padding: 5px;
+            outline: none;
+        }
+
+        .form-actions {
+            text-align: right;
+            margin-top: 20px;
+        }
+
+        .form-actions button {
+            background-color: #2c3e50; /* Azul oscuro del header principal */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-left: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-actions button:hover {
+            background-color: #1a2537;
+        }
+
+        .form-actions button.secondary {
+            background-color: #6c757d; /* Gris secundario */
+        }
+
+        .form-actions button.secondary:hover {
+            background-color: #5a6268;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2 class="form-header">Cargar Fallo</h2>
+
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="competencia">Competencia</label>
+                <div class="input-with-clear">
+                    <input type="text" id="competencia" name="competencia">
+                    <button type="button" class="clear-button">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="tipo_resolucion">Tipo de Resolución</label>
+                <select id="tipo_resolucion" name="tipo_resolucion">
+                    <option value="">Seleccionar tipo</option>
+                    <option value="sentencia">Sentencia</option>
+                    <option value="auto">Auto</option>
+                    <option value="decreto">Decreto</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="cui">CUI</label>
+                <div class="input-with-clear">
+                    <input type="text" id="cui" name="cui">
+                    <button type="button" class="clear-button">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fecha">Fecha</label>
+                <div class="input-with-clear">
+                    <input type="date" id="fecha" name="fecha">
+                    <button type="button" class="clear-button">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="caratula">Carátula</label>
+                <div class="input-with-clear">
+                    <input type="text" id="caratula" name="caratula">
+                    <button type="button" class="clear-button">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="juez">Juez</label>
+                <select id="juez" name="juez">
+                    <option value="">Seleccionar juez</option>
+                    <option value="juez1">Dr. Juan Pérez</option>
+                    <option value="juez2">Dra. Ana Gómez</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="libro_fojas">Libro / Fojas</label>
+                <div style="display: flex; gap: 10px;">
+                    <div class="input-with-clear" style="flex-grow: 1;">
+                        <input type="text" id="libro" name="libro" placeholder="Libro">
+                        <button type="button" class="clear-button">×</button>
+                    </div>
+                    <div class="input-with-clear" style="flex-grow: 1;">
+                        <input type="text" id="fojas" name="fojas" placeholder="Fojas">
+                        <button type="button" class="clear-button">×</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="url">URL</label>
+                <div class="input-with-clear">
+                    <input type="text" id="url" name="url">
+                    <button type="button" class="clear-button">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="fallo">Fallo</label>
+                <textarea id="fallo" name="fallo" rows="5"></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" class="secondary">Limpiar</button>
+                <button type="button" class="secondary">Cancelar</button>
+                <button type="submit">Grabar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

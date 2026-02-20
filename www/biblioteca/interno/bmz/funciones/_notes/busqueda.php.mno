@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_Recordset1" value="name:id;datatype:int,name:codigo;datatype:string,name:tribunal;datatype:string,name:fuero;datatype:string" />
+</info>

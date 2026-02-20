@@ -1,0 +1,487 @@
+body 	{
+	scrollbar-base-color: #999999;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	}
+
+a:link		{ color: #6699FF; text-decoration: none; }
+
+a:visited	{ color: #3366CC; text-decoration: none; }
+
+a:active	{ color: #6699FF; text-decoration: none; }
+
+a:hover		{ color: #FF6600; text-decoration: none; }
+
+
+.just {text-align: justify;}
+
+
+table		 { color: #666666; font: 12px arial, sans-serif; font-weight: normal; }
+
+.notetext	 { color: #666666; font: 11px arial, sans-serif; font-weight: normal; }
+
+.title 		 { color: #009999; font: 17px arial, sans-serif; letter-spacing: 0px; font-weight: bold; }
+
+.titleblack	 { color: #000000; font: 17px arial, sans-serif; letter-spacing: 0px; font-weight: bold; }
+
+.author		 { color: #999999; font: 9px arial, sans-serif; font-weight: normal; }
+
+.titlefieldset	 { color: #009999; font: 14px arial, sans-serif; font-weight: bold; }
+
+.colortitle2	 { color: #009999; font: 14px arial, sans-serif; font-weight: bold; }
+
+.smalltitle	 { color: #000000; font: 13px arial, sans-serif; font-weight: bold; }
+
+.colortitle	 { color: #0085E6; font: 13px arial, sans-serif; font-weight: bold; }
+
+.specialtitle	 { color: #666666; font: 18px verdana, arial, sans-serif; font-weight: bold; }
+
+.subtitle	 { color: #666666; font: 14px verdana, arial, sans-serif; letter-spacing: 1px; font-weight: bold; }
+
+.phonetitle	 { color: #000000; font: 12px verdana, arial, sans-serif; letter-spacing: 2px; font-weight: bold; }
+
+.topictitle	 { color: #666666; font: 12px verdana, arial, sans-serif; font-weight: bold; }
+
+#menu		 { LEFT: 0px; position: absolute; TOP: 65px; }
+
+.code		 { color: #222222; font: 11px arial, verdana, sans-serif; font-weight: bold; }
+
+.hilite		 { color: #FF0000; }
+
+.hilite2	 { color: #FF6600; }
+
+.hilite3	 { color: #009900; }
+
+.hilite4	 { color: #CC9900; }
+
+.hilite5	 { color: #990066; }
+
+.hilite6	 { color: #990000; font-weight: bold; }
+
+.linotes	 { color: #663300; font-weight: bold; }
+
+.hilitesmall	{ color: #009900; font: 10px arial, verdana, sans-serif; font-weight: normal; }
+
+.date-font	{ color: #FFFFFF; font: 12px verdana, arial, sans-serif; font-weight: normal; }
+
+.formmargin	{ margin: 0px; }
+
+
+.GOOGLEbox-linetop		{ border-top: #4172AE 1px solid; }
+
+.GOOGLEbox-linebottom		{ border-bottom: #4172AE 1px solid; }
+
+.GOOGLEbox-sidelines		{ border-left: #4172AE 1px solid; border-right: #4172AE 1px solid; }
+
+.GOOGLEproduct-box		{ width: 125px; }
+
+.GOOGLEBOX-inner		{ width: 110px; }
+
+.GOOGLEspaceheight		{ height: 23px; }
+
+.GOOGLEtext			{ color: #888888; font: 11px arial, verdana, sans-serif; font-weight: normal; }
+
+.GOOGLElink			{ font: 12px arial, sans-serif; font-weight: bold; }
+
+.GOOGLEsmall		 	{ color: #009999; font: 10px arial, sans-serif; font-weight: normal; }
+
+h1	 	{
+		color: #009999;
+		font: 17px arial, sans-serif;
+		letter-spacing: 0px;
+		font-weight: bold;
+		margin: 4px 0px 1px 0px;
+		}
+
+h2	 	{
+		color: #C0C0C0;
+		font: 12px arial, sans-serif;
+		font-weight: bold;
+		margin: 0px 0px 5px 0px;
+		padding: 0px 0px 3px 0px;
+		border-bottom: 1px solid #8BB1CD;
+		}
+
+
+/* INFO TABLE CODE */
+
+table.ex
+{
+color:#000000;
+background-color: #FAFAF6;
+border:1px solid #8BB1CD;
+border-collapse: collapse;
+}
+
+.extitle
+{
+color: #FFFFFF;
+background-color: #0085E6;
+}
+
+table.ex td 
+{
+border:1px solid #8BB1CD;
+}
+
+
+.editor-boxes { border: #1D59EB 1px solid; border-collapse: collapse; }
+
+
+
+.footertable	{
+		background-color: #E4E4E7;
+		background-image: url("http://www.allwebco-templates.com/support/picts/bottom-background.gif");
+		padding: 5px;
+		padding-bottom: 15px;
+		width: 600px;
+		border-top: #999999 1px solid;
+		border-right: #999999 1px solid;
+		border-bottom: #999999 1px solid;
+		}
+
+.copytext 	 { color: #333333; font: 10px arial, verdana, sans-serif; font-weight: normal; }
+
+.footertitle	{
+		font-size: 13px;
+		font-weight: bold;
+		color: #000000;
+		}
+
+.footerbg	{
+		background-color: #2555A7;
+		background-image: url("http://www.allwebco-templates.com/support/picts/footer-background.jpg");
+		background-repeat: repeat-x;
+		}
+
+.footerbghome	{
+		background-color: #DCE2E8;
+		}
+
+.footertopline	{
+		border-top: #BDC4CC 1px solid;
+		}
+
+.footerlinktable	{
+			background-color: #FFFFFF;
+			border: #BDC4CC 1px solid;
+			}
+
+.copyright 	{
+		color: #000000;
+		font-family: arial, verdana, sans-serif;
+		font-size: 12px;
+		font-weight: normal;
+		}
+
+.copyrightSM 	{
+		color: #666666;
+		font-family: arial, verdana, sans-serif;
+		font-size: 11px;
+		font-weight: normal;
+		}
+
+.footercolor1	{ color: #FF6600; }
+
+.footercolor2	{ color: #3366FF; }
+
+.shadeformfooter	{
+			font: 13px arial, verdana, sans-serif;
+			background-image: url("http://www.allwebco-templates.com/support/picts/searchform.jpg");
+			text-align: left;
+			width: 125px;
+			border: #9BA2AA 1px solid;
+			}
+
+a.copylink:link		{ color: #0066FF; text-decoration: none; font-weight: normal; }
+
+a.copylink:visited	{ color: #0099CC; text-decoration: none; font-weight: normal; }
+
+a.copylink:active	{ color: #0099CC; text-decoration: none; font-weight: normal; }
+
+a.copylink:hover	{ color: #99CC99; text-decoration: none; font-weight: normal; }
+
+
+
+
+
+
+
+
+.page-splits	{ border: #C0C0C0 0px solid; border-top: #009999 1px solid; height: 1px; color: #FFFFFF; }
+
+
+.sidetitle	 { color: #009999; font: 12px verdana, arial, sans-serif; font-weight: bold; }
+
+.side-splits	{ width: 125px; border: #C0C0C0 0px solid; border-top: #009999 1px solid; height: 1px; color: #FFFFFF; }
+
+.selectcopy	{
+		color: #006A6A;
+		background-color: #D8FEFA;
+		border: 1px solid #009999;
+		width: 225px;
+		font: 11px verdana, arial, sans-serif;
+		font-weight: normal;
+		margin-bottom: 4px;
+		}
+
+
+
+.fieldsetmore 	{
+		border: 1px solid #99CCCC;
+		text-align: center;
+		-moz-border-radius: 5px;
+		padding: 3px;
+		padding-bottom: 8px;
+		width: 125px;
+		color: #444444;
+		font: 12px arial, verdana, sans-serif;
+		font-weight: normal;
+		}
+.fieldsetmore legend
+		{
+		border:1px solid #009966;
+		background-color: #F0F9FD;
+		padding: 1px;
+		padding-left: 5px;
+		padding-right: 5px;
+		margin-bottom: 3px;
+		}
+.fieldmoretitle 
+		{
+		color: #009999;
+		font: 12px arial, verdana, sans-serif;
+		font-weight: bold;
+		}
+
+
+
+
+
+
+/* HIDE MENU AND ITEMS FOR PRINTING */
+
+
+@media print {
+.printhide 	{ display:none; }
+.printhelp	{ width:600px; }
+}
+@media screen{
+.printonly 	{ display:none; }
+}
+
+
+
+
+.sidebar	{
+		width: 50px;
+		background-color: #2555A7;
+		background-image: url(picts/fadedown.jpg);
+		background-repeat: no-repeat;
+		background-position: 0px 0px;
+		}
+
+
+.button { 	background-image: url("http://www.allwebco-templates.com/support/picts/button.gif");
+		background-color:#C0C0C0;
+		FONT-FAMILY: arial, verdana, helvetica, sans-serif;
+		color: #000033;
+		font-size: 8pt;
+		height: 20px;
+		cursor:hand;
+		font-weight: bold;
+		text-align: center;
+		BORDER: #000033 0px solid;
+		}
+
+.buttonon { background-image: url("http://www.allwebco-templates.com/support/picts/buttonon.gif");
+		background-color:#003399;
+		FONT-FAMILY: arial, verdana, helvetica, sans-serif;
+		color: #FFFFFF;
+		font-size: 8pt;
+		height: 20px;
+		cursor:hand;
+		font-weight: bold;
+		text-align: center;
+		BORDER: #000000 0px solid;
+		}
+
+.submitbutton { background-image: url("http://www.allwebco-templates.com/support/picts/button.gif");
+		background-color:#C0C0C0;
+		FONT-FAMILY: arial, verdana, helvetica, sans-serif;
+		color: #000033;
+		font-size: 8pt;
+		height: 20px;
+		cursor:hand;
+		font-weight: bold;
+		text-align: center;
+		BORDER: #000033 1px solid;
+		}
+
+.submitbuttonon { background-image: url("http://www.allwebco-templates.com/support/picts/buttonon.gif");
+		background-color:#999999;
+		FONT-FAMILY: arial, verdana, helvetica, sans-serif;
+		color: #FFFFFF;
+		font-size: 8pt;
+		height: 20px;
+		cursor:hand;
+		font-weight: bold;
+		text-align: center;
+		BORDER: #000000 1px solid;
+		}
+
+
+.shadeform	{
+		font: 13px arial, verdana, sans-serif;
+		background-image: url("http://www.allwebco-templates.com/support/picts/shadeform.gif");
+		text-align: left;
+		width: 200PX;
+		border: #000000 1px solid;
+		}
+
+.textarea	{ font: 13px arial, verdana, sans-serif;
+		background-image: url("http://www.allwebco-templates.com/support/picts/shadeform.gif");
+		text-align: left;
+		WIDTH: 275PX;
+		BORDER: #000000 1px solid; }
+
+.textareacode	{ font: 11px arial, verdana, sans-serif;
+		text-align: left;
+		WIDTH: 500PX;
+		background-color:#F0F0F0;
+		BORDER: #000000 1px solid; }
+
+
+.textareacodeCODE  { font: 11px arial, verdana, sans-serif;
+		     text-align: left;
+		     WIDTH: 650PX;
+		     background-color:#F0F0F0;
+		     BORDER: #000000 1px solid; }
+
+
+.dropdown {	color: #333333;
+		WIDTH: 200PX;
+		font: 11px verdana, arial, sans-serif; }
+
+
+
+.searchtable	{
+		background-color: #E4E4E7;
+		background-image: url("http://www.allwebco-templates.com/support/picts/searchtable.gif");
+		height: 65px;
+		}
+
+.searchtableend	{
+		background-image: url("http://www.allwebco-templates.com/support/picts/searchtableend.gif");
+		background-repeat: no-repeat;
+		width: 19px;
+		}
+
+.searchbutton 		{
+			font-size: 10px;
+			padding-top: 1px;
+			padding-bottom: 1px;
+			}
+
+
+
+.searchdrop 		{
+			font-size: 10px;
+			background-color: #FFFFFF;
+			width: 84px;
+			color: #000000;
+			}
+
+
+.searchdrop2		{
+			font-size: 10px;
+			background-color: #FFFFFF;
+			margin-left: 5px;
+			margin-top: 8px;
+			color: #000000;
+			}
+
+.searchform 		{ background-image: url("http://www.allwebco-templates.com/support/picts/shadeform.gif");
+			FONT-FAMILY: "Letter Gothic", sans-serif;
+			font-size: 10pt;
+			BORDER-BOTTOM: #000000 1px solid;
+			BORDER-LEFT: #000000 1px solid;
+			BORDER-RIGHT: #000000 1px solid;
+			BORDER-TOP: #000000 1px solid;
+			width: 140px;
+			height: 21px; }
+
+.formcopy 	{
+		color: #000099;
+		font-size: 10px;
+		font-family: verdana, Arial, Helvetica, serif;
+		font-weight: normal;
+		}
+
+
+
+.mediumformcopy	{ font-size: 9pt; font-family: Arial, Helvetica, serif; text-decoration: none }
+
+.slogan		{ color: #888888; font-family: verdana, arial, sans-serif; font-size: 8pt; font-weight: normal; }
+
+/* START THE CODE FOR THE MENUS */
+
+
+.menuborders	{ border-top: #000000 1px solid; border-bottom: #000066 1px solid; }
+
+.menutable	{
+		border-top: #000000 1px solid;
+		border-bottom: #999999 1px solid;
+		background-color: #DBE1E9;
+		padding-top: 0px;
+		padding-bottom: 0px;
+		height: 36px;
+		background-image: url("http://www.allwebco-templates.com/support/picts/menu-background.gif");
+		}
+
+.menu		{ font-family: arial, verdana, helvetica, sans-serif;
+		  font-size: 8pt;
+		  height: 20px;
+		  padding-top: 6px;
+		  padding-bottom: 6px;
+		  padding-left: 10px;
+		  padding-right: 10px;
+		  cursor:hand;
+		  font-weight: bold;
+		  text-align: center;
+		  line-height: 14px;}
+
+
+a.menu:link 	{ background-color:#DBE1E9;
+		  background-image: url("http://www.allwebco-templates.com/support/picts/menu.gif");
+		  color: #003399;
+		  border: #999999 0px solid;  }
+
+
+a.menu:visited 	{ background-color:#DBE1E9;
+		  background-image: url("http://www.allwebco-templates.com/support/picts/menu.gif");
+		  color: #003399;
+		  border: #999999 0px solid;  }
+
+
+a.menu:active 	{ background-color:#DBE1E9;
+		  background-image: url("http://www.allwebco-templates.com/support/picts/menu.gif");
+		  color: #003399;
+		  border: #999999 0px solid; }
+
+
+a.menu:hover 	{
+		padding-top: 5px;
+		padding-bottom: 5px;
+		padding-left: 9px;
+		padding-right: 9px; 
+		background-color:#C5D1E8;
+		background-image: url("http://www.allwebco-templates.com/support/picts/spacer.gif");
+		color: #003399;
+		border: #003399 1px solid;
+		}
+
+
+
+

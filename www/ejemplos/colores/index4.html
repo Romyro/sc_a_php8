@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente Judicial</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            background-color: #e9ecef; /* Gris claro de fondo */
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .app-header {
+            background-color: #f8f9fa; /* Blanco muy claro del header */
+            color: #495057; /* Gris oscuro del texto del header */
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #dee2e6; /* Borde sutil del header */
+        }
+
+        .app-header h1 {
+            margin: 0;
+            font-size: 1.3em;
+        }
+
+        .app-header nav a {
+            color: #495057;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        .app-header nav a:hover {
+            color: #007bff; /* Azul similar al botón */
+        }
+
+        .app-container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            flex-grow: 1;
+        }
+
+        .controls-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .controls-bar .primary-actions button {
+            background-color: #007bff; /* Azul similar al botón principal */
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            margin-right: 10px;
+        }
+
+        .controls-bar .primary-actions button:hover {
+            background-color: #0056b3;
+        }
+
+        .year-selector {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .year-selector button {
+            background: none;
+            border: 1px solid #ced4da; /* Borde gris claro para los años */
+            color: #495057;
+            font-size: 0.8em;
+            padding: 5px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .year-selector button.active {
+            background-color: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+
+        .case-card {
+            background-color: #f8f9fa; /* Blanco muy claro para las tarjetas */
+            border: 1px solid #dee2e6; /* Borde gris claro para las tarjetas */
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 15px;
+        }
+
+        .case-card h2 {
+            grid-column: 1 / -1;
+            font-size: 1.1em;
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #333;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+
+        .case-card .detail-item strong {
+            font-weight: bold;
+            color: #495057;
+        }
+
+        .case-card .actions {
+            grid-column: 1 / -1;
+            display: flex;
+            gap: 5px;
+            justify-content: flex-end;
+            margin-top: 10px;
+        }
+
+        .case-card .actions button {
+            background-color: #6c757d; /* Gris similar a botones secundarios */
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 0.8em;
+        }
+
+        .case-card .actions button:hover {
+            background-color: #5a6268;
+        }
+
+        .summary-bar {
+            background-color: #f0f0f0; /* Gris muy claro para la barra de resumen */
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .summary-bar strong {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .summary-bar .badge {
+            background-color: #6c757d;
+            color: white;
+            padding: 4px 6px;
+            border-radius: 3px;
+            font-size: 0.8em;
+        }
+
+        .summary-bar .badge.positive {
+            background-color: #28a745;
+        }
+
+        .summary-bar .badge.negative {
+            background-color: #dc3545;
+        }
+
+        .summary-bar button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 0.8em;
+            margin-left: auto; /* Empuja el botón a la derecha */
+        }
+
+        .summary-bar button:hover {
+            background-color: #0056b3;
+        }
+
+        .detail-block {
+            background-color: #fff;
+            border: 1px solid #e0e0e0; /* Borde gris claro para los bloques de detalle */
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .detail-block h3 {
+            font-size: 1em;
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #333;
+            border-bottom: 1px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+
+        .detail-block p {
+            line-height: 1.6;
+            color: #555;
+            font-size: 0.9em;
+        }
+
+        .detail-block .actions {
+            display: flex;
+            gap: 5px;
+            justify-content: flex-end;
+            margin-top: 10px;
+        }
+
+        .detail-block .actions button {
+            background-color: #ffc107; /* Amarillo similar al "Modificar" */
+            color: #333;
+            border: none;
+            padding: 6px 10px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 0.8em;
+        }
+
+        .detail-block .actions button:hover {
+            background-color: #e0a800;
+        }
+
+        .app-footer {
+            background-color: #f8f9fa; /* Blanco muy claro del footer */
+            color: #6c757d; /* Gris medio del texto del footer */
+            text-align: center;
+            padding: 10px;
+            font-size: 0.8em;
+            border-top: 1px solid #dee2e6; /* Borde sutil del footer */
+        }
+    </style>
+</head>
+<body>
+    <header class="app-header">
+        <h1>Sistema de Gestión Judicial</h1>
+        <nav>
+            <a href="#">Carga Interna</a>
+            <a href="#">Carga Externa</a>
+            <a href="#">Consultar</a>
+            <a href="#">Avanzado</a>
+            <a href="#">Actuani</a>
+            <a href="#">Salir</a>
+        </nav>
+    </header>
+
+
+       <div class="app-container">
+        <div class="controls-bar">
+            <div class="primary-actions">
+                <button>Nuevo Fallo</button>
+                <button>Buscadorito</button>
+            </div>
+            <div class="year-selector">
+                <button>&lt;</button>
+                <button>2023</button>
+                <button>2024</button>
+                <button class="active">2025</button>
+                <button>2026</button>
+                <button>&gt;</button>
+            </div>
+        </div>
+
+        <div class="case-card">
+            <h2>Expediente: 13-07163200-2</h2>
+            <div class="detail-item"><strong>Demandante:</strong> ROJAS AGUERO CINTHIA ANAHI</div>
+            <div class="detail-item"><strong>Demandado:</strong> GOBIERNO DE LA PROVINCIA DE MENDOZA</div>
+            <div class="detail-item"><strong>Tipo:</strong> Acción Procesal Administrativa</div>
+            <div class="detail-item"><strong>Fecha:</strong> 01/04/2025</div>
+            <div class="detail-item"><strong>Ubicación:</strong> Valerio Gómez - Palermo</div>
+            <div class="detail-item"><strong>Jueces:</strong> ...</div>
+            <div class="detail-item"><strong>Fallo:</strong> 4598</div>
+            <div class="detail-item"><strong>Estado:</strong> Fallo</div>
+            <div class="actions">
+                <button>Actualizar</button>
+                <button>Modificar Fallo</button>
+                <button>Eliminar Fallo</button>
+                <button>Cancelar</button>
+            </div>
+        </div>
+
+        <div class="summary-bar">
+            <strong>Sumarios:</strong>
+            <span class="badge">Total: 2</span>
+            <span class="badge positive">Sí Subido: 0</span>
+            <span class="badge negative">No Subido: 2</span>
+            <button>Nuevo Sumario</button>
+        </div>
+
+        <div class="detail-block">
+            <h3>INACTIVIDAD DE LA ADMINISTRACION - DEBERES DE LA ADMINISTRACION - SENTENCIA - PLAZO</h3>
+            <p>En un reclamo administrativo, cuando la pretensión procesal está encaminada contra un supuesto de inactividad, la sentencia estimatoria ordenará que cese aquella omisión obligando a la Administración a cumplir o realizar el acto que proceda en el plazo que fije (TLS 543:235). Ante tales supuestos es perfectamente posible que, además de que se reconozca una situación jurídica individualizada, se adopte como complemento una medida consistente en la condena a la Administración a la práctica de una actuación jurídicamente obligatoria.</p>
+            <div class="actions">
+                <button style="background-color: #ffc107; color: #212529;">Modificar</button>
+                <button style="background-color: #dc3545; color: white;">Eliminar</button>
+            </div>
+        </div>
+
+        <div class="detail-block">
+            <h3>ACCION PROCESAL ADMINISTRATIVA - SENTENCIA - INDEMNIZACION - INTERESES</h3>
+            <p>En el marco de una acción procesal administrativa dirigida a que se cumpla con el pago de la indemnización prevista en el art. 308 inc. b) de la Ley 6722, corresponde computar los intereses desde la fecha de notificación de la Resolución que dispone la baja de la agente y hasta su efectivo pago, si no existe controversia con relación al acto que dispuso el pago, ni en relación con la suma allí determinada como crédito; como tampoco respecto a los intereses; ni hay disposiciones con respecto a la fecha desde la cual se ha configurado el incumplimiento.</p>
+            <div class="actions">
+                <button style="background-color: #ffc107; color: #212529;">Modificar</button>
+                <button style="background-color: #dc3545; color: white;">Eliminar</button>
+            </div>
+        </div>
+    </div>
+
+<div>
+  <label for="editableDiv">Contenido editable:</label><br>
+  <div id="editableDiv" contenteditable="true" style="border: 1px solid #ccc; padding: 10px; width: 100%; min-height: 100px;">
+    La tacha de arbitrariedad requiere que se invoque y demuestre la existencia de vicios graves en el pronunciamiento judicial recurrido, consistentes en razonamientos groseramente ilógicos o contradictorios, apartamiento palmario de las circunstancias del proceso, omisión de consideración de hechos o pruebas decisivas o carencia absoluta de fundamentación. Idem: LS 188-446
+  </div>
+</div>
+<div id="menu" style="display: none; margin-top: 10px;">
+  <button id="edit-link">Editar enlace</button>
+  <button id="delete-link">Eliminar enlace</button>
+</div>
+
+
+
+    <footer class="app-footer">
+        pie
+    </footer>
+
+<script>
+const editableDiv = document.getElementById("editableDiv");
+const menu = document.getElementById("menu");
+let selectedLink = null;
+
+// Crear un enlace al seleccionar texto
+editableDiv.addEventListener("mouseup", function () {
+  const selection = window.getSelection();
+  const selectedText = selection.toString().trim();
+
+  if (selectedText) {
+    const url = prompt(`Ingresa la dirección web para "${selectedText}":`);
+    if (url) {
+      const range = selection.getRangeAt(0);
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.textContent = selectedText;
+
+      range.deleteContents(); // Elimina el texto seleccionado
+      range.insertNode(link); // Inserta el enlace en su lugar
+    }
+  }
+});
+
+// Mostrar menú al hacer clic en un enlace
+editableDiv.addEventListener("click", function (event) {
+  if (event.target.tagName === "A") {
+    selectedLink = event.target;
+    menu.style.display = "block";
+    menu.style.position = "absolute";
+    menu.style.left = `${event.pageX}px`;
+    menu.style.top = `${event.pageY}px`;
+  } else {
+    menu.style.display = "none";
+    selectedLink = null;
+  }
+});
+
+// Editar enlace
+document.getElementById("edit-link").addEventListener("click", function () {
+  if (selectedLink) {
+    const newUrl = prompt("Ingresa la nueva dirección web:", selectedLink.href);
+    if (newUrl) {
+      selectedLink.href = newUrl;
+    }
+  }
+});
+
+// Eliminar enlace
+document.getElementById("delete-link").addEventListener("click", function () {
+  if (selectedLink) {
+    const parent = selectedLink.parentNode;
+    parent.replaceChild(document.createTextNode(selectedLink.textContent), selectedLink);
+    menu.style.display = "none";
+  }
+});
+
+
+</script>
+</body>
+</html>

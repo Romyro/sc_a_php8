@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+  <html xmlns="http://www.w3.org/1999/xhtml">
+		<head>
+			<!-- template designed by Marco Von Ballmoos -->
+			<title>Docs for page phpmailer-fe.php</title>
+			<link rel="stylesheet" href="../media/stylesheet.css" />
+			<meta http-equiv='Content-Type' content='text/html; charset=iso-8859-1'/>
+		</head>
+		<body>
+			<div class="page-body">			
+<h2 class="file-name">/phpmailer-fe.php</h2>
+
+<a name="sec-description"></a>
+<div class="info-box">
+	<div class="info-box-title">Description</div>
+	<div class="nav-bar">
+					<span class="disabled">Description</span> |
+									<a href="#sec-includes">Includes</a>
+			|							<a href="#sec-constants">Constants</a>
+			|									<a href="#sec-functions">Functions</a>
+			</div>
+	<div class="info-box-body">	
+		<!-- ========== Info from phpDoc block ========= -->
+		
+			</div>
+</div>
+		
+
+	<a name="sec-includes"></a>	
+	<div class="info-box">
+		<div class="info-box-title">Includes</div>
+		<div class="nav-bar">
+			<a href="#sec-description">Description</a> |
+						<span class="disabled">Includes</span>
+			|							<a href="#sec-constants">Constants</a>
+				|													<a href="#sec-functions">Functions</a>
+					</div>
+		<div class="info-box-body">	
+			<a name="_$loadDefault"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="include-title">
+			<span class="include-type">include_once</span>
+			(<span class="include-name">$loadDefault</span>)
+			(line <span class="line-number">862</span>)
+		</span>
+	</div>
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Process Plugin</p>
+	
+</div>
+<a name="_$loadDefault"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="include-title">
+			<span class="include-type">include_once</span>
+			(<span class="include-name">$loadDefault</span>)
+			(line <span class="line-number">149</span>)
+		</span>
+	</div>
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">include external configuration files</p>
+	
+</div>
+<a name="_$loadFile"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="include-title">
+			<span class="include-type">include_once</span>
+			(<span class="include-name">$loadFile</span>)
+			(line <span class="line-number">176</span>)
+		</span>
+	</div>
+
+	<!-- ========== Info from phpDoc block ========= -->
+	
+</div>
+<a name="_$loadFile"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="include-title">
+			<span class="include-type">include_once</span>
+			(<span class="include-name">$loadFile</span>)
+			(line <span class="line-number">881</span>)
+		</span>
+	</div>
+
+	<!-- ========== Info from phpDoc block ========= -->
+	
+</div>
+		</div>
+	</div>
+	
+	<a name="sec-constants"></a>	
+	<div class="info-box">
+		<div class="info-box-title">Constants</div>
+		<div class="nav-bar">
+			<a href="#sec-description">Description</a> |
+										<a href="#sec-includes">Includes</a>
+				|						<span class="disabled">Constants</span>
+			|										<a href="#sec-functions">Functions</a>
+					</div>
+		<div class="info-box-body">	
+			<a name="defineDELIMITERLEFT"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">DELIMITERLEFT</span> = &quot;{&quot;
+			(line <span class="line-number">434</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Left Command delimiter</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> string</li>
+			</ul>
+	
+		
+</div>
+<a name="defineDELIMITERRIGHT"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">DELIMITERRIGHT</span> = &quot;}&quot;
+			(line <span class="line-number">440</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Left Command delimiter</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> string</li>
+			</ul>
+	
+		
+</div>
+<a name="defineFEPATH"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">FEPATH</span> = getcwd().substr($_SERVER['PHP_SELF'],0,1)
+			(line <span class="line-number">70</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Term, PHPMailer-FE base path (works with Linux and Windows)</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> <p>string</p><p>NOTE: Required here, do not change</p></li>
+			</ul>
+	
+		
+</div>
+<a name="defineNEWLINE"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">NEWLINE</span> = $newline
+			(line <span class="line-number">428</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Term, Newline (end of line)</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> string</li>
+			</ul>
+	
+		
+</div>
+<a name="defineSEPARATOR"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">SEPARATOR</span> = $separator
+			(line <span class="line-number">419</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Term, Separator (field / value separator)</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> string</li>
+			</ul>
+	
+		
+</div>
+<a name="defineVERSION"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="const-title">
+			<span class="const-name">VERSION</span> = &quot;4.0.2&quot;
+			(line <span class="line-number">61</span>)
+		</span>
+	</div>
+	
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Defined Term, PHPMailer-FE Version number (for debugging mostly)</p>
+	<ul class="tags">
+				<li><span class="field">var:</span> <p>string</p><p>NOTE: Required here, do not change</p></li>
+			</ul>
+	
+		
+</div>
+		</div>
+	</div>
+	
+	
+	<a name="sec-functions"></a>	
+	<div class="info-box">
+		<div class="info-box-title">Functions</div>
+		<div class="nav-bar">
+			<a href="#sec-description">Description</a> |
+										<a href="#sec-includes">Includes</a>
+				|										<a href="#sec-constants">Constants</a>
+				|									<span class="disabled">Functions</span>
+		</div>
+		<div class="info-box-body">	
+			<a name="functionbuild_body" id="functionbuild_body"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">build_body</span> (line <span class="line-number">1437</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to build the redirect HTML page for redirect (if no redirect specified)</p>
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			build_body
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$title</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$bgcolor</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$text_color</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$link_color</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$vlink_color</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$alink_color</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$style_sheet</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$title</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$bgcolor</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$text_color</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$link_color</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$vlink_color</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$alink_color</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$style_sheet</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functioncheckBanlist" id="functioncheckBanlist"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">checkBanlist</span> (line <span class="line-number">1484</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to check the user's IP address or Remote Host is on the banlist</p>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			checkBanlist
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$fileBanlist</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$fileBanlist</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functioncheckBannedInput" id="functioncheckBannedInput"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">checkBannedInput</span> (line <span class="line-number">1520</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to check for banned input on fields that contain &quot;nourl&quot; or &quot;comments&quot; in field name</p>
+<p class="description"><p><ul><li>will add IP / Remote Host to the ban list log if found and stop processing</li></ul></p></p>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			checkBannedInput
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$key</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$value</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$fileBanlist</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$key</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$value</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$fileBanlist</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functioncheckworxdnsrr" id="functioncheckworxdnsrr"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">checkworxdnsrr</span> (line <span class="line-number">1548</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to do the DNS MX record check for Windows based servers</p>
+	<ul class="tags">
+				<li><span class="field">return:</span> (returns true if hostname MX record exists</li>
+			</ul>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			checkworxdnsrr
+		</span>
+					(<span class="var-type">mixed</span>&nbsp;<span class="var-name">$hostName</span>, [<span class="var-type">string</span>&nbsp;<span class="var-name">$recType</span> = <span class="var-default">'MX'</span>], <span class="var-type">string</span>&nbsp;<span class="var-name">$hostname</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$hostname</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$recType</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functioncheck_banlist" id="functioncheck_banlist"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">check_banlist</span> (line <span class="line-number">1044</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to check the banlist</p>
+<p class="description"><p>calls error function if banned email is found</p></p>
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			check_banlist
+		</span>
+					(<span class="var-type">array</span>&nbsp;<span class="var-name">$bannedEmails</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$email</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">array</span>
+				<span class="var-name">$bannedEmails</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$email</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functioncheck_referer" id="functioncheck_referer"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">check_referer</span> (line <span class="line-number">1072</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to check referer (IP or Domain of submitted $_POST)</p>
+<p class="description"><p>calls error function if referer is NOT found</p></p>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			check_referer
+		</span>
+					(<span class="var-type">array</span>&nbsp;<span class="var-name">$referers</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">array</span>
+				<span class="var-name">$referers</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functionfileUpload" id="functionfileUpload"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">fileUpload</span> (line <span class="line-number">931</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function create arrays needed for file attachments</p>
+<p class="description"><p>Many thanks to &quot;equimax&quot; on the Forum for the core of the code</p></p>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			fileUpload
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$file</span>, <span class="var-type">array</span>&nbsp;<span class="var-name">$allowedFileTypes</span>, <span class="var-type">integer</span>&nbsp;<span class="var-name">$no_files</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$file</span>			</li>
+					<li>
+				<span class="var-type">array</span>
+				<span class="var-name">$allowedFileTypes</span>			</li>
+					<li>
+				<span class="var-type">integer</span>
+				<span class="var-name">$no_files</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functiongetContents" id="functiongetContents"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">getContents</span> (line <span class="line-number">1595</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			getContents
+		</span>
+					(<span class="var-type">mixed</span>&nbsp;<span class="var-name">$contents</span>, [<span class="var-type">mixed</span>&nbsp;<span class="var-name">$filename</span> = <span class="var-default">""</span>])
+			</div>
+
+		
+	
+</div>
+<a name="functiongetTplFile" id="functiongetTplFile"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">getTplFile</span> (line <span class="line-number">1651</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			getTplFile
+		</span>
+					(<span class="var-type">mixed</span>&nbsp;<span class="var-name">$filename</span>)
+			</div>
+
+		
+	
+</div>
+<a name="functionmail_it" id="functionmail_it"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">mail_it</span> (line <span class="line-number">1279</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to mail the content</p>
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			mail_it
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$content</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$subject</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$email</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$realname</span>, <span class="var-type">string/array</span>&nbsp;<span class="var-name">$recipient</span>, [<span class="var-type">mixed</span>&nbsp;<span class="var-name">$inbound</span> = <span class="var-default">true</span>])
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$content</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$subject</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$email</span><span class="var-description">: (from email)</span>			</li>
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$realname</span><span class="var-description">: (from name)</span>			</li>
+					<li>
+				<span class="var-type">string/array</span>
+				<span class="var-name">$recipient</span><span class="var-description">: (to)</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functionparse_form" id="functionparse_form"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">parse_form</span> (line <span class="line-number">1110</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to: sort, exclude keys, and format content string</p>
+	
+	<div class="method-signature">
+		<span class="method-result">string</span>
+		<span class="method-name">
+			parse_form
+		</span>
+					(<span class="var-type">array</span>&nbsp;<span class="var-name">$array</span>, [<span class="var-type">array</span>&nbsp;<span class="var-name">$sort</span> = <span class="var-default">""</span>])
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">array</span>
+				<span class="var-name">$array</span>			</li>
+					<li>
+				<span class="var-type">array</span>
+				<span class="var-name">$sort</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functionprint_error" id="functionprint_error"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">print_error</span> (line <span class="line-number">964</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Error processing function</p>
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			print_error
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$reason</span>, [<span class="var-type">int</span>&nbsp;<span class="var-name">$type</span> = <span class="var-default">0</span>])
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$reason</span>			</li>
+					<li>
+				<span class="var-type">int</span>
+				<span class="var-name">$type</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="functionutf8_urldecode" id="functionutf8_urldecode"><!-- --></a>
+<div class="evenrow">
+	
+	<div>
+		<span class="method-title">utf8_urldecode</span> (line <span class="line-number">1470</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to decode URL including UTF8 elements</p>
+	
+	<div class="method-signature">
+		<span class="method-result">void</span>
+		<span class="method-name">
+			utf8_urldecode
+		</span>
+					(<span class="var-type">string</span>&nbsp;<span class="var-name">$str</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$str</span>			</li>
+				</ul>
+		
+	
+</div>
+<a name="function_validateEmail" id="function_validateEmail"><!-- --></a>
+<div class="oddrow">
+	
+	<div>
+		<span class="method-title">_validateEmail</span> (line <span class="line-number">1566</span>)
+	</div> 
+
+	<!-- ========== Info from phpDoc block ========= -->
+<p class="short-description">Function to validate an email address (format and MX record)</p>
+	<ul class="tags">
+				<li><span class="field">return:</span> (returns true if email address is properly formatted and MX record exists</li>
+			</ul>
+	
+	<div class="method-signature">
+		<span class="method-result">boolean</span>
+		<span class="method-name">
+			_validateEmail
+		</span>
+					(<span class="var-type">mixed</span>&nbsp;<span class="var-name">$emailAddy</span>, <span class="var-type">string</span>&nbsp;<span class="var-name">$email</span>)
+			</div>
+
+			<ul class="parameters">
+					<li>
+				<span class="var-type">string</span>
+				<span class="var-name">$email</span>			</li>
+				</ul>
+		
+	
+</div>
+		</div>
+	</div>
+	
+	<p class="notes" id="credit">
+		Documentation generated on Tue, 10 Mar 2009 14:59:49 -0400 by <a href="http://www.phpdoc.org" target="_blank">phpDocumentor 1.3.0RC3</a>
+	</p>
+	</div></body>
+</html>

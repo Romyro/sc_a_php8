@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplo Menú</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Estilo para el contenedor principal */
+#elFallo {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+}
+
+/* Topnav */
+.topnav {
+  background-color: #4071ba;
+  overflow: hidden;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.topnav a {
+  float: left;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.topnav a:hover {
+  background-color: #305a94;
+  transform: scale(1.05);
+}
+
+.topnav-right {
+  float: right;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+th {
+  background-color: #4071ba;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #dce6f7;
+}
+
+.eti {
+  font-weight: bold;
+}
+
+.td_enlace {
+  color: #4071ba;
+  text-decoration: none;
+}
+
+.td_enlace:hover {
+  text-decoration: underline;
+  color: #305a94;
+}
+
+
+</style>
+</head>
+<body>
+  <!-- Menú principal -->
+  <div id="esMenuF" class="menu">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+
+  <div id="elFallo">
+  <div id="esMenuF" class="topnav">
+    <a href="javascript:void(0)" onclick="verFS('4577','','verFS')">
+      <i class="fa-solid fa-rotate"></i> Actualizar
+    </a>
+    <div class="topnav-right">
+      <a href="javascript:void(0)" onclick="editaF('4577')">Modificar Fallo</a>
+      <a href="javascript:void(0)" onclick="eliminaF('4577')">Eliminar Fallo</a>
+      <a href="javascript:void(0)" onclick="resetear()">Cancelar</a>
+    </div>
+  </div>
+  <table>
+    <tbody>
+      <tr>
+        <td class="td_expte">13-07194584-1/1</td>
+        <td colspan="5" class="td_car">LEMOS SILVIA BEATRIZ, SÍNDICA EN AUTOS...</td>
+      </tr>
+      <tr>
+        <td><span class="eti">Fecha</span></td>
+        <td>04/02/2025</td>
+        <td style="text-align:right"><span class="eti">Ubicación</span></td>
+        <td></td>
+        <td style="text-align:right"><span class="eti">Competencia</span></td>
+        <td>Sala Primera</td>
+      </tr>
+      <tr>
+        <td><span class="eti">Jueces</span></td>
+        <td id="firmantesF" colspan="5">Gomez - Day - Llorente</td>
+      </tr>
+      <tr>
+        <td colspan="5"><span class="eti">Fallo:</span><span class="eti" id="fallo">4577</span></td>
+        <td class="der"></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>
+          <a class="td_enlace" target="_blank" href="https://www2.jus.mendoza.gov.ar/listas/proveidos/vertexto.php?ide=10970845641">
+            Fallo
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <div id="bNeoS" class="topnav">
+    <div class="topnav-right">
+      <a href="javascript:void(0)" onclick="neoS('4577')">Nuevo Sumario</a>
+    </div>
+  </div>
+</div>
+
+
+  <script src="scripts.js"></script>
+</body>
+</html>

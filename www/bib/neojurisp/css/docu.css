@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 100%;
+	font-family: 'Lato',  sans-serif;
+	/*font-size: 18px;*/
+}
+
+body {
+	width: 100%;
+	margin: 0 auto;
+	padding-bottom: 1px;
+	background-color: #FFFFFF;
+}
+
+::before, ::after {
+	box-sizing:inherit; 
+}
+
+
+.row::after {
+	content: ""; 
+	display: table; clear: both; 
+}
+
+.izq {text-align:left; }
+.cen {text-align:center; }
+.der {text-align:right; }
+
+#fijo {
+	background-color: #FFFFFF;
+	/*color: white;*/
+	overflow: hidden;
+	position: sticky;
+	position: -webkit-sticky;
+	top: 0;
+	padding:20px 0;
+
+}
+
+.sidebar {
+	height: 100%;
+	width: 30%;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 0;	
+	background: #1abc9c;
+	overflow-x: hidden;
+	transition: 0.5s;
+	/*padding-top: 200px;*/
+	padding-left: 1%;
+	padding-right:1%;
+}
+
+
+.sidebar #b_open, .sidebar #b_close {
+	position: absolute;
+	top: 0;
+	right: 5px;
+	font-size:32px;
+  	cursor: pointer;
+  	color: #0f63ab;
+}
+
+.sidebar #b_open {display:none; } 
+
+#side_main {
+	position:relative;
+	margin-top: 42px;
+}
+
+
+
+.accordion, #botSumarios {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+#botSumarios{ 
+	border-radius: 5px; 
+}
+
+#botSumarios:after{
+  content: '\2212';
+  color: #777;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.active, .accordion:hover, #botSumarios:hover {
+  background-color: #ccc;
+}
+
+.accordion:after{
+  content: '\002B';
+  color: #777;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+#botSumarios.activo:after{
+  content: '\002B' !important;
+  color: #777;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after{
+  content: "\2212";
+}
+
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0px;
+  overflow-y: scroll;
+  transition: max-height 0.2s ease-out;
+}
+
+
+
+#aco_precedentes, #aco_sucesores {
+	display: none;
+}
+
+
+
+#main {
+	transition: margin-left .5s;
+	padding: 16px 16px 16px 46px;
+	margin-left: 30%;
+	margin-right:30px;
+	
+}
+
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  /*.sidebar a {font-size: 18px;}*/
+}
+
+
+
+
+.datos{
+	/*padding:20px;*/
+	border: 1px solid #CCC;
+	border-radius:5px;
+	border-bottom:none;	
+}
+
+.datos .row {
+	border-bottom: 1px solid #CCC;
+	padding:5px 20px 10px 30px;
+}
+
+#aco_sumarios{
+	border: 1px solid #CCC;
+	border-radius:5px;
+}
+
+#losSumarios {
+  padding: 20px;
+}
+
+.ficha {
+  margin: 5px 0 10px 0;
+  padding: 5px 10px 10px 10px;
+  border-bottom: 1px dotted #0f63ab;
+}
+
+.eti {margin-right:10px; }

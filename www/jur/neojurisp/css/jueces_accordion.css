@@ -1,0 +1,133 @@
+/* Acordiones */
+
+button.accordion {
+  color: #FFFFFF;
+  background-color: #2896D5;
+  background-color: #1076AB;
+  cursor: pointer;
+  padding: 10px 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  transition: 0.4s;
+ /* border: 1px solid #EEE;
+  border:1px solid #f6f8f5;
+  border: 1px solid #0062A9;
+  font-size: 15px;*/
+  border-radius: 5px;
+  margin: 1px 0 1px 0;
+  /*background-image: linear-gradient(to right, #ffffff, #f8f8fc, #f0f2f9, #e6ecf6, #dbe7f2);*/
+}
+
+.accordion.active{
+	font-weight: bold;
+}
+
+.accordion:after {
+  content: '\002B';
+  color: #FFFFFF;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.accordion.active:after {
+  content: "\2212";
+}
+
+button.accordion .cant{
+	color:inherit;
+}
+
+.panel {
+  padding: 10px 1px 10px 1px ;
+  /*background-color: #F0F2F2;
+  background-image: linear-gradient(to right, #ffffff, #f8f8fc, #f0f2f9, #e6ecf6, #dbe7f2); 
+  margin-top:-5px;*/
+  border-radius: 5px;
+  display:none;
+  max-height: 540px;
+  overflow: auto;
+}
+
+
+#panel_jueces.panel {
+  max-height:230px;
+  /*overflow-y:auto;*/
+}
+/*
+#lasCausas a.panel_enlace { font-size:14px; }
+*/
+
+
+
+button.accordion .cant i{ 
+	margin-left:16px; 
+}
+
+select#lasVoces {
+	width:99%;
+	overflow-x:auto; 
+	overflow-y:auto; 
+	border:none; 
+}
+
+
+a.panel_enlace { 
+	display: block; 
+}
+
+a.panel_enlace,
+select#lasVoces option {	
+	padding: 5px 1px 5px 7px;
+	text-decoration: none;
+	cursor: pointer;
+	color: #0062A9;
+	border-radius: 4px; 
+	font-size: 14px;
+	/*border-left: 5px solid #FFF;*/
+	white-space: nowrap;
+}
+
+a.panel_enlace:hover,
+select#lasVoces option:hover,
+select#lasVoces option:checked {
+	/*color: #0062A9;
+	background-color: #0B64AA;
+	background-image: linear-gradient(to right, #2896d5, #81ace1, #b5c5eb, #dfe1f4, #ffffff);*/
+	/*background-color: #FFFFFF;
+	color: #000000;*/
+	background-color: #F1FAFC;	
+	font-weight: bold;	
+}
+
+
+#lasCausas a.panel_enlace{
+	display: inline-block; /* Asegura que el <a> se comporte como un bloque en línea */
+    width: 200px; /* Establece el ancho deseado del <a> */
+	width: 98%;
+    white-space: nowrap; /* Impide que el texto se divida en varias líneas */
+    overflow: hidden; /* Oculta el desbordamiento del texto */
+    text-overflow: ellipsis; /* Agrega puntos suspensivos al final del texto cortado */
+}
+
+a.inhabil{
+	color: #00546F !important;
+	cursor: default !important;
+}
+
+a.inhabil:hover{
+	background-color:transparent !important;  
+}
+
+input#letra {
+	width: 99%;
+	padding: 5px 5px 5px 10px;
+	text-decoration: none;
+	cursor: pointer;
+	color: #00546F;
+	border-radius: 4px; 
+	font-size: 14px; 
+}
+

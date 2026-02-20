@@ -1,0 +1,35 @@
+#menuh{
+position:relative;
+margin:2% 1% 0.1% 1%;
+padding:0.5% 0.5%;
+text-align:right;
+}
+
+#menuh ul#navlist{
+margin:1% 0.1% 0 0.1%;
+padding:2% 0.1% 0 0.1%;
+list-style-type: none;
+background-color:#0E3D4D;
+background-color:transparent;
+color:#F5F5F5;
+width:100%;
+text-align: center;
+text-align:right;
+}
+
+#menuh ul#navlist li{display:inline;}
+
+#menuh ul#navlist li a{
+text-decoration: none;
+background-color:transparent;
+color:#FFFFFF;
+padding:1px 10px;
+margin:0;
+border-left: 2px solid #81999F;
+font-size:75%;
+font-weight:bold;
+}
+
+#menuh ul#navlist li a:hover{
+color:#BFEBFF; text-decoration:underline;
+}

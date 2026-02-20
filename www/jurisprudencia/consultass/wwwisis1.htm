@@ -1,0 +1,411 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+
+<html>
+
+<head>
+<title>GU&Iacute;A DE IMPLANTACI&Oacute;N DE LA INTERFAZ WWWISIS</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 1.1">
+</head>
+
+<body>
+<table cellpadding=0 cellspacing=0 width=100%>
+<tr><td width=60%><h1><a href="indice.html" name="_Toc393214719"><font color="#000000"><em><b>Gu&iacute;a de Implantaci&oacute;n de la 
+Interfaz WWWIsis</b></em></font></a> </h1>
+</td><td align=right width=25%><p align=center><a href="/investigacion/bdweb/indice.html#contenido"><img src="../images/tdc.gif" alt="[Contenido]" align=bottom border=0 width=89 height=31></a> </p>
+<p align=center><a href="websql.html"><img src="../images/anterior.gif" alt="[Anterior]" align=bottom border=0 width=32 height=31></a>	<a href="/investigacion/bdweb/cuadro.htm"><img src="../images/siguiente.gif" alt="[Siguiente]" align=bottom border=0 width=32 height=31></a> </p>
+</td></tr>
+</table>
+<p align=center>&#160; </p>
+<p align=center>&#160;</p>
+<ul>
+<li><a href="#Introducci&oacute;n">Introducci&oacute;n</a></li>
+<li><a href="#Instalaci&oacute;n">Instalaci&oacute;n</a><ul>
+<li><a href="#Adquisici&oacute;n del Software de WWWIsis">Adquisici&oacute;n del Software de WWWIsis</a></li>
+<li><a href="#Instalaci&oacute;n de los Archivos de WWWIsis">Instalaci&oacute;n de los Archivos de WWWIsis</a></li>
+</ul>
+</li>
+<li><a href="#Instalaci&oacute;n de los Archivos de la Base de Datos ISIS">Instalaci&oacute;n de los Archivos de la Base de Datos ISIS</a><ul>
+<li><a href="#bPara Linux">Para Linux</a></li>
+<li><a href="#bPara Windows">Para Windows</a></li>
+</ul>
+</li>
+<li><a href="#Prueba de la Instalaci&oacute;n">Prueba de la Instalaci&oacute;n</a></li>
+<li><a href="#Uso de WWWIsis">Uso de WWWIsis</a><ul>
+<li><a href="#Sintaxis General">Sintaxis General</a></li>
+<li><a href="#Par&aacute;metros Requeridos">Par&aacute;metros Requeridos</a></li>
+<li><a href="#Grupos de Par&aacute;metros">Grupos de Par&aacute;metros</a></li>
+<li><a href="#Par&aacute;metro &quot;?&quot; y Mensajes de Errores">Par&aacute;metro &quot;?&quot; y Mensajes de Errores</a></li>
+</ul>
+</li>
+<li><a href="#Aplicaci&oacute;n CGI con WWWIsis">Aplicaci&oacute;n CGI con WWWIsis</a><ul>
+<li><a href="#Formulario HTML">Formulario HTML</a></li>
+<li><a href="#Escrito CGI">Escrito CGI</a></li>
+<li><a href="#Archivo con Par&aacute;metros Generales">Archivo con Par&aacute;metros Generales</a></li>
+<li><a href="#Archivo con Formato de Salida">Archivo con Formato de Salida</a></li>
+</ul>
+</li>
+</ul>
+<hr>
+<font FACE="Arial"><h4><a name="Introducci&oacute;n"><strong>Introducci&oacute;n</strong></a><font size=2>&#160;</font></h4>
+<p><font size=2>En la etapa de desarrollo del presente Trabajo de Graduaci&oacute;n se realizaron diversas pruebas con la herramienta 
+WWWIsis en las plataformas Linux, Windows NT y Windows95.</font></p>
+<p><font size=2>Para el primer caso se configur&oacute; una PC con el sistema operativo Linux ver. 1.2.13, el servidor Web NCSA y el 
+programa WWWIsis para dicho sistema operativo. Adicionalmente se export&oacute; una base de datos Micro 
+CDS/ISIS ver. 3.07 (para DOS) en formato ISO, junto con los dem&aacute;s archivos de la base de datos; por lo cual se 
+emplearon los procedimientos LOADISO y FULLINV provistos con la herramienta WWWIsis.</font></p>
+<p><font size=2>Para el segundo caso se configur&oacute; una PC con el servidor Windows NT 4.0 y el Internet Information Server ver. 
+2.0 de Microsoft, instalando la interfaz WWWIsis para dicho sistema operativo. Se llevaron a cabo dos tipos de 
+prueba:</font></p>
+<ol TYPE="a">
+<li><font size=2>Con acceso a una base de datos Micro CDS/ISIS ver. 3.07 (para DOS) instalada en el mismo servidor 
+Windows NT;</font></li>
+<li><font size=2>Con acceso a una base de datos Micro CDS/ISIS ver. 3.07 (para DOS) instalada en otro servidor bajo la 
+plataforma Novell 3.11, a trav&eacute;s de una red inform&aacute;tica.</font></li>
+</ol>
+<p><font size=2>Finalmente, para el caso de Windows95, se configur&oacute; una PC con el servidor Web OmniHTTPd ver. 1.0F y se 
+instal&oacute; la interfaz WWWIsis para dicho sistema operativo, accediendo a una base de datos Micro CDS/ISIS ver. 
+3.07 (para DOS) instalada en el mismo equipo.</font></p>
+<p><font size=2>A continuaci&oacute;n se desarrolla una gu&iacute;a pr&aacute;ctica para implantar la interfaz WWWIsis en las plataformas Linux y 
+Windows NT y Windows95. La gu&iacute;a contiene los pasos necesarios para instalar correctamente dicha interfaz, 
+los cuales no se proveen en el Manual de WWWIsis. Adicionalmente se desarrollan ejemplos de aplicaci&oacute;n y 
+uso de WWWIsis que le ayudar&aacute;n a publicar bases de datos ISIS en poco tiempo.</font></p>
+<p><font size=2></font>&nbsp;</p>
+<h4><a name="Instalaci&oacute;n"><b>Instalaci&oacute;n</b></a></h4>
+<p><a name="Adquisici&oacute;n del Software de WWWIsis"><font size=2><b><i>Adquisici&oacute;n del Software de WWWIsis</i></b></font></a></p>
+<p><font size=2>El software de WWWIsis es distribuido gratuitamente por BIREME (Brasil), en un archivo comprimido (.zip) en 
+el siguiente sitio FTP:</font></p>
+<ul>
+<li><font size=2>Para Linux:	</font><a href="http://brme.bireme.br/wwwisis/pc/Linux_1.2.13/wwwisis.zip"><font size=2>http://brme.bireme.br/wwwisis/pc/Linux_1.2.13/wwwisis.zip</font></a><font size=2> (326 KB)</font></li>
+<li><font size=2>Para Windows: </font><a href="http://brme.bireme.br/wwwisis/pc/DOS/wwwi32.zip"><font size=2>http://brme.bireme.br/wwwisis/pc/DOS/wwwi32.zip</font></a><font size=2> (555 KB)</font></li>
+</ul>
+<p><a name="Instalaci&oacute;n de los Archivos de WWWIsis"><font size=2><b><i>Instalaci&oacute;n de los Archivos de WWWIsis</i></b></font></a></p>
+<p><font size=2>Una vez que haya adquirido el archivo de distribuci&oacute;n de WWWIsis (.zip), debe descomprimirlo en un directorio 
+que destine para dicha interfaz. Se recomienda que sea un subdirectorio dentro del directorio de escritos CGI del 
+servidor Web. Si prefiere otro directorio, deber&aacute; copiar o mover el archivo wwwisis (Linux) o wwwi32.exe 
+(Windows) al directorio de escritos CGI.</font></p>
+<ul>
+<li><font size=2>Para descomprimir en Linux ejecute lo siguiente:</font></li>
+</ul>
+<ul>
+<li><ul>
+<li><ul>
+<li><font size=2>&#133;/&lt;dir-wwwisis&gt;/unzip wwwisis.zip</font></li>
+</ul>
+</li>
+</ul>
+<p><font size=2>Donde &lt;dir-wwwisis&gt; es el directorio de WWWIsis.</font> </p>
+</li>
+</ul>
+<ul>
+<li><font size=2>Para descomprimir en Windows ejecute alguna herramienta para descompresi&oacute;n de archivos desde la 
+l&iacute;nea de comandos:</font></li>
+</ul>
+<ul>
+<li><ul>
+<li><ul>
+<li><font size=2>C:\&#133;\&lt;dir-wwwisis&gt;\pkunzip.exe wwwisis.zip</font></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><font size=2><i>Nota para Linux:</i></font></p>
+<p><font size=2>Despu&eacute;s de descomprimir el archivo de distribuci&oacute;n de WWWIsis, deber&aacute; modificar el archivo fullinv.sh, de tal 
+forma que el orden de las l&iacute;neas quede as&iacute;:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>./mx $1 fst=@ stw=@ ln1=$1.lk1 ln2=$1.lk2 +fix -all now tell=100 </font><p><font size=2>echo sorting $1.lk1... </font></p>
+<p><font size=2>sort -o $1.lk1 $1.lk1 </font></p>
+<p><font size=2>echo sorting $1.lk2... </font></p>
+<p><font size=2>sort -o $1.lk2 $1.lk2 </font></p>
+<p><font size=2>./ifload $1 $1.lk1 $1.lk2 +fix tell=1000 -reset -balan </font></p>
+<p><font size=2>rm $1.lk1 </font></p>
+<p><font size=2>rm $1.lk2 </font></p>
+<p><font size=2>rm $1.ln1	# no necesario </font></p>
+<p><font size=2>rm $1.ln2	# no necesario</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><h4><a name="Instalaci&oacute;n de los Archivos de la Base de Datos ISIS"><b>Instalaci&oacute;n de los Archivos de la Base de Datos ISIS</b></a></h4>
+<p><a name="bPara Linux"><font size=2><b><i>Para Linux</i></b></font></a></p>
+<ol>
+<li><font size=2>Cree una base de datos ISO (&lt;nbd&gt;.iso) bajo DOS con el programa Micro CDS/ISIS.<br>
+Donde &lt;ndb&gt; es el nombre de la base de datos. </font></li>
+<li><font size=2>Transfiera el archivo &lt;nbd&gt;.iso al directorio de WWWIsis en el servidor Linux, a trav&eacute;s de FTP en modo 
+ASCII.</font></li>
+<li><font size=2>De igual forma transfiera los dem&aacute;s archivos de la base de datos: archivo de selecci&oacute;n de campos 
+(&lt;nbd&gt;.fst), archivos de formato (&lt;nbd&gt;.pft) y archivo &quot;stop word&quot; (&lt;nbd&gt;.stw).</font></li>
+<li><font size=2>Ejecute el procedimiento LOADISO para crear el archivo maestro del archivo ISO: 
+../&lt;dir-wwwisis&gt;/loadiso.sh &lt;nbd&gt; </font></li>
+<li><font size=2>Ejecute el procedimiento FULLINV para generar el o los archivos invertidos:<br>
+../&lt;dir-wwwisis&gt;/fullinv.sh &lt;nbd&gt;</font></li>
+</ol>
+<p><a name="bPara Windows"><font size=2><b><i>Para Windows</i></b></font></a></p>
+<ol>
+<li><font size=2>Copie todos los archivos de la base de datos al directorio de WWWIsis en el servidor Windows NT.</font></li>
+<li><font size=2>Si utiliza una base de datos ISO (&lt;nbd&gt;.iso), ejecute el procedimiento LOADISO para crear el archivo 
+maestro del archivo ISO:<br>
+C:\..\&lt;dir-wwwisis&gt;\loadiso.bat &lt;nbd&gt;.iso &lt;nbd&gt; <br>
+Donde &lt;ndb&gt; es el nombre de la base de datos y &lt;dir-wwwisis&gt; es el directorio de WWWIsis. </font></li>
+<li><font size=2>Ejecute el procedimiento FULLINV para generar el o los archivos invertidos: 
+C:\..\&lt;dir-wwwisis&gt;\fullinv.bat &lt;nbd&gt; &lt;nbd&gt;.fst &lt;nbd&gt;</font></li>
+</ol>
+<p><font size=2><b><i>Notas</i></b><b>:</b></font></p>
+<p><font size=2>Una vez que haya ejecutado los procedimientos LOADISO y/o FULLINV en ambas plataformas, tiene la opci&oacute;n 
+de mover los archivos de la base de datos a otro directorio diferente al directorio de WWWIsis. Sin embargo, 
+deber&aacute; tener cuidado de especificar la ruta completa a dichos archivos en los par&aacute;metros de WWWIsis que lo 
+requieran.</font></p>
+<p><font size=2>En otras palabras, si los archivos de la base de datos ISIS no residen en el mismo directorio donde se encuentra 
+el archivo ejecutable de WWWIsis (directorio de escritos CGI), o si residen en otro servidor (por ejemplo. 
+Novell), deber&aacute; incluir la ruta completa a dichos archivos en los par&aacute;metros que se pasan a WWWIsis.</font></p>
+<p><font size=2>Para todas las dem&aacute;s instrucciones de esta gu&iacute;a se asumir&aacute; que se trabaja en un subdirectorio del directorio de 
+escritos CGI, donde se encuentran el programa ejecutable WWWIsis y todos los archivos relacionados, 
+incluyendo los de la base de datos ISIS.</font></p>
+<h4><a name="Prueba de la Instalaci&oacute;n"><b>Prueba de la Instalaci&oacute;n</b></a></h4>
+<p><font size=2>Despu&eacute;s de haber instalado WWWIsis y los archivos de la base de datos ISIS, puede probar ejecutar el 
+programa desde la l&iacute;nea de comandos del sistema operativo, como se indica a continuaci&oacute;n:</font></p>
+<ol>
+<li><font size=2>Cambie al directorio de WWWIsis.</font></li>
+<li><font size=2>Ejecute la siguiente l&iacute;nea: &lt;prog-wwwisis&gt; db=&lt;nbd&gt; to=3 pft=@&lt;nbd&gt;.pft</font></li>
+</ol>
+<ul>
+<li><font size=2>Donde:</font></li>
+</ul>
+</font><table cellpadding=4 cellspacing=0 width=575>
+<tr><td valign=top width=23%><font FACE="Arial"><p align=right><font size=2>&lt;prog-wwwisis&gt; :</font></font> </p>
+</td><td valign=top width=77%><font FACE="Arial"><p><font size=2>es el nombre del programa ejecutable de WWWIsis: wwwisis (Linux) &oacute; 
+wwwi32.exe (Windows).</font></font> </p>
+</td></tr>
+<tr><td valign=top width=23%><font FACE="Arial"><p align=right><font size=2>&lt;nbd&gt; :</font></font> </p>
+</td><td valign=top width=77%><font FACE="Arial"><p><font size=2>es el nombre de la base de datos ISIS (todos sus correspondientes archivos 
+deben haber sido creados previamente).</font></font> </p>
+</td></tr>
+</table>
+<font FACE="Arial"><p><font size=2>Como resultado se desplegar&aacute;n los primeros tres registros (par&aacute;metro to) de la base de datos especificada en el 
+par&aacute;metro db, de acuerdo al formato de despliegue del archivo &lt;nbd&gt;.pft que se indica en el par&aacute;metro pft. Si no 
+logra estos resultados, aseg&uacute;rese de haber seguido correctamente todos los pasos anteriores.</font></p>
+<h4><a name="Uso de WWWIsis"><b>Uso de WWWIsis</b></a></h4>
+<p><a name="Sintaxis General"><font size=2><b><i>Sintaxis General</i></b></font></a></p>
+<p><font size=2>WWWIsis posee dos sintaxis generales, las cuales son:</font></p>
+<ol TYPE="a">
+<li><font size=2>db = &lt;nbd&gt; [opciones]	Donde &lt;ndb&gt; es el nombre de la base de datos ISIS.</font></li>
+<li><font size=2>in = &lt;archivo&gt;	Donde &lt;archivo&gt; es el nombre de un archivo ASCII.</font></li>
+</ol>
+<p><font size=2>WWWIsis funcionar&aacute; con una base de datos de acuerdo a los par&aacute;metros especificados desde la l&iacute;nea de 
+comandos (sintaxis a) o desde un archivo especificado en el par&aacute;metro in (sintaxis b). Por ejemplo:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>wwwisis db=cds bool=agua pft=v70</font></li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>En el ejemplo anterior, WWWIsis abre la base de datos CDS, ejecuta la b&uacute;squeda del t&eacute;rmino agua (par&aacute;metro 
+bool) y despliega el campo con etiqueta 70 de los registros recuperados.</font></p>
+<p><font size=2>El mismo resultado se obtendr&iacute;a utilizando el siguiente comando:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>wwwisis in=param</font></li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>Donde el archivo param contiene las siguientes l&iacute;neas:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>db=cds </font><p><font size=2>bool=agua </font></p>
+<p><font size=2>pft=v70</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>Todos los par&aacute;metros son los mismos en ambas sintaxis, la diferencia consiste en la forma de listarlos. En ambas 
+sintaxis, los nombres de todos los par&aacute;metros deben ser especificados en letras min&uacute;sculas, separado por un 
+espacio (sintaxis a) o un car&aacute;cter de l&iacute;nea nueva (sintaxis b).</font></p>
+<p><font size=2>&#160;</font></p>
+<p><font size=2>Cuando la especificaci&oacute;n de un par&aacute;metro en la l&iacute;nea de comando contiene alg&uacute;n car&aacute;cter que pueda ser 
+interpretado por el sistema operativo como el fin del par&aacute;metro (espacio en blanco,&#145;, |, /, etc.), es necesario 
+encerrar entre comillas dobles el nombre y el contenido del par&aacute;metro. As&iacute;:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>wwwisis db=cds &quot;bool=agua and planta&quot; from=1 &quot;pft=v70|; |&quot;</font></li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><a name="Par&aacute;metros Requeridos"><font size=2><b><i>Par&aacute;metros Requeridos</i></b></font></a></p>
+<p><font size=2>En un principio, es posible especificar cualquier combinaci&oacute;n de par&aacute;metros WWWIsis, de tal forma que tenga 
+alg&uacute;n sentido. Los &uacute;nicos par&aacute;metros requeridos son:</font></p>
+<ul>
+<li><ul>
+<li><font size=2>db:	Nombre de la base de datos </font><p><font size=2>pft:	Especificaci&oacute;n del formato de despliegue</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+<p><font size=2>y uno o m&aacute;s de lo par&aacute;metros que se utilizan para retornar los resultados de la consulta a una base de datos, los 
+cuales pueden ser:</font></p>
+<ul>
+<li><ul>
+<li><font size=2>bool	Expresi&oacute;n booleana <font FACE="Arial"></font></font><p><font size=3>from to<font FACE="Arial"></font></font><font size=2>	Rango de mfn </font></p>
+<p><font size=2>k1 k2	Rango de claves del archivo invertido</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+<p><font size=2>El n&uacute;mero de par&aacute;metros en una llamada a WWWIsis y su posici&oacute;n no est&aacute;n definidos. Sin embargo, la longitud 
+m&aacute;xima de una l&iacute;nea de comandos est&aacute; limitada por el sistema operativo con el que se trabaja. Por esta raz&oacute;n es 
+que se emplea mejor la sintaxis b en lugar de la sintaxis a, pues evita excederse de dicha longitud m&aacute;xima, 
+particularmente cuando se manejan sentencias booleanas de b&uacute;squeda bastante largas y complejas.</font></p>
+<p><a name="Grupos de Par&aacute;metros"><font size=2><b><i>Grupos de Par&aacute;metros</i></b></font></a></p>
+<p><font size=2>Los par&aacute;metros que dirigen la ejecuci&oacute;n de WWWIsis est&aacute;n divididos en diferentes grupos, los cuales 
+corresponden a las diferentes maneras en que dicha herramienta opera con una base de datos ISIS. 
+Adicionalmente, existe un grupo de par&aacute;metros generales que se pueden aplicar para cualquier caso. Dichos 
+grupos son: </font></p>
+<ul>
+<li><font size=2>Generales,</font></li>
+<li><font size=2>Relacionados con expresiones booleanas,</font></li>
+<li><font size=2>Relacionados con rango alfab&eacute;tico de claves del archivo invertido,</font></li>
+<li><font size=2>Relacionados con rango secuencial del n&uacute;mero de registro del archivo maestro,</font></li>
+<li><font size=2>Relacionados con el registro virtual CGI,</font></li>
+<li><font size=2>Relacionados con la actualizaci&oacute;n de bases de datos</font></li>
+</ul>
+<p><font size=2>Puesto que WWWIsis es dependiente del lenguaje de especificaciones de formato ISIS, el contenido de 
+muchos par&aacute;metros deber&aacute; escribirse en dicho lenguaje.</font></p>
+<p><font size=2>Una descripci&oacute;n completa y detallada del contenido de cada uno de los par&aacute;metros que reconoce WWWIsis 
+puede encontrarse en la secci&oacute;n &quot;III. WWWIsis Parameter Reference&quot; del Manual de WWWIsis, el cual puede 
+adquirirse en el siguiente sitio FTP:</font></p>
+<p align=center><a href="ftp://brme.bireme.br/wwwisis/doc/wwwisis.zip"><font size=2>ftp://brme.bireme.br/wwwisis/doc/wwwisis.zip</font></a></p>
+<p><a name="Par&aacute;metro &quot;?&quot; y Mensajes de Errores"><font size=2><b><i>Par&aacute;metro &quot;?&quot; y Mensajes de Errores</i></b></font></a></p>
+<p><font size=2>Durante la fase de desarrollo de una aplicaci&oacute;n CGI, se recomienda utilizar el par&aacute;metro &quot;?&quot; que instruye a 
+WWWIsis listar los par&aacute;metros de ejecuci&oacute;n actuales. Esto es particularmente &uacute;til cuando los par&aacute;metros son 
+generados din&aacute;micamente por los par&aacute;metros cgi o cmd. Generalmente se usa como el primer par&aacute;metro, seg&uacute;n 
+se muestra en el siguiente ejemplo:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>wwwisis ? cgi=@param.cgi</font></li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>Por otra parte, WWWIsis no soporta mensajes de error o de advertencia en los resultados, a excepci&oacute;n de los 
+errores de bajo nivel de la biblioteca de interfaz CISIS (n&uacute;mero m&aacute;ximo de archivos abiertos excedido, memoria 
+insuficiente, archivos de base de datos no encontrados, errores en archivos, etc.).</font></p>
+<p><font size=2>Cuando un error ocurre, WWWIsis devuelve un c&oacute;digo diferente de cero. Es responsabilidad de la aplicaci&oacute;n 
+CGI manejar los c&oacute;digos de error, ya sea a trav&eacute;s del formato epilog o directamente por el mismo escrito CGI 
+despu&eacute;s de cada llamada a WWWIsis.</font></p>
+<h4><a name="Aplicaci&oacute;n CGI con WWWIsis"><b>Aplicaci&oacute;n CGI con WWWIsis</b></a></h4>
+<p><font size=2>A continuaci&oacute;n se describe paso a paso c&oacute;mo desarrollar una aplicaci&oacute;n CGI sencilla utilizando la herramienta 
+WWWIsis, que consiste en un formulario HTML para la consulta a una base de datos ISIS, un escrito CGI para 
+ejecutar el programa WWWIsis con el par&aacute;metro cgi y el archivo que contiene las especificaciones del formato 
+de despliegue de resultados.</font></p>
+<p><a name="Formulario HTML"><font size=2><b><i>Formulario HTML</i></b></font></a></p>
+<p><font size=2>Dise&ntilde;e y elabore un formulario HTML para la consulta a la base de datos ISIS.</font></p>
+<p><font size=2>Por ejemplo, el siguiente formulario en c&oacute;digo HTML contiene un campo de entrada denominado &#146;estrategia&#146; 
+para introducir una estrategia de b&uacute;squeda. En el atributo ACTION de la etiqueta FORM se ha especificado el 
+nombre del escrito o programa que se llamar&aacute; a trav&eacute;s del CGI al remitir la forma, el cual se encuentra en el 
+directorio de WWWIsis, dentro del directorio de escritos CGI.</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>&lt;html&gt; </font><p><font size=2>... </font></p>
+<p><font size=2>&lt;form action=&quot;/&lt;dir-cgi&gt;/&lt;dir-wwwisis&gt;/busqueda&quot; method=&quot;post&quot;&gt; </font></p>
+<p><font size=2>&lt;input type=hidden name=&quot;escondido&quot; value=&quot;&quot;&gt; </font></p>
+<p><font size=2>Ingrese su estrategia de busqueda: &lt;input type=text name=&quot;estrategia&quot;&gt;&lt;br&gt; </font></p>
+<p><font size=2>&lt;input type=submit value=&quot;Ejecutar busqueda&quot;&gt; </font></p>
+<p><font size=2>&lt;input type=reset value=&quot;Borrar estrategia&quot;&gt; </font></p>
+<p><font size=2>&lt;/form&gt; </font></p>
+<p><font size=2>... </font></p>
+<p><font size=2>&lt;/html&gt;</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>N&oacute;tese que se ha incluido una etiqueta del tipo HIDDEN con el nombre &quot;escondido&quot; para que WWWIsis pueda 
+reconocer otras variables del formulario HTML.</font></p>
+<p><a name="Escrito CGI"><font size=2><b><i>Escrito CGI</i></b></font></a></p>
+<p><font size=2>Elabore un escrito sencillo en Shell de Unix, un archivo .bat de DOS o en alg&uacute;n lenguaje de programaci&oacute;n (Perl, 
+C, Visual C, Visual Basic, etc.).</font></p>
+<p><font size=2>En el escrito, especifique el tipo de contenido (text/plain o text/html) de acuerdo al formato de despliegue de 
+resultados. Agregue la l&iacute;nea de comando que llame al programa WWWIsis con el par&aacute;metro cgi.</font></p>
+<p><font size=2>Por ejemplo, el escrito busqueda que se especific&oacute; en el atributo ACTION del formulario HTML, puede 
+elaborarse en c&oacute;digo Shell de Linux como se muestra a continuaci&oacute;n:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>#! /bin/sh </font><p><font size=2>echo Content-type: text/html </font></p>
+<p><font size=2>echo </font></p>
+<p><font size=2>wwwisis cgi=@param.cgi</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>O bien, puede elaborarse el mismo escrito en c&oacute;digo Perl:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>#! ./perl </font><p><font size=2>print &quot;Content-type: text/html\n\n&quot;; </font></p>
+<p><font size=2>print `wwwisis.exe cgi=\@param.cgi`; </font></p>
+<p><font size=2># N&oacute;tese el uso de la comillas especiales ` ` y del car&aacute;cter \.</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>Tambi&eacute;n puede escribirse en c&oacute;digo C/C</font><sup><font size=2>++</font></sup><font size=2>:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2># include &quot;stdio.h&quot; </font><p><font size=2># include &quot;stdlib.h&quot; </font></p>
+<p><font size=2>void main (void) { </font></p>
+<p><font size=2>printf(&quot;Content type: text/html\n\n&quot;); </font></p>
+<p><font size=2>system(&quot;wwwisis.exe cgi=@param.cgi&quot;); </font></p>
+<p><font size=2>}</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2><i>Nota:</i></font></p>
+<p><font size=2>Si el archivo del escrito CGI no reside en el mismo directorio donde se encuentra el archivo ejecutable de 
+WWWIsis, deber&aacute; especificar la ruta completa en el par&aacute;metro cgi.</font></p>
+<p><a name="Archivo con Par&aacute;metros Generales"><font size=2><b><i>Archivo con Par&aacute;metros Generales</i></b></font></a></p>
+<p><font size=2>Incluya en un este archivo todos los par&aacute;metro necesarios para poder ejecutar WWWIsis, separados por el 
+car&aacute;cter de l&iacute;nea nueva (/). En el ejemplo, el archivo param.cgi contiene los siguientes par&aacute;metros:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>&#146;db=&lt;nbd&gt;&#146;/ </font><p><font size=2>&#146;bool=&#146;,(if v100&#136;n = &#146;estrategia&#146; and p(v100&#136;v) then v100&#136;v fi)/ </font></p>
+<p><font size=2>&#146; &quot;prolog=&lt;html&gt;&lt;body&gt;&quot; &#146;/ </font></p>
+<p><font size=2>&#146;pft=@resultados.pft&#146;/ </font></p>
+<p><font size=2>&#146; &quot;epilog=&lt;/body&gt;&lt;/html&gt;&quot; &#146;/</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+</font><font FACE="Arial"><p><font size=2>Sustit&uacute;yase &lt;nbd&gt; por el nombre de la base de datos ISIS. </font></p>
+<p><font size=2>&#160;</font></p>
+<p><font size=2>N&oacute;tese que se da formato al campo con etiqueta 100 del registro virtual CGI para obtener la expresi&oacute;n de la 
+estrategia de b&uacute;squeda ingresada en la variable &#146;estrategia&#146; del formulario HTML.</font></p>
+<p><font size=2>Tambi&eacute;n se han incluido los par&aacute;metros prolog y epilog con etiquetas HTML (por lo cual se encierran entre 
+comillas dobles), puesto que se especific&oacute; el tipo de contenido text/html en el escrito CGI. Si requiere dar un 
+formato m&aacute;s completo a los par&aacute;metros prolog y epilog, deber&aacute; especificar los nombres de los archivos que 
+contienen el formato correspondiente.</font></p>
+<p><font size=2>En el par&aacute;metro pft se hace referencia al archivo que contiene el formato de despliegue de los resultados de la 
+b&uacute;squeda a la base de datos.</font></p>
+<p><font size=2><i>Nota: </i>Si los archivos de la base de datos no se encuentran en el mismo directorio que WWWIsis, o residen en 
+otro equipo (para DOS/Windows), deber&aacute; especificar la ruta completa de directorios en los par&aacute;metros que lo 
+requieran.</font></p>
+<p><a name="Archivo con Formato de Salida"><font size=2><b><i>Archivo con Formato de Salida</i></b></font></a></p>
+<p><font size=2>Este archivo contiene el formato de despliegue de los resultados obtenidos de la b&uacute;squeda a la base de datos 
+ISIS. Puede hacer uso de las especificaciones de formato ISIS, tal como lo har&iacute;a en ambiente su programa Micro 
+CDS/ISIS.</font></p>
+<p><font size=2>Como se especific&oacute; el tipo de contenido text/html en el escrito CGI, pueden incluirse etiquetas HTML 
+(encerradas entre comillas simples o dobles) en el formato de despliegue. Cuando se especifique el tipo de 
+contenido text/plain, no requerir&aacute; modificar dicho formato.</font></p>
+<p><font size=2>Por ejemplo, el archivo resultados.pft puede contener el siguiente formato de despliegue:</font></p>
+<ul>
+<li><ul>
+</font><font FACE="Courier New"><li><font size=2>&#146;&lt;b&gt;Aut:	&lt;/b&gt;&#146;,(v16(13,13)+|; |&quot;.&quot;),&#146;&lt;br&gt;&#146;/ </font><p><font size=2>&#146;&lt;b&gt;Ase:	&lt;/b&gt;&#146;,(v89(13,13)+|; |&quot;.&quot;),&#146;&lt;br&gt;&#146;/ </font></p>
+<p><font size=2>&#146;&lt;b&gt;T&iacute;t:	&lt;/b&gt;&#146;,v18(13,13),&#146;&lt;br&gt;&#146;/ </font></p>
+<p><font size=2>&#146;&lt;b&gt;Pub:	&lt;/b&gt;&#146;,v39(13,13),&#146;, &#146;,v44.4(13,13),&#146;.&#146;,&#146;&lt;br&gt;&#146;/ </font></p>
+<p><font size=2>&#146;&lt;b&gt;Tem:	&lt;/b&gt;&#146;,d76,(v76(13,13)+| * |&#146;.&#146;),&#146;&lt;br&gt;&#146;/ </font></p>
+<p><font size=2>&#146;&lt;b&gt;Loc:	&lt;/b&gt;&#146;,v3(13,13),if p(v8) then x35,&#146;&lt;br&gt;&#146;/</font> </p>
+</li>
+</ul>
+</li>
+</ul>
+<p><font size=2>&#146;&lt;b&gt;Num:	&lt;/b&gt;&#146;,v8(13,13) fi,&#146;&lt;br&gt;&#146;/</font></p>
+<hr>
+<p align=cent

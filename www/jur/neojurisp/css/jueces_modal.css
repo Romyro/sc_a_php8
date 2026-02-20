@@ -1,0 +1,135 @@
+/* The Modal (background) */
+.modal {
+	display: none; /* Hidden by default */
+	position: fixed; /* Stay in place */
+	z-index: 1; /* Sit on top */
+	/*padding-top: 100px;  */
+	padding: 60px 0; /*Location of the box */
+	padding: 10vh 0;
+	left: 0;
+	top: 0;
+	width: 100%; /* Full width */
+	height: 100%; /* Full height */
+	overflow: auto; /* Enable scroll if needed */
+	background-color: rgb(0,0,0); /* Fallback color */
+	background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+	background-color: #fefefe;
+	margin: auto;
+	padding: 20px;
+	border: 1px solid #888;
+	width: 95%;
+	max-height:90vh;
+	
+}
+
+.modal-cierra {
+	color: #aaaaaa;
+	/*float: right;*/
+	font-size: 28px;
+	font-weight: bold;
+	color:#F00 !important;
+}
+
+.modal-cierra:hover,
+.modal-cierra:focus {
+	color: #000;
+	text-decoration: none;
+	cursor: pointer;
+	font-size:30px;
+}
+
+
+.modal-top {
+	padding: 2px 20px;
+}
+
+.modal-body {	
+	height: 450px;
+	overflow-y:auto;
+	padding: 5px 30px;
+}
+.modal-footer {
+  padding: 2px 16px;
+  background-color: #5cb85c;
+  color: white;
+}
+
+#modalBody .ficha {
+	margin: 10px 0;
+	padding: 10px 5px;
+	border-bottom: 1px dotted #666666;
+}
+
+.modal-top a {
+	/*display: block;*/
+	padding: 5px 5px 5px 15px;
+	text-decoration: none;
+	font-size: 15px;
+}
+
+
+.modal .modal-content .modal-top a.www,
+.modal .modal-content .modal-body a.menlace,
+.modal .modal-content .modal-body .ficha .lineaT a {
+	color:#3273DC;
+	font-style:italic;
+}
+
+.modal .modal-content .modal-top a.www:hover,
+.modal .modal-content .modal-body a.menlace:hover,
+.modal .modal-content .modal-body .ficha .lineaT a:hover {
+	text-decoration:underline;
+}
+
+.cita { margin: 10px 0; }
+
+.cita .eti {
+	font-size: 14px;
+	font-weight: bold;
+	padding-right: 7px 5px 7px 0;	
+	color: #3273DC;
+	
+}
+
+.cita div a {	
+  	padding: 7px 10px;
+	text-align: center;
+  	text-decoration: none;
+	margin-right: 10px;
+	white-space: nowrap;
+	margin-bottom: 3px;
+	/*background-color: #53AAC5;  
+  	border-radius: 5px;
+	display: inline-block;*/
+}
+
+.cita div a:focus,
+.cita div a:hover {
+ /* background-image: linear-gradient(to bottom, #317b92, #4b8ea4, #64a1b6, #7bb5c8, #93c9db);
+  color: White;*/
+}
+
+#esTesauro {
+	/*border: 1px  solid #000000;
+	border-radius:5px;
+	padding:5px 0px;*/
+}
+
+#esTesauro a.vozT {
+	display: block;
+	line-height: 1.2;
+	padding: 5px 30px;	
+	text-decoration: none;
+	font-size: 15px;
+	color: #4256FF;
+}
+
+
+#esTesauro a.vozT:hover { 
+	background-color:#0062A9;
+	color: #FFFFFF;
+}

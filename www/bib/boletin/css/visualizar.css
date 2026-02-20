@@ -1,0 +1,110 @@
+/*
+#contenido, #contenido * {
+	font-size:17px !important;
+	line-height:1.5 !important;
+}
+
+#contenido p {
+	margin-top:10px !important;
+	margin-bottom:5px !important;
+}
+*/
+
+#datos {    
+ /* font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;    */
+  border-collapse: collapse;    
+  width: 100%;
+  margin-bottom:20px;  
+}    
+   
+#datos td, #datos th {    
+  border: 1px solid #ddd;    
+  padding: 5px 10px 5px 10px !important; 
+  text-align: left;
+}   
+
+
+#datos tbody tr th .eti  {
+	font-size:smaller !important;
+	
+}
+
+
+#elTexto {
+	width: 92%;
+	margin:20px auto 30px auto;
+}
+
+#elTexto * {
+	line-height:1.5;
+}
+
+#elTexto p {
+	margin: 5px 0 12px 0;	
+}
+
+
+#elTexto #sumarios{padding:30px 0; }
+/*
+@media print {
+	.botonera{display:none; }
+	#main{
+		width:98%;
+		margin:0 auto;
+		padding:0; 
+	}
+	#datos{border-bottom:4px solid #4ba2db; }
+}
+#datos tr:nth-child(even){background-color: #f2f2f2;}    
+   
+#datos tr:hover {background-color: #ddd;}    
+  
+   
+   
+#datos th {    
+  padding-top: 5px;    
+  padding-bottom: 5px;    
+  text-align: left;    
+ background-color: #4CAF50;  
+  color: #2897d4;    
+} 
+
+#datos .eti{
+	font-size:smaller !important;
+}
+
+#datos tbody tr#tab_texto{padding:0 20px !important; }
+
+#elTexto{
+	padding:0 20px !important;	
+}
+
+
+
+.btn {
+  background-color: DodgerBlue;
+  border: none;
+  color: white;
+  padding: 12px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.btn:hover {
+  background-color: RoyalBlue;
+}
+
+
+.header, .navegador, .subtop, .breadcrumb, .pdf div button.btn,
+#btnDownload {
+	display:none;   
+}
+
+#main{
+	float:none; 
+	padding:5px !important;
+	margin-top:2cm;
+	margin-bottom: 1.5cm;
+}
+*/

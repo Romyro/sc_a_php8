@@ -1,0 +1,50 @@
+/* CSS Document 
+html body div#contenedor div#cuerpo div#sonDatosF div#dNum.subcolumns div.c75l div.subc input#numero.cfallo*/
+
+.cfallo{margin:0; padding:0; padding:1px; height:21px; }
+input.cfallo, textarea, select{margin:0; padding:1px; border-style:inset; border-width:1px; font-size:87.5%; width:98%; }/* 14px */
+/*
+input, textarea{
+margin:0;
+padding:0.5%;
+font-size:87.5%; 
+width:97%;
+}
+*/
+textarea#texto.cfallo{height:200px; overflow:auto; }
+
+select#tipo, select#sMetodo{width:99%; }
+
+.boton{
+width:20%; 
+font-weight:normal; 
+font-size:75%; 
+padding:2px 5px;
+}
+
+input.x{
+margin:0; 
+padding:2px;
+font-size:62.5%; /* 10px */
+color:#FF0000;
+font-weight:bold;
+width:auto;
+}
+
+input.xx{
+margin:0; 
+padding:1px 2px;
+font-size:75%; /* 12px */
+color:#000000;
+font-weight:bold;
+width:auto;
+}
+/*
+input#chkSrcrte1{
+margin:5px; width:auto;
+}
+
+
+
+.schico, #bBuscaJ.boton, #bLimpiaJ.boton{width:35%; }
+*/

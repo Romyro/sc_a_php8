@@ -1,0 +1,40 @@
+/* CSS Document */
+/*
+.navbar{display:flex; background-color:#34495E; }
+.navbar a{color:#F0F3F7; padding:10px 20px; text-decoration:none; text-align:center; }
+.navbar a:hover{background-color:#678AAB; color:#F0F3F7; }
+*/
+
+
+.menuh{
+  overflow: hidden;
+  background-color:#34495E;
+}
+
+.menuh a{font-family:Arial, Helvetica, sans-serif;
+  float: left;
+  display: block;
+  color:#FFFFFF;
+  text-align:center;
+  padding:8px 16px;
+  text-decoration: none;
+  font-size:14px;
+  line-height:24px; 
+}
+
+.menuh a:hover {
+  background-color: #2d3e50;
+  color: #FFFFFF;
+}
+
+.menuh a.active {
+  background-color:#b83e22;
+  color: white;
+}
+
+.menuh .icon {
+  display: none;
+}
+
+.menuh a img{height: auto; border:0;
+vertical-align: middle; max-height:22px; min-width:22px; }

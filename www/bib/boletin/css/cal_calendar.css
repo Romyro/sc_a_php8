@@ -1,0 +1,73 @@
+* { margin:0; padding:0; box-sizing: border-box;}
+
+#calendario {
+	position:relative;
+	width:100%;
+	background-color:#CCC;  
+}
+
+#cal_contenedor {
+	position: absolute;
+	right:1%;
+	bottom:-150px;
+	/* box-shadow: 11px 16px 4px -7px rgba(0,0,0,0.1);	*/
+	z-index:10;
+}
+
+#cal_sel, #cal_min{display:none;}
+
+.cal_row::after {content: ""; display: table; clear: both; }
+
+#cal_calendario, #cal_botonera {
+	float:left;
+}
+
+#cal_calendario {
+	background-image:url(../images/cal_dd.png);
+	background-position:left top; 
+	background-size:contain;
+	cursor: move;
+	box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+#cal_botonera{
+	/*background-color:#FFF;*/
+}
+
+#cal_mm {
+	padding:0;
+	padding-top:16%;
+	background-color:transparent;
+	text-align:center; 
+	color:#FFF; 
+}
+
+#cal_dd {margin-top:17%; text-align:center; font-weight:bold; color: #2889d7; }
+#cal_dm {font-size:60px;  line-height:1 !important;}
+#cal_dn {font-size:16px; }
+
+.cal_btn{
+	margin-left:1px;
+	width:50%; 
+	color:#2889d7;
+	height:28.8%;
+	border:none;
+	background-color:#f6f8fc;
+	border-radius:4px;
+	cursor: pointer;
+	border-radius: 4px;
+	box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.1);		
+  	transition: 0.3s;
+}	
+
+.cal_btn:hover{
+	color: #2889d7;	 
+	margin-left:0;
+	padding-left:0;
+	width:100%;
+} 
+
+.cal_btn i{color:#2889d7; }
+
+.cal_btn[disabled] i {color:#CCCCCC; }
+

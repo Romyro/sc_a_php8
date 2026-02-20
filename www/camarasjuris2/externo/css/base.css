@@ -1,0 +1,53 @@
+/* http://www.maxdesign.com.au/articles/css-layouts/one-liquid/ */
+*{font-family:Arial, Helvetica, sans-serif; color:#183E7A;  }
+
+#contenedor{margin:0 5px; background:#FFFFFF; z-index:1; }
+
+#top{background:#E1E0DC; background-color:#606060; background-color:#E4A958; padding:20px; }
+
+#top h1{color:#FFFFFF; font-size:250%; margin:0; }
+/*
+#datosTop{background-color:#F5F5F5; padding:5px 20xp; text-align:right; }
+
+#datosTop #tribunal{color:#6600CC; }
+*/
+#menuh{float:left; width:100%; background:#333; background-image:url(/camarasjuris/images/bg_Nav.gif); background-position:0 0; background-repeat:repeat-x; }
+
+#menuh ul{margin:0; padding:0; }
+
+#menuh ul li{list-style-type: none; display: inline; }
+
+#menuh li a{display:block; float:left; height:14px; /* el alto de la imagen es 248px el padding top y bottom son 5px +5px=10px; 24-10 = 18;*/
+padding:5px 10px; color:#FFFFFF; text-decoration:none; 
+border-right:1px solid #FFFFFF; font-size:75%; }
+
+#menuh li a:hover{background-color:#0A3355; color:#FFFFFF; }
+
+#cuerpo{clear:left; padding:1px 5px 1px 5px; }
+
+#cuerpo h2{color:#000; font-size:160%; margin:0 0 .5em; }
+
+#pie{background:#CCCCCC; text-align:right; padding:10px; height:1%; }
+
+/*
+Pixels 	EMs 	Percent 	Points
+6px 	0.375em 	37.5% 	5pt
+7px 	0.438em 	43.8% 	5pt
+8px 	0.5em 	50% 	6pt
+9px 	0.563em 	56.3% 	7pt
+10px 	0.625em 	62.5% 	8pt
+11px 	0.688em 	68.8% 	8pt
+12px 	0.75em 	75% 	9pt
+13px 	0.813em 	81.3% 	10pt
+14px 	0.875em 	87.5% 	11pt
+15px 	0.938em 	93.8% 	11pt
+16px 	1em 	100% 	12pt
+17px 	1.063em 	106.3% 	13pt
+18px 	1.125em 	112.5% 	14pt
+19px 	1.188em 	118.8% 	14pt
+20px 	1.25em 	125% 	15pt
+21px 	1.313em 	131.3% 	16pt
+22px 	1.375em 	137.5% 	17pt
+23px 	1.438em 	143.8% 	17pt
+24px 	1.5em 	150% 	18pt
+*/

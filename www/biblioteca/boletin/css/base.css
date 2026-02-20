@@ -1,0 +1,111 @@
+:root{background-color:#E1E1E1; }
+
+*{box-sizing:border-box; font-family:Arial; margin:0; padding:0; }
+
+body{width:97%; margin:0 auto; background-color:#FFFFFF; padding:0 2%; border-top:5px solid #5480B9; border-bottom:5px solid #5480B9; }
+
+/*#contenedor{width:97%; margin:0 auto; background-color:#FFFFFF; border-top:5px solid #5480B9; }*/
+
+
+#top{padding:10px 0;  }
+
+#side, #main{float:left; padding:20px; }
+#side{width:20%; border-right:1px solid #808080; }
+#main{width:80%; }
+
+
+/* Footer*/
+.footer{padding:10px; text-align:center; background:#ddd; } 
+
+
+h1, h2, h3, h4, h5, h6{font-weight:bold; }
+h1{font-size:2em; /*margin:.67em 0;*/ }
+h2{font-size:1.5em;  /*margin:.75em 0 */}
+h3{font-size:1.17em;/*margin:.83em 0*/ }
+h4{font-size:1em; /*margin:1.12em; 0*/ }
+h5{font-size:.83em;  /*margin:1.5em 0*/ }
+h6{font-size:.75em; /* margin:1.67em 0 */}
+
+
+
+/* Clear floats after the columns */
+.row:after {
+  content:"";
+  display:table;
+  clear:both;
+}
+
+/* Botón Top */
+#bTop{display:none; position:fixed; bottom:20px; right:30px; z-index:99; font-size:18px; border:none; outline:none; background-color:red; color:white; cursor:pointer; padding:10px; border-radius:4px; }
+#bTop:hover{background-color:#555; }
+
+
+.c05, .c10, .c15, .c18, .c20, .c22, .c23, .c25, .c30, .c33, .c34, .c35, .c40, .c45, .c50, .c55,
+.c60, .c65, .c70, .c75, .c80, .c85, .c90, .c95 {float:left; margin-top:3px;}
+ 
+.c05{width:5%; } 
+.c10{width:10%; } 
+.c15{width:15%; }
+.c18{width:18%; }
+.c20{width:20%; }
+.c22{width:22%; }
+.c23{width:23%; }
+.c25{width:25%; }
+.c30{width:30%; }
+.c33{width:33%; }
+.c34{width:34%; }
+.c35{width:35%; }
+.c40{width:40%; }
+.c45{width:45%; }
+.c50{width:50%; }
+.c55{width:55%; }
+.c60{width:60%; }
+.c65{width:65%; }
+.c70{width:70%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c85{width:85%; }
+.c90{width:90%; }
+.c95{width:95%; }
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+/* Arrows */
+i{
+  border: solid black;
+  border: solid #FFFFFF;
+  border-width: 0 3px 3px 0;
+  display: inline-block;
+  padding: 3px;
+}
+
+.right{
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+.left {
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg);
+}
+
+.up {
+  transform: rotate(-135deg);
+  -webkit-transform: rotate(-135deg);
+}
+
+.down {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+
+
+
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media screen and (max-width:600px) {
+  #side, #main {
+    width: 100%;
+  }
+}

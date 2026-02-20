@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_tesauro" value="name:Termino;datatype:string" />
+	<infoitem key="UD_elegi01" value="name:Termino;datatype:string" />
+	<infoitem key="UD_elegir02" value="name:id_thesauro;datatype:int,name:Termino;datatype:string,name:Thesauro;datatype:string,name:CodRelacion;datatype:string,name:SecTermino;datatype:string" />
+	<infoitem key="UD_elegir03" value="name:id_thesauro;datatype:int,name:Termino;datatype:string,name:Thesauro;datatype:string,name:CodRelacion;datatype:string,name:SecTermino;datatype:string" />
+	<infoitem key="UD_elegir04" value="name:id_thesauro;datatype:int,name:Termino;datatype:string,name:Thesauro;datatype:string,name:CodRelacion;datatype:string,name:SecTermino;datatype:string" />
+</info>

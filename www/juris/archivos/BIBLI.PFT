@@ -1,0 +1,40 @@
+IF NOT (V170='S' OR V170='s') THEN IF v120='' then 'AUTOR : '(v20+|-|),//"TITULO
+: "d30,(v30(9,8)+| - |),//"TEMA  : "d130,(v130+| - |),//'PAG.  : 'd40,(v140+|-|)
+,//"OBSERVACIONES: "v150,,fi,/REF(L(V10),,,"AUTOR : "d20,(v20+|-|),//"OBRA  : "d
+30,(v30+| - |),##"TEMA  : "d130,(v130+| - |),//"PAG.  : "v140,"PAG.  : "v200,//"
+PUB/ED: "v40,if p(v40) then x5(v50+|-|),ref(l(v180),'-'v50),x2"TOMO : "d60,(v60+
+|-|),"REV.N§: "d190,(v190+|-|),else c1(v50+|-|),x2,"TOMO : "d60,(v60+|-|),"REV.N
+§: "d190,(v190+|-|),fi,//"OBS.  : "v150,/'ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄ¿',/'³'c4'Inv. N§: ',v10,c20'³'IF V120='T
+' OR V120='t' THEN C21'C maras del Trabajo',else IF V120='R' or v120='r' THEN C2
+1'- Sala de Lectura -',else c21'- UBICACION: ',v120," -"d120,fi,fi,c41'³',if v70
+='S' or v70='J' then c42'- Unidad Prestada - [',v70,']', else  c42 '** Unidad di
+sponible **',fi,C66'³',C69,if p(v60) then 'T',else 'R',fi,'-',MFN(5),C78'³',,IF 
+P(V180) THEN REF(L(V180),C1'ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ´',C1'³',c4'Inv. N§: ',v10,c20'³'IF V120='T' OR V120='t
+' THEN C21'C maras del Trabajo',else IF V120='R' or v120='r' THEN C21'- Sala de 
+Lectura -',else c21'- Ubicacion: ',v120," -"d120,fi,fi,c41'³',if v70='S' or v70=
+'J' then c42'- Unidad Prestada - [',v70,']', else  c42 '** Unidad disponible **'
+,fi,C66'³',C69,if p(v60) then 'T',else 'R',fi,'-',MFN(5),C78'³',IF P(V180) THEN 
+REF(L(V180),C1'ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÅÄÄÄÄÄÄÄÄÄÄÄ´',C1'³',c4'Inv. N§: ',v10,c20'³'IF V120='T' OR V120='t' THEN C21'C 
+maras del Trabajo',else IF V120='R' or v120='r' THEN C21'- Sala de Lectura -',el
+se c21'- Ubicacion: ',v120," -"d120,fi,fi,c41'³',if v70='S' or v70='J' then c42'
+- Unidad Prestada - [',v70,']', else  c42 '** Unidad disponible **',fi,C66'³',C6
+9,if p(v60) then 'T',else 'R',fi,'-',MFN(5),C78'³',IF P(V180) THEN REF(L(V180),C
+1'ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ´
+',C1'³',c4'Inv. N§: ',v10,c20'³'IF V120='T' OR V120='t' THEN C21'C maras del Tra
+bajo',else IF V120='R' or v120='r' THEN C21'- Sala de Lectura -',else c21'- Ubic
+acion: ',v120," -"d120,fi,fi,c41'³',if v70='S' or v70='J' then c42'- Unidad Pres
+tada - [',v70,']', else  c42 '** Unidad disponible **',fi,C66'³',C69,if p(v60) t
+hen 'T',else 'R',fi,'-',MFN(5),C78'³'IF P(V180) THEN REF(L(V180),C1'ÃÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ´',C1'³',c4'Inv
+. N§: ',v10,c20'³'IF V120='T' OR V120='t' THEN C21'C maras del Trabajo',else IF 
+V120='R' or v120='r' THEN C21'- Sala de Lectura -',else c21'- Ubicacion: ',v120,
+" -"d120,fi,fi,c41'³',if v70='S' or v70='J' then c42'- Unidad Prestada - [',v70,
+']', else  c42 '** Unidad disponible **',fi,C66'³',C69,if p(v60) then 'T',else '
+R',fi,'-',MFN(5),C78'³')fi)fi)fi)fi),if p(v20) and p(v30) then c1'ÀÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ´',else c1'ÀÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÙ',fi,if 
+(p(v20)) and (p(v30)) then c66'³',c67'Tema:',mfn(5),c78'³',c66'ÀÄÄÄÄÄÄÄÄÄÄÄÙ',fi
+,ELSE '',FI,,

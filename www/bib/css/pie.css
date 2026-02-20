@@ -1,0 +1,62 @@
+
+.pie{
+	margin-top:25px;
+	padding:30px 45px;
+	border-top:20px solid #4ba2db;
+	border-bottom:1px solid #FFFFFF;
+	background-color: #306296;
+	color: #FFFFFF;	
+}
+
+.pie_interno{
+	width: 88%; /* igual que topnav */
+	margin:0 auto;
+}
+
+.pie_interno .row .bordVert{border-left: 5px solid #4ba2db; padding-left: 40px; }
+
+.pie_interno .row div p{
+	font-family: 'Lato', sans-serif !important;
+	font-size:85%;
+	padding-top:12px;
+}
+
+.pie_interno .row div p.telefono{
+	font-size: 30px !important; 
+	font-weight:bold;
+}
+
+.pie_interno .row .bordVert a.correobib {
+	text-decoration: none; 
+	color: #FFFFFF; 
+	display: flex;
+	text-align: left;
+}
+
+.pie_interno .row .bordVert a.correobib i.icon{
+	font-size:30px;
+	color: #4ba2db;
+}
+
+.pie_interno .row .bordVert a.correobib .correotxt{
+	line-height:30px;
+	font-size:75%;
+	padding-left:5px;
+}
+
+.pie_interno .row .bordVert a.correobib:hover {
+	color: #2cb9ee; 
+	transition:0.2s; 
+}
+
+
+@media screen and (max-width: 600px) {
+	.pie{padding:5px 5px 15px 0px;}
+	.pie_interno .row div p{font-size:75%; text-align:center; }
+	.pie_interno .row div p.telefono{font-size:24px !important; }
+	.pie_interno .row .bordVert {border-left: 0px solid #4ba2db; padding:0;}
+	.pie_interno .row .bordVert p,
+	.pie_interno .row .bordVert a.correobib i{display:none; }
+	.pie_interno div div img{display:none; }
+	.pie_interno .row .bordVert br{display:none;
+}

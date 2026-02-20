@@ -1,0 +1,183 @@
+/* CSS Document */
+
+ /* Style inputs, select elements and textareas */
+input[type=text], select, textarea, input[type=checkbox]{
+  width: 100%;
+  padding: 7px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+/* Style the label to display next to the inputs */
+label {
+  padding: 10px 10px 10px 0;
+  padding:5px 5px 1px 0;
+  display: inline-block;
+}
+
+/* Style the submit button */
+input[type=submit], input[type=button] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 7px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width:18%;
+  /*float: right;*/
+}
+
+input[type=submit]:hover, input[type=button]:hover {
+  background-color: #45a049;
+}
+
+/* Style the container */
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.bx {
+  padding: 7px;
+  display: inline-block;
+  text-decoration:none;
+  background-color:#CCCCCC;
+  color:#FF0000;
+  border-radius:3px;
+}
+
+
+#busca {
+  width: 130px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+/*  background-image: url('searchicon.png');*/
+  background-image:url(../images/searchicon.png);
+  background-position: 10px 10px; 
+  background-repeat: no-repeat;
+  padding: 7px 20px 7px 40px;
+  -webkit-transition: width 0.4s ease-in-out;
+  transition: width 0.4s ease-in-out;
+}
+
+#busca:focus {
+  width: 100%;
+}
+
+/* Create a custom checkbox */
+.chk {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+}
+
+/* On mouse-over, add a grey background color */
+.container:hover input ~ .chk {
+  background-color: #ccc;
+}
+
+/* When the checkbox is checked, add a blue background */
+input:checked ~ .chk {
+  background-color: #2196F3;
+}
+
+/* Create the chk/indicator (hidden when not checked) */
+.chk:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the chk when checked */
+input:checked ~ .chk:after {
+  display: block;
+}
+
+
+/* Create a custom checkbox */
+.chk {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  background-color: #eee;
+}
+
+/* When the checkbox is checked, add a blue background */
+input:checked ~ .chk {
+  background-color: #2196F3;
+}
+
+/* Create the chk/indicator (hidden when not checked) */
+.chk:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Show the chk when checked */
+input:checked ~ .chk:after {
+  display: block;
+}
+
+/* Style the chk/indicator */
+ .chk:after {
+  left: 9px;
+  top: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+
+/* Floating column for labels: 25% width */
+.col-25 {
+  float: left;
+  width: 25%;
+  margin-top: 6px;
+}
+
+/* Floating column for inputs: 75% width */
+.col-75 {
+  float: left;
+  width: 75%;
+  margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+  .col-25, .col-75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+} 

@@ -1,0 +1,39 @@
+#esBib, #esSer, #esHis{
+	border:0px solid #000000; 
+	margin:10px 0 10px 0;
+	padding:10px 10px 10px 30px; 
+}
+#esSer, #esHis{display:none; }
+#esHis p{text-align:justify; padding-right: 20px; }
+
+.circ{text-align:left; font-weight:bold; padding:10px 5px 20px 10px; text-decoration:underline; }
+
+.c70 p{padding:3px 5px 3px 40px; font-weight:bold; }
+.c70 p:not(:first-child){padding:3px 5px 3px 58px; font-weight:normal;  }
+
+
+
+
+
+@media screen and (max-width: 600px) {
+ *{font-size:12px !important;  }
+ 
+ #esBib, #esSer, #esHis{
+	margin:5px 0 5px 0;
+	padding:10px 0px 10px 0px; 
+ }	
+ #side, #main, .c70, .c30{ 
+ 	float: none;
+    display: block;
+    text-align: left;
+	width:100%; 
+ }
+ .c70 p{padding:5px 0; }
+ .c70 p:not(:first-child) {padding:5px 0;  }
+ i.fas.fa-angle-double-right, p:last-of-type{display:none; }
+ 
+ .circ{padding:5px 0; margin-top:20px; }
+  #vmenu.vmenu a{padding: 3px 5px; }
+  #esSer.cua li{list-style-type:none !important; padding:5px; }
+  
+}

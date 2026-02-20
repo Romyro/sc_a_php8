@@ -1,0 +1,46 @@
+/* CSS Document */
+#escudo, #letras{
+margin:0;
+padding:0;
+height:140px;
+background-repeat:no-repeat;
+}
+
+#escudo{
+width:26%;
+float:left;
+background-image:url(/biblioteca/interno/inicio/images/escmza.gif);
+/*background-image:url(/biblioteca/interno/inicio/images/escblancoyneg.gif);*/
+/*background-image:url("/biblioteca/interno/inicio/images/escudo_trans.gif");*/
+background-position:center top;
+}
+
+#letras{
+float:right;
+width:74%;
+color:#FFFFFF;
+margin:0; 
+padding:0;
+padding-top:3em;
+font-family:Arial, Helvetica, sans-serif;
+/*background-image:url(/biblioteca/interno/inicio/images/letras3.gif);
+background-position:30px 30px;*/
+}
+
+#top #letras #bib,
+#top #letras #pod{
+margin:0; 
+padding:0;
+font-weight:bold;
+line-height:92%;
+color:#FFFFFF;
+text-shadow:2px 2px 0px #9B9B9B;
+zoom:1;
+filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color=#9B9B9B);
+z-index:10;
+}
+
+#top #letras #bib{font-size:3em; padding-left:0.5em; }
+
+#top #letras #pod{font-size:2em; padding-left:7em; }
+	

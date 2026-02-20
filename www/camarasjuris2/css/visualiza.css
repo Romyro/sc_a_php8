@@ -1,0 +1,74 @@
+/* CSS Document */
+
+#esFallo{background-color:#ECE9D8; }
+#sonSumarios{background-color:#CED9DF; }
+.lineaTop{margin:1px 0; padding:1px; }
+#esFallo .lineaTop{border-bottom:2px solid #FFF8E4; }
+#sonSumarios .lineaTop{border-bottom:2px solid #ECEEEF; border-top:2px solid #ECEEEF; }
+.lineaTop ul{margin:2px 0; padding:3px 8px; display:block; list-style-type:none; }
+.lineaTop ul li{margin:3px 1px 3px 0; padding:3px 15px 3px 5px; display:inline; text-align:left; border-right:1px solid #ffffff; }
+
+.lineaTop ul li a,
+.lineaTop ul li a:link,
+.lineaTop ul li a:visited,
+.lineaTop ul li a:hover{padding:1px 5px; margin:0; text-align:left; color:#565656; font-size:75%; text-decoration:none; }
+.lineaTop ul li a:hover{text-decoration:underline; color:#000066; }
+
+/* FALLO */
+#esFallo, #sonSumarios{border:2px solid #F5F3EA; margin:2px; display:block;}
+
+#elFallo{padding:10px 5px; font-size:87.5%; }
+
+#elFallo .expte{font-weight:bold; }
+
+#elFallo .linea, #elFallo .lineaF{margin-top:5px; }
+#elFallo .lineaF{text-align:right; padding:5px 5px 1px 5px; border-top:1px solid #F5F5F5; }
+
+#elFallo .lineaF a, #elFallo .lineaF a:link,
+#elFallo .lineaF a:visited, #elFallo .lineaF a:hover{font-size:75%; font-weight:bold; text-decoration:none; color:#0000FF;}
+#elFallo .lineaF a:hover{text-decoration:underline; }
+
+
+/* SUMARIO */
+
+#losSumarios{background-color:#FFFFFF; padding:10px; }
+
+#losSumarios div.lineaV{font-size:87.5%; font-weight:bold; padding:5px 0 5px 0; margin-bottom:5px;}
+#losSumarios div.linea{font-size:87.5%; font-weight:normal; padding:5px 0 5px 0; margin:5px 0 1px 0; text-align:justify; }
+
+#losSumarios div.datoSF{padding:0; margin:0; }
+
+#losSumarios div.lineaLinks{text-align:right; border-bottom:2px solid #F5F3EA; margin-bottom:15px; padding-bottom:10px; }
+
+#losSumarios div.lineaLinks a, #losSumarios div.lineaLinks a:link,
+#losSumarios div.lineaLinks a:visited, #losSumarios div.lineaLinks a:hover{
+font-size:75%; text-decoration:none; color:#0000FF; font-weight:bold; padding:2px 5px;
+}
+#losSumarios div.lineaLinks a:hover{background-color:#CCCCCC; }
+
+
+
+
+#sonDatosS{border:2px solid #336699; margin:2px 2px 5px 2px; border-bottom:4px solid #336699; padding-top:10px; }
+#sonDatosS h3 {margin:5px; padding:2px 5px; }
+
+
+/* INDEMNIZACIONES */
+#sonIndemniza{display:none;}
+
+#laIndemniza{border:2px solid #F5F3EA; margin:2px; padding:10px 5px; background-color:#ECE9D8; font-size:87.5%; }
+
+#laIndemniza .expte{font-weight:bold; }
+
+#laIndemniza .linea, #laIndemniza .lineaF{margin-top:5px;  }
+#laIndemniza .lineaF{margin-bottom:10px;  }
+#laIndemniza .lineaF{text-align:right; padding:5px 5px 10px 5px; border-top:1px solid #F5F5F5; border-bottom:1px dotted #F5F5F5;}
+
+#laIndemniza .lineaT{color:#000000; font-weight:bold; text-decoration:underline; margin:15px 5px;  }
+
+#esIndemnizaF .subcolumns .c19l{border:1px dotted #000000;
+
+
+#laIndemniza .lineaF a, #laIndemniza .lineaF a:link,
+#laIndemniza .lineaF a:visited, #laIndemniza .lineaF a:hover{font-size:75%; font-weight:bold; text-decoration:none; color:#0000FF;}
+#laIndemniza .lineaF a:hover{text-decoration:underline; }

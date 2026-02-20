@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Jurisprudencia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background-color: #f1f3f6;
+      color: #2c3e50;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.3rem;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .top-buttons {
+      background-color: #ffffff;
+      padding: 1rem 2rem;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .top-buttons button {
+      padding: 0.5rem 1rem;
+      border: none;
+      background-color: #3498db;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .top-buttons button:hover {
+      background-color: #2c81ba;
+    }
+
+    .year-bar {
+      background-color: #dfe6e9;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.7rem;
+    }
+
+    .year-bar button {
+      padding: 0.4rem 0.8rem;
+      border: none;
+      background-color: #ffffff;
+      border: 1px solid #bdc3c7;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .year-bar button:hover {
+      background-color: #e8f4ff;
+    }
+
+    .panel-fallo {
+      background-color: #ffffff;
+      margin: 1rem 2rem;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .panel-fallo h3 {
+      margin: 0 0 1rem;
+      font-size: 1rem;
+      color: #2c3e50;
+    }
+
+    .panel-fallo .datos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+
+    .panel-fallo .datos div {
+      min-width: 150px;
+    }
+
+    .panel-fallo .acciones {
+      margin-top: 1rem;
+      text-align: right;
+    }
+
+    .panel-fallo .acciones button {
+      margin-left: 0.5rem;
+      background-color: #95a5a6;
+    }
+
+    .panel-fallo .acciones button:first-child {
+      background-color: #f39c12;
+    }
+
+    .panel-fallo .acciones button:last-child {
+      background-color: #e74c3c;
+    }
+
+    .resumen {
+      background-color: #ecf0f1;
+      margin: 0 2rem;
+      padding: 0.8rem 1.2rem;
+      display: flex;
+      justify-content: start;
+      gap: 1.5rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .card-sumario {
+      background-color: #ffffff;
+      margin: 1rem 2rem;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .card-sumario h4 {
+      margin: 0.2rem 0;
+      font-size: 1rem;
+      color: #2980b9;
+    }
+
+    .card-sumario .materia {
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-sumario p {
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-sumario .acciones {
+      text-align: right;
+    }
+
+    .card-sumario .acciones a {
+      color: #2980b9;
+      text-decoration: none;
+      margin-left: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.8rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>JURISPRUDENCIA</h1>
+  <nav>
+    <a href="#">Carga Interna</a>
+    <a href="#">Carga Externa</a>
+    <a href="#">Consultar</a>
+    <a href="#">Avanzado</a>
+    <a href="#">aeluani</a>
+    <a href="#">Salir</a>
+  </nav>
+</header>
+
+<div class="top-buttons">
+  <button>Nuevo Fallo</button>
+  <button>Buscadocrito</button>
+</div>
+
+<div class="year-bar">
+  <button>◀ Anterior</button>
+  <button>2016</button><button>2017</button><button>2018</button><button>2019</button>
+  <button>2020</button><button>2021</button><button>2022</button><button>2023</button>
+  <button>2024</button><button>2025</button>
+  <button>Siguiente ▶</button>
+</div>
+
+<div class="panel-fallo">
+  <h3>13-07163200-2 - ROJAS AGUERO C/ GOBIERNO DE LA PROVINCIA DE MENDOZA P/ ACCION PROCESAL ADMINISTRATIVA</h3>
+  <div class="datos">
+    <div><strong>Fecha:</strong> 01/04/2025</div>
+    <div><strong>Jueces:</strong> Valerio - Gómez - Palermo</div>
+    <div><strong>Competencia:</strong> Originaria</div>
+    <div><strong>Fallo:</strong> 4598</div>
+  </div>
+  <div class="acciones">
+    <button>Modificar Fallo</button>
+    <button>Eliminar Fallo</button>
+    <button>Cancelar</button>
+  </div>
+</div>
+
+<div class="resumen">
+  <div><strong>Sumarios:</strong> Total: 2</div>
+  <div><strong>SI Subido:</strong> 0</div>
+  <div><strong>NO Subido:</strong> 2</div>
+</div>
+
+<div class="card-sumario">
+  <h4>INACTIVIDAD DE LA ADMINISTRACION - DEBERES - SENTENCIA - PLAZO</h4>
+  <div class="materia">Materia: DERECHO PROCESAL ADMINISTRATIVO</div>
+  <p>En un reclamo administrativo, cuando la pretensión procesal está encaminada contra un supuesto de inactividad, la sentencia estimatoria ordenará que cese aquella omisión...</p>
+  <div class="acciones">
+    <span>Sumario: 11482</span>
+    <a href="#">Modificar</a>
+    <a href="#">Eliminar</a>
+  </div>
+</div>
+
+<div class="card-sumario">
+  <h4>ACCION PROCESAL ADMINISTRATIVA - SENTENCIA - INDEMNIZACION - INTERESES</h4>
+  <div class="materia">Materia: DERECHO PROCESAL ADMINISTRATIVO</div>
+  <p>En el marco de una acción procesal administrativa dirigida a que se cumpla con el pago de la indemnización prevista en el art. 308 inc. b) de la Ley 6722...</p>
+  <div class="acciones">
+    <span>Sumario: 11483</span>
+    <a href="#">Modificar</a>
+    <a href="#">Eliminar</a>
+  </div>
+</div>
+
+<footer>
+  pie
+</footer>
+
+</body>
+</html>

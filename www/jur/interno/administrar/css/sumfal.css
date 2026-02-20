@@ -1,0 +1,247 @@
+/* Lato y Roboto - normales - bold e italic */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 101%;
+	font-family: 'Lato',  sans-serif;
+	/*font-size: 18px;*/
+}
+
+body {
+	width: 99.1%;
+	margin: 0 auto;
+	padding-bottom: 1px;
+	background-color: #FFFFFF;
+}
+
+::before, ::after {box-sizing:inherit; }
+
+.main{
+	padding: 20px 5px 20px 5px;
+}
+
+.main:not(.far){
+	font-family: 'Lato', sans-serif !important;
+}
+
+
+
+h1{
+	font-size: 2em; 		/* 32 px */
+} 		
+
+h2{
+	font-size: 1.5em;		/* 24 px */ 
+	margin-top: 0.83em;
+}
+
+h3{
+	font-size: 1.17em !important; 		/* 18.72 px */
+	margin-top: 0.83em !important;
+}		
+
+h4{
+	font-size: 1em;			/* 16 px */	
+	margin-top: 0.83em;
+}
+
+h5{
+	font-size: .83em; 		/* 13.28 px */
+/*	margin-top: 1.67em; */
+}
+
+h6{
+	font-size: .67em; 		/* 10.72 px */
+	margin-top: 2.33em;
+}	
+
+
+/*h1, .h1, h2, .h2,  {
+  margin-top: 36px;
+  margin-bottom: 18px;
+}*/
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 46px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "latobold" !important;
+}
+
+.row::after {content: ""; display: table; clear: both; }
+
+.izq {text-align:left; }
+.cen {text-align:center; }
+.der {text-align:right; }
+
+
+#logo {
+	padding:0px 5px; 
+	text-align:center;
+}
+#logo img{
+	width:90%; 
+	margin:5px auto;
+}
+
+#header {
+	width:95%;
+	margin:0 auto;
+	padding-bottom:10px;	
+}
+
+.linea {
+	padding: 2px 0;
+	border-bottom: 3px solid #2cb9ee;
+}
+
+#contenedor {
+	width:95%;
+	margin:35px auto 10px auto;
+}
+
+
+table{
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 0;
+  margin: 10px auto 10px auto;
+}
+
+table#laCausa{
+	border: 1px solid #ddd;
+}
+
+table#laCausa tbody tr td {
+	padding: 8px 10px 8px 30px;
+	border: 1px solid #ddd;
+}
+
+table#laCausa tbody tr td #qrcode{
+	width:120px;
+	margin:auto; 
+}
+
+table#laCausa tbody tr td.citados a {
+	font-size:medium;
+	text-decoration: none;
+	color: #0066CC;
+}
+
+table#losSumarios tr td {
+	padding: 15px 30px 15px 30px;
+	text-align:justify;
+}
+
+table#laCausa tbody tr td.citados a:hover {
+	text-decoration:underline;
+}
+
+table#losSumarios tr td a{
+	font-size:inherit;
+	color: #0066cc;
+	text-decoration:none;
+}
+
+table#losSumarios tr td a:hover {
+	text-decoration:underline;
+}
+
+
+
+table#elFallo {
+	margin-top: 40px;
+	border-top: 1px solid #ddd;
+}
+
+table#elFallo tbody tr td#elTexto {
+	padding: 50px 30px 15px 30px;
+	text-align:justify;
+}
+
+table#elFallo tbody tr td#elTexto li {
+	margin-left:10px;
+}
+
+table#elFallo tbody tr td#elTexto p {
+	margin-bottom: 18px;	
+}
+
+.cont_ifrm {
+  position: relative;
+  width: 100%;
+ /* overflow: hidden; */
+  padding-top: 56.25%; /* 16:9 Aspect Ratio */
+  margin-top: 30px;
+}
+
+#ifrm {
+  position: absolute;
+  top: 0;
+  left: 0;
+  /*bottom: 0;
+  right: 0;*/
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+#ifrm .no_pdf{
+  height: 1% !important;
+}
+
+#paraCelular { 
+	display: none;	
+}
+
+
+
+@media only screen and (max-width: 600px) {
+	
+	* { font-size: 14px !important; }
+	
+	#laCausa,
+	.ss-btn-share { 
+		display: none !important;
+	}
+	
+	#paraCelular{
+		display: block;
+		width:100%;
+		margin: 30px 0 10px 0;			
+	}
+	
+	#paraCelular #qrcode2 {
+		width:170px;
+		margin:auto;
+	}
+	
+	#laCausaCelular {
+		padding: 15px 5px;
+	}
+	
+	#losSumarios tr td {
+		padding: 10px 0 !important;
+		text-align:left !important; 
+			
+	}
+	
+	table#elFallo tbody tr td#elTexto {
+		padding: 10px 0 !important;
+		text-align: left !important;
+	}
+	
+	html body#esbody div.row div.c20.der{ text-align: left !important; }
+	
+}
+

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html style=""><head style="">
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="utf-8" style="">
+<title style="">TagCanvas with weighted tags</title>
+<link rel="stylesheet" type="text/css" charset="utf-8" href="TagCanvas%20with%20weighted%20tags_files/all.css" style="">
+<link rel="shortcut icon" href="https://www.goat1000.com/favicon.ico" style="">
+<meta name="verify-v1" content="BBkjRefRXlA3Tf6oGjfzboK8pfgijneuUKOlkodlLuU=" style="">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" style="">
+<link rel="alternate" type="application/rss+xml" title="RSS" href="https://www.goat1000.com/news.rss" style="">
+<link rel="canonical" href="https://www.goat1000.com/tagcanvas-weighted.php" style="">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="TagCanvas%20with%20weighted%20tags_files/async-ads.js"></script><script async src="TagCanvas%20with%20weighted%20tags_files/js" style=""></script>
+<script style="">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L62RB37111');
+</script>
+
+<script data-ad-client="ca-pub-7519606359935719" async src="TagCanvas%20with%20weighted%20tags_files/adsbygoogle.js" style=""></script>
+
+<script type="text/javascript" src="TagCanvas%20with%20weighted%20tags_files/sharethis.js" async style=""></script>
+<script async src="TagCanvas%20with%20weighted%20tags_files/f.txt" style=""></script>
+<link type="text/css" rel="stylesheet" href="TagCanvas%20with%20weighted%20tags_files/foundation.css" style=""><style type="text/css" style="">
+<!--
+p.weighty {
+ width: 100%;
+ max-width: 310px;
+ padding: 1em 20px;
+ float: left;
+ background-color: #fff;
+ border: 4px solid #aaa;
+ border-radius: 20px;
+ text-align: center
+}
+p.weighty label {
+  margin: 2px;
+  display: inline-block;
+  background-color: #f0f0f0;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+ul.weighted {
+ float: left;
+ display: block;
+ width: 280px;
+ overflow: auto;
+ padding: 20px;
+ margin: 0 10px 20px 0;
+ background-color: #fff;
+ border: 4px solid #aaa;
+ border-radius: 20px;
+ -moz-border-radius: 20px;
+}
+ul.weighted li {
+ display: inline;
+}
+ul.weighted li a {
+ margin: 2px;
+}
+canvas.example {
+ width: 100%;
+ max-width: 600px;
+ border:1px solid #000;
+ margin: 2px auto
+}
+#tagcanvas {
+ width: 100%;
+ max-width: 350px;
+ float: left;
+ margin-bottom: 20px
+}
+#gradient {
+ width: 50px;
+ float: right
+}
+-->
+</style><!--[if lt IE 9]><script type="text/javascript" src="/excanvas.min.js"></script><![endif]-->
+<script src="TagCanvas%20with%20weighted%20tags_files/tagcanvas.min.js" type="text/javascript" style=""></script>
+<script type="text/javascript" style="">
+//<![CDATA[
+window.onload = function() {
+  TagCanvas.interval = 20;
+  TagCanvas.textFont = 'Impact,Arial Black,sans-serif';
+  TagCanvas.textColour = '#00f';
+  TagCanvas.textHeight = 25;
+  TagCanvas.outlineColour = '#f96';
+  TagCanvas.outlineThickness = 5;
+  TagCanvas.maxSpeed = 0.04;
+  TagCanvas.minBrightness = 0.1;
+  TagCanvas.depth = 0.92;
+  TagCanvas.pulsateTo = 0.2;
+  TagCanvas.pulsateTime = 0.75;
+  TagCanvas.initial = [0.1,-0.1];
+  TagCanvas.decel = 0.98;
+  TagCanvas.reverse = true;
+  TagCanvas.hideTags = false;
+  TagCanvas.shadow = '#ccf';
+  TagCanvas.shadowBlur = 3;
+  TagCanvas.weight = true;
+  TagCanvas.weightFrom = 'data-weight';
+  TagCanvas.fadeIn = 800;
+  try {
+    TagCanvas.Start('tagcanvas','weightTags');
+  } catch(e) {
+  }
+  var i, j, g, gc = document.getElementById('gradient').getContext('2d');
+  g = gc.createLinearGradient(0, 0, 0, gc.canvas.height);
+  for(i in TagCanvas.weightGradient)
+    g.addColorStop(i, TagCanvas.weightGradient[i]);
+  gc.fillStyle = g;
+  gc.fillRect(0,0,gc.canvas.width,gc.canvas.height);
+  for(i = 0; i < gexamples.length; ++i) {
+    gc = document.getElementById('example' + i).getContext('2d');
+    g = gc.createLinearGradient(0, 0, gc.canvas.width, 0);
+    for(j in gexamples[i])
+      g.addColorStop(j, gexamples[i][j]);
+    gc.fillStyle = g;
+    gc.fillRect(0, 0, gc.canvas.width, gc.canvas.height);
+  }
+};
+var g1 = {
+ 0:   'red',
+ 0.5: 'orange',
+ 1:   'rgba(0,0,0,0.1)'
+}, wOpts = {
+  none: { weight: false },
+  size: null,
+  colour: { weightMode: 'colour' },
+  both: { weightMode: 'both' },
+  bgcolour: { weightMode: 'bgcolour', padding: 2, bgRadius: 5 },
+  bgoutline: { weightMode:'bgoutline', bgOutlineThickness: 3, padding: 2, bgRadius: 5},
+  outline: {weightMode:'outline'}
+}, gexamples = [];
+function TLoad(o) { TagCanvas.Start('tagcanvas','weightTags',wOpts[o]); }
+//]]>
+</script>
+<link href="data:text/css,%3Ais(%5Bid*%3D'google_ads_iframe'%5D%2C%5Bid*%3D'taboola-'%5D%2C.taboolaHeight%2C.taboola-placeholder%2C%23credential_picker_container%2C%23credentials-picker-container%2C%23credential_picker_iframe%2C%5Bid*%3D'google-one-tap-iframe'%5D%2C%23google-one-tap-popup-container%2C.google-one-tap-modal-div%2C%23amp_floatingAdDiv%2C%23ez-content-blocker-container)%20%7Bdisplay%3Anone!important%3Bmin-height%3A0!important%3Bheight%3A0!important%3B%7D" rel="stylesheet" type="text/css" style=""><style style="">.yawas-highlight:hover{opacity:0.6;}.yawas-highlight[data-comment]{border-bottom:1px dashed black}</style><script src="TagCanvas%20with%20weighted%20tags_files/cse_element__en.js" type="text/javascript"></script><link type="text/css" href="TagCanvas%20with%20weighted%20tags_files/default+en.css" rel="stylesheet"><link type="text/css" href="TagCanvas%20with%20weighted%20tags_files/default.css" rel="stylesheet"><style type="text/css">.gsc-control-cse{font-family:verdana, arial, sans-serif}.gsc-control-cse .gsc-table-result{font-family:verdana, arial, sans-serif}.gsc-refinementsGradient{background:linear-gradient(to left,rgba(255,255,255,1),rgba(255,255,255,0))}.gsc-control-cse{border-color:#FFFFFF;background-color:#F0F0F0}input.gsc-input,.gsc-input-box,.gsc-input-box-hover,.gsc-input-box-focus{border-color:#BCCDF0}.gsc-search-button-v2,.gsc-search-button-v2:hover,.gsc-search-button-v2:focus{border-color:#666666;background-color:#CECECE;background-image:none;filter:none}.gsc-search-button-v2 svg{fill:#FFFFFF}.gsc-tabHeader.gsc-tabhActive,.gsc-refinementHeader.gsc-refinementhActive{color:#CCCCCC;border-color:#CCCCCC;background-color:#FFFFFF}.gsc-tabHeader.gsc-tabhInactive,.gsc-refinementHeader.gsc-refinementhInactive{color:#CCCCCC;border-color:#CCCCCC;background-color:#FFFFFF}.gsc-webResult.gsc-result,.gsc-results .gsc-imageResult{border-color:#336699;background-color:#FFFFFF}.gsc-webResult.gsc-result:hover{border-color:#0000CC;background-color:#FFFFFF}.gs-webResult.gs-result a.gs-title:link,.gs-webResult.gs-result a.gs-title:link b,.gs-imageResult a.gs-title:link,.gs-imageResult a.gs-title:link b{color:#0000FF}.gs-webResult.gs-result a.gs-title:visited,.gs-webResult.gs-result a.gs-title:visited b,.gs-imageResult a.gs-title:visited,.gs-imageResult a.gs-title:visited b{color:#663399}.gs-webResult.gs-result a.gs-title:hover,.gs-webResult.gs-result a.gs-title:hover b,.gs-imageResult a.gs-title:hover,.gs-imageResult a.gs-title:hover b{color:#0000CC}.gs-webResult.gs-result a.gs-title:active,.gs-webResult.gs-result a.gs-title:active b,.gs-imageResult a.gs-title:active,.gs-imageResult a.gs-title:active b{color:#0000CC}.gsc-cursor-page{color:#0000FF}a.gsc-trailing-more-results:link{color:#0000FF}.gs-webResult:not(.gs-no-results-result):not(.gs-error-result) .gs-snippet,.gs-fileFormatType{color:#000000}.gs-webResult div.gs-visibleUrl{color:#008000}.gs-webResult div.gs-visibleUrl-short{color:#008000}.gs-webResult div.gs-visibleUrl-short{display:none}.gs-webResult div.gs-visibleUrl-long{display:none}.gs-webResult div.gs-visibleUrl-breadcrumb{display:block}.gs-promotion div.gs-visibleUrl-short{display:none}.gs-promotion div.gs-visibleUrl-long{display:block}.gs-promotion div.gs-visibleUrl-breadcrumb{display:none}.gsc-cursor-box{border-color:#336699}.gsc-results .gsc-cursor-box .gsc-cursor-page{border-color:#CCCCCC;background-color:#FFFFFF;color:#CCCCCC}.gsc-results .gsc-cursor-box .gsc-cursor-current-page{border-color:#CCCCCC;background-color:#FFFFFF;color:#CCCCCC}.gsc-webResult.gsc-result.gsc-promotion{border-color:#336699;background-color:#FFFFFF}.gsc-completion-title{color:#0000FF}.gsc-completion-snippet{color:#000000}.gs-promotion a.gs-title:link,.gs-promotion a.gs-title:link *,.gs-promotion .gs-snippet a:link{color:#0000FF}.gs-promotion a.gs-title:visited,.gs-promotion a.gs-title:visited *,.gs-promotion .gs-snippet a:visited{color:#663399}.gs-promotion a.gs-title:hover,.gs-promotion a.gs-title:hover *,.gs-promotion .gs-snippet a:hover{color:#0000FF}.gs-promotion a.gs-title:active,.gs-promotion a.gs-title:active *,.gs-promotion .gs-snippet a:active{color:#0000FF}.gs-promotion .gs-snippet,.gs-promotion .gs-title .gs-promotion-title-right,.gs-promotion .gs-title .gs-promotion-title-right *{color:#000000}.gs-promotion .gs-visibleUrl,.gs-promotion .gs-visibleUrl-short{color:#008000}.gcsc-find-more-on-google{color:#0000FF}.gcsc-find-more-on-google-magnifier{fill:#0000FF}</style><style type="text/css">.gscb_a{display:inline-block;font:27px/13px arial,sans-serif}.gsst_a .gscb_a{color:#a1b9ed;cursor:pointer}.gsst_a:hover .gscb_a,.gsst_a:focus .gscb_a{color:#36c}.gsst_a{display:inline-block}.gsst_a{cursor:pointer;padding:0 4px}.gsst_a:hover{text-decoration:none!important}.gsst_b{font-size:16px;padding:0 2px;position:relative;user-select:none;-moz-user-select:none;white-space:nowrap}.gsst_e{vertical-align:middle;opacity:0.55;}.gsst_a:hover .gsst_e,.gsst_a:focus .gsst_e{opacity:0.72;}.gsst_a:active .gsst_e{opacity:1;}.gsst_f{background:white;text-align:left}.gsst_g{background-color:white;border:1px solid #ccc;border-top-color:#d9d9d9;box-shadow:0 2px 4px rgba(0,0,0,0.2);-moz-box-shadow:0 2px 4px rgba(0,0,0,0.2);margin:-1px -3px;padding:0 6px}.gsst_h{background-color:white;height:1px;margin-bottom:-1px;position:relative;top:-1px}.gsib_a{width:100%;padding:4px 6px 0}.gsib_a,.gsib_b{vertical-align:top}.gssb_c{border:0;position:absolute;z-index:989}.gssb_e{border:1px solid #ccc;border-top-color:#d9d9d9;box-shadow:0 2px 4px rgba(0,0,0,0.2);-moz-box-shadow:0 2px 4px rgba(0,0,0,0.2);cursor:default}.gssb_f{visibility:hidden;white-space:nowrap}.gssb_k{border:0;display:block;position:absolute;top:0;z-index:988}.gsdd_a{border:none!important}.gsq_a{padding:0}.gssb_a{padding:0 7px}.gssb_a,.gssb_a td{white-space:nowrap;overflow:hidden;line-height:22px}#gssb_b{font-size:11px;color:#36c;text-decoration:none}#gssb_b:hover{font-size:11px;color:#36c;text-decoration:underline}.gssb_g{text-align:center;padding:8px 0 7px;position:relative}.gssb_h{font-size:15px;height:28px;margin:0.2em}.gssb_i{background:#eee}.gss_ifl{visibility:hidden;padding-left:5px}.gssb_i .gss_ifl{visibility:visible}a.gssb_j{font-size:13px;color:#36c;text-decoration:none;line-height:100%}a.gssb_j:hover{text-decoration:underline}.gssb_l{height:1px;background-color:#e5e5e5}.gssb_m{color:#000;background:#fff}.gssb_a{padding:0 9px}.gsib_a{padding:5px 9px 4px 9px}.gscb_a{line-height:27px}.gssb_e{border:0}.gssb_l{margin:5px 0}input.gsc-input::-webkit-input-placeholder{font-size:14px}input.gsc-input:-moz-placeholder{font-size:14px}input.gsc-input::-moz-placeholder{font-size:14px}input.gsc-input:-ms-input-placeholder{font-size:14px}input.gsc-input:focus::-webkit-input-placeholder{color:transparent}input.gsc-input:focus:-moz-placeholder{color:transparent}input.gsc-input:focus::-moz-placeholder{color:transparent}input.gsc-input:focus:-ms-input-placeholder{color:transparent}.gssb_c .gsc-completion-container{position:static}.gssb_c{z-index:5000}.gsc-completion-container table{background:transparent;font-size:inherit;font-family:inherit}.gssb_c > tbody > tr,.gssb_c > tbody > tr > td,.gssb_d,.gssb_d > tbody > tr,.gssb_d > tbody > tr > td,.gssb_e,.gssb_e > tbody > tr,.gssb_e > tbody > tr > td{padding:0;margin:0;border:0}.gssb_a table,.gssb_a table tr,.gssb_a table tr td{padding:0;margin:0;border:0}</style></head>
+<body style="">
+<div id="logo" style="">
+<a href="https://www.goat1000.com/" style=""><img src="TagCanvas%20with%20weighted%20tags_files/logo2013.png" width="321" height="68" alt="Goat 1000" style=""></a>
+</div>
+<!-- google search code -->
+<div id="sitesearch" style="">
+<div id="___gcse_0"><div class="gsc-control-searchbox-only gsc-control-searchbox-only-en" dir="ltr"><form class="gsc-search-box gsc-search-box-tools" accept-charset="utf-8"><table cellspacing="0" cellpadding="0" role="presentation" class="gsc-search-box"><tbody><tr><td class="gsc-input"><div class="gsc-input-box" id="gsc-iw-id1"><table cellspacing="0" cellpadding="0" style="width: 100%; padding: 0px;" role="presentation" id="gs_id50" class="gstl_50 gsc-input"><tbody><tr><td id="gs_tti50" class="gsib_a"><input autocomplete="off" type="text" size="10" class="gsc-input" name="search" title="search" aria-label="search" style="width: 100%; padding: 0px; border: medium; margin: 0px; height: auto; background: rgb(255, 255, 255) url(&quot;https://www.google.com/cse/static/images/1x/en/branding.png&quot;) left center no-repeat; outline: none;" id="gsc-i-id1" dir="ltr" spellcheck="false"></td><td class="gsib_b"><div class="gsst_b" id="gs_st50" dir="ltr"><a class="gsst_a" href="javascript:void(0)" style="display: none;" title="Clear search box" role="button"><span class="gscb_a" id="gs_cb50" aria-hidden="true">×</span></a></div></td></tr></tbody></table></div></td><td class="gsc-search-button"><button class="gsc-search-button gsc-search-button-v2"><svg width="13" height="13" viewBox="0 0 13 13"><title>search</title><path d="m4.8495 7.8226c0.82666 0 1.5262-0.29146 2.0985-0.87438 0.57232-0.58292 0.86378-1.2877 0.87438-2.1144 0.010599-0.82666-0.28086-1.5262-0.87438-2.0985-0.59352-0.57232-1.293-0.86378-2.0985-0.87438-0.8055-0.010599-1.5103 0.28086-2.1144 0.87438-0.60414 0.59352-0.8956 1.293-0.87438 2.0985 0.021197 0.8055 0.31266 1.5103 0.87438 2.1144 0.56172 0.60414 1.2665 0.8956 2.1144 0.87438zm4.4695 0.2115 3.681 3.6819-1.259 1.284-3.6817-3.7 0.0019784-0.69479-0.090043-0.098846c-0.87973 0.76087-1.92 1.1413-3.1207 1.1413-1.3553 0-2.5025-0.46363-3.4417-1.3909s-1.4088-2.0686-1.4088-3.4239c0-1.3553 0.4696-2.4966 1.4088-3.4239 0.9392-0.92727 2.0864-1.3969 3.4417-1.4088 1.3553-0.011889 2.4906 0.45771 3.406 1.4088 0.9154 0.95107 1.379 2.0924 1.3909 3.4239 0 1.2126-0.38043 2.2588-1.1413 3.1385l0.098834 0.090049z"></path></svg></button></td><td class="gsc-clear-button"><div class="gsc-clear-button" title="clear results">&nbsp;</div></td></tr></tbody></table></form></div></div>
+</div>
+
+<div id="content" style=" transition: margin-left 0.3s; margin-left: 160px;"><h1 style="">TagCanvas with weighted tags</h1>
+<p style=""><a href="https://www.goat1000.com/tagcanvas.php" style="">« Return to TagCanvas page</a></p>
+
+<p style="">From version 1.6 TagCanvas supports displaying weighted tags.
+In general tag clouds use the font size of the tag links to highlight
+their frequency or popularity, so TagCanvas uses the size of the tag
+text to determine the weight of each tag.</p>
+
+<h2 style="">Example</h2>
+<p style="">The example below uses the fake tag cloud on the left made up of
+some of the most popular search terms people have used to find this
+website (the links don't go anywhere). The TagCanvas cloud uses the
+font size of the link for the tag height instead of the
+<code style="">textHeight</code> option. (You can see the original tag cloud
+because I have set the <code style="">hideTags</code> option to false.)</p>
+
+<div class="centred" style="">
+<ul class="weighted" style="font-size: 50%; " id="weightTags">
+  <li style=""><a href="#" data-weight="14" style="font-size: 2.83ex; ">1000</a></li>
+  <li style=""><a href="#" data-weight="18" style="font-size: 3.61ex; ">background</a></li>
+  <li style=""><a href="#" data-weight="40" style="font-size: 9.64ex; ">canvas</a></li>
+  <li style=""><a href="#" data-weight="22" style="font-size: 4.47ex; ">chart</a></li>
+  <li style=""><a href="#" data-weight="18" style="font-size: 3.46ex; ">charts</a></li>
+  <li style=""><a href="#" data-weight="60" style="font-size: 12.32ex; ">cloud</a></li>
+  <li style=""><a href="#" data-weight="18" style="font-size: 3.74ex; ">clouds</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.16ex; ">example</a></li>
+  <li style=""><a href="#" data-weight="18" style="font-size: 3.74ex; ">goat</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.16ex; ">goat1000</a></li>
+  <li style=""><a href="#" data-weight="30" style="font-size: 8.36ex; ">graph</a></li>
+  <li style=""><a href="#" data-weight="21" style="font-size: 4.36ex; ">graphs</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.32ex; ">html</a></li>
+  <li style=""><a href="#" data-weight="50" style="font-size: 10.68ex; ">html5</a></li>
+  <li style=""><a href="#" data-weight="23" style="font-size: 4.69ex; ">image</a></li>
+  <li style=""><a href="#" data-weight="24" style="font-size: 4.8ex; ">javascript</a></li>
+  <li style=""><a href="#" data-weight="26" style="font-size: 5.47ex; ">jpeg</a></li>
+  <li style=""><a href="#" data-weight="13" style="font-size: 2.65ex; ">jpegsaver</a></li>
+  <li style=""><a href="#" data-weight="32" style="font-size: 8.77ex; ">jquery</a></li>
+  <li style=""><a href="#" data-weight="13" style="font-size: 2.65ex; ">lib</a></li>
+  <li style=""><a href="#" data-weight="27" style="font-size: 5.92ex; ">library</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.32ex; ">link</a></li>
+  <li style=""><a href="#" data-weight="65" style="font-size: 13.23ex; ">php</a></li>
+  <li style=""><a href="#" data-weight="14" style="font-size: 2.83ex; ">plugin</a></li>
+  <li style=""><a href="#" data-weight="22" style="font-size: 4.58ex; ">saver</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.32ex; ">screensaver</a></li>
+  <li style=""><a href="#" data-weight="13" style="font-size: 2.65ex; ">script</a></li>
+  <li style=""><a href="#" data-weight="65" style="font-size: 13ex; ">svg</a></li>
+  <li style=""><a href="#" data-weight="21" style="font-size: 4.47ex; ">svggraph</a></li>
+  <li style=""><a href="#" data-weight="62" style="font-size: 12.44ex; ">tag</a></li>
+  <li style=""><a href="#" data-weight="13" style="font-size: 2.65ex; ">tagcanvas</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.46ex; ">tagcloud</a></li>
+  <li style=""><a href="#" data-weight="13" style="font-size: 2.65ex; ">text</a></li>
+  <li style=""><a href="#" data-weight="17" style="font-size: 3.16ex; ">word</a></li>
+</ul>
+<canvas id="tagcanvas" width="350" height="350" style=""></canvas>
+<p class="weighty" style="">
+Weight mode<br style="">
+<label style="">None
+  <input type="radio" name="wmode" value="None" onclick="TLoad('none');" style="">
+</label>
+<label style="">Size
+  <input type="radio" name="wmode" value="Size" onclick="TLoad('size');" style="">
+</label>
+<label style="">Colour
+<input type="radio" name="wmode" value="Colour" onclick="TLoad('colour');" style="">
+</label>
+<label style="">Both
+<input type="radio" name="wmode" value="Both" onclick="TLoad('both');" style="" checked="checked">
+</label>
+<label style="">BG Colour
+<input type="radio" name="wmode" value="BG Colour" onclick="TLoad('bgcolour');" style="">
+</label>
+<label style="">BG Outline
+<input type="radio" name="wmode" value="BG Outline" onclick="TLoad('bgoutline');" style="">
+</label>
+<label style="">Outline
+<input type="radio" name="wmode" value="BG Outline" onclick="TLoad('outline');" style="">
+</label>
+</p>
+</div>
+<p style="">The buttons under the cloud allow you to try out the different weight modes
+available. The full description of each mode is in the section below.</p>
+
+<h2 style="">Weighting options explained</h2>
+<p style="">The options available for weighted mode are listed in the table on the
+main <a href="https://www.goat1000.com/tagcanvas-options.php" style="">TagCanvas options page</a>, but I'll
+describe them here in a bit more detail.</p>
+
+<h3 style="">weight</h3>
+<p style="">This is the main option that enables weighted mode when it is set to
+<code style="">true</code>. When weighted mode
+is enabled, the font size of each of the links is detected and stored with
+the tags. It doesn't matter how the font sizes are specified in the
+original cloud, TagCanvas will use the browser's calculated size in pixels.
+This has been tested to work with inline styles (e.g.
+<code style="">&lt;a style="font-size: 10pt" href="...</code>), CSS classes (e.g.
+<code style="">&lt;a class="quite-big" href="...</code>) and even the old font
+tags (e.g. <code style="">&lt;font size="15"&gt;&lt;a href="...</code>).</p>
+
+<p style="">Some things to note:</p>
+
+<ul style="">
+  <li style="">TagCanvas uses the font size at the <code style="">&lt;a&gt;</code> element,
+and does not take into account any nested elements that change the font
+size inside it.</li>
+  <li style="">Image tags are not affected by weighting and will retain their
+natural size.</li>
+  <li style="">Weighting does not currently work with Internet Explorer versions up
+to 8 using the tag font size, though IE9 is supported. To use weighting with
+IE&lt;9, you must use the <code style="">weightFrom</code> option - colour mode will
+not work, but size mode should.</li>
+</ul>
+
+<h3 style="">weightFrom</h3>
+<p style="">As an alternative to using the font size of the tag links, the
+name of an attribute of the link may be specified using the
+<code style="">weightFrom</code> option. The attribute should contain a numeric
+value that would correspond to a font size in pixels.</p>
+
+<p style="">Of course, links don't normally have a weight attribute and none of
+the standard link attributes are really suitable for use as the weight,
+so I suggest using an <a href="http://dev.w3.org/html5/spec/elements.html#embedding-custom-non-visible-data-with-the-data-attributes" target="_blank" style="">HTML5 custom data attribute</a>.
+If you view the source of this page you will see that I am using an
+attribute called <code style="">data-weight</code> on each of the links in the
+tag cloud, and the TagCanvas <code style="">weightFrom</code> is set to
+<code style="">"data-weight"</code>.</p>
+
+<p style="">Using this method, the weight of the tags can be completely independent
+from the size of the font used for each tag. Any links where the attribute
+is not found will be given the weight from the <code style="">textHeight</code>
+option.</p>
+
+<p style="">From version 2.5, <code style="">weightFrom</code> supports multiple weight sources
+for displaying weights using different modes. Separate the list of attribute
+names with spaces or commas: “data-count data-frequency”.</p>
+
+<h3 style="">weightMode</h3>
+<p style="">This option specifies how the weighting is applied to the tags, and
+must be one of these values:</p>
+
+<dl style="">
+  <dt style="">size</dt>
+  <dd style="">The default - canvas tags are shown using a font size based on their
+  weight.</dd>
+
+  <dt style="">colour</dt>
+  <dd style="">The relative weights of the tags are mapped onto a colour gradient,
+  and the tag is shown in the corresponding colour.</dd>
+
+  <dt style="">both</dt>
+  <dd style="">Uses “size” and “colour” on the tags at the same
+  time.</dd>
+
+  <dt style="">bgcolour</dt>
+  <dd style="">Sets the tag's background colour using the colour gradient.</dd>
+
+  <dt style="">bgoutline</dt>
+  <dd style="">Sets the tag's outline colour using the colour gradient. You must enable
+  tag outlines using the <code style="">bgOutlineThickness</code> option, or there will
+  be nothing to set the colour of.</dd>
+
+  <dt style="">outline</dt>
+  <dd style="">Sets the highlight colour using the colour gradient. This works for all
+  outline modes that use colour to highlight the active tag.</dd>
+</dl>
+
+<p style="">To see the different modes in action, try the buttons under the
+example cloud above.</p>
+
+<p style="">When using multiple weight sources in <code style="">weightFrom</code> you should
+list the modes to use for each source, separated by spaces or commas.</p>
+
+<h3 style="">weightSize</h3>
+<p style="">This option can be used to adjust the size of the text in the tag
+cloud when using the "size" or "both" weight modes. The font size is
+multiplied by this number, which has a default value of 1.0.</p>
+
+<p style="">To increase the font sizes, increase the value of <code style="">weightSize</code>,
+and to decrease the font size, reduce the value of <code style="">weightSize</code>.</p>
+
+<h3 style="">weightSizeMin and weightSizeMax</h3>
+<p style="">Instead of directly using font sizes derived from the tag weights, you can
+use the <code style="">weightSizeMin</code> and <code style="">weightSizeMax</code> options to
+specify the minimum and maximum font sizes to use. To use these options,
+<code style="">weightSizeMin</code> must be greater than 0 and <code style="">weightSizeMax</code>
+must be greater than <code style="">weightSizeMin</code>. The font sizes used here will
+still be multiplied by the value in <code style="">weightSize</code>.</p>
+
+<h3 style="">weightGradient</h3>
+<canvas id="gradient" class="example" width="50" height="100" style="">A gradient.</canvas>
+<p style="">In colour-weighted mode, TagCanvas maps the range of weights (or font
+sizes) onto a colour gradient, with the lowest weight at one end and the
+greatest weight at the other end.</p>
+
+<p style="">The default gradient is shown on the right, with the colour of the greatest
+weight at the top and the lowest weight at the bottom.</p>
+
+<p style="">The gradient is set using an object as an associative array:</p>
+
+<pre style=""><span class="hljs-keyword" style="">var</span> gradient = {
+ <span class="hljs-number" style="">0</span>:    <span class="hljs-string" style="">'#f00'</span>, <span class="hljs-comment" style="">// red</span>
+ <span class="hljs-number" style="">0.33</span>: <span class="hljs-string" style="">'#ff0'</span>, <span class="hljs-comment" style="">// yellow</span>
+ <span class="hljs-number" style="">0.66</span>: <span class="hljs-string" style="">'#0f0'</span>, <span class="hljs-comment" style="">// green</span>
+ <span class="hljs-number" style="">1</span>:    <span class="hljs-string" style="">'#00f'</span>  <span class="hljs-comment" style="">// blue</span>
+};
+TagCanvas.weightGradient = gradient;</pre>
+<p style="">The gradient should start with the colour for the "heaviest" tag at
+0, and ending at 1 with the least weighty tag colour. All the usual colour
+types supported by CSS are allowed, so you could even set the alpha value
+and fade the text out:</p>
+
+<pre style=""><span class="hljs-keyword" style="">var</span> gradient = {
+ <span class="hljs-number" style="">0</span>:   <span class="hljs-string" style="">'red'</span>,            <span class="hljs-comment" style="">// red</span>
+ <span class="hljs-number" style="">0.5</span>: <span class="hljs-string" style="">'orange'</span>,         <span class="hljs-comment" style="">// orange</span>
+ <span class="hljs-number" style="">1</span>:   <span class="hljs-string" style="">'rgba(0,0,0,0.1)'</span> <span class="hljs-comment" style="">// black, but 90% transparent</span>
+};</pre>
+<p style="">To try out the gradient above,
+<a href="#tagcanvas" onclick="TagCanvas.Start('tagcanvas','weightTags',{weightMode:'colour',weightGradient:g1})" style="">click here</a>.</p>
+
+<p style="">When using multiple weight sources in <code style="">weightFrom</code>, you can
+specify different gradients for each mode using an array of gradients:</p>
+<pre style=""><span class="hljs-keyword" style="">var</span> gradients = [{
+ <span class="hljs-number" style="">0</span>:   <span class="hljs-string" style="">'red'</span>,            <span class="hljs-comment" style="">// red</span>
+ <span class="hljs-number" style="">0.5</span>: <span class="hljs-string" style="">'orange'</span>,         <span class="hljs-comment" style="">// orange</span>
+ <span class="hljs-number" style="">1</span>:   <span class="hljs-string" style="">'rgba(0,0,0,0.1)'</span> <span class="hljs-comment" style="">// black, but 90% transparent</span>
+}, {
+ <span class="hljs-number" style="">0</span>:   <span class="hljs-string" style="">'#000'</span>,           <span class="hljs-comment" style="">// black</span>
+ <span class="hljs-number" style="">1</span>:   <span class="hljs-string" style="">'#fff'</span>            <span class="hljs-comment" style="">// white</span>
+}];
+TagCanvas.weightGradient = gradients;</pre>
+<h2 style="">Other stuff</h2>
+
+<p style="">If all tags are found to have the same weight, weighted mode will
+automatically be turned off.</p>
+
+<p style="">The chrome coloured shadow bug that I previously covered here does
+not affect TagCanvas from version 1.7, as tags are no longer drawn directly
+using a gradient.</p>
+
+<h3 style="">Some example gradients</h3>
+<p style="">I realise the format of the gradients might be a bit confusing, so here are
+some examples you can use or modify for your own site. Remember – gradients
+start off with the ‘heaviest’ weight!</p>
+
+<p style="">Default: <code style="">{ 0: "#f00", 0.33: "#ff0", 0.66: "#0f0", 1: "#00f" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example0" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[0] = { 0: "#f00", 0.33: "#ff0", 0.66: "#0f0", 1: "#00f" };</script>
+<p style="">Black to white: <code style="">{ 0: "#000", 1: "#fff" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example1" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[1] = { 0: "#000", 1: "#fff" };</script>
+<p style="">Red to yellow: <code style="">{ 0: "#f00", 1: "#ff0" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example2" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[2] = { 0: "#f00", 1: "#ff0" };</script>
+<p style="">Red to white: <code style="">{ 0: "#f00", 1: "#fff" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example3" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[3] = { 0: "#f00", 1: "#fff" };</script>
+<p style="">Red, yellow, white: <code style="">{ 0: "#f00", 0.6: "#ff0", 1: "#fff" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example4" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[4] = { 0: "#f00", 0.6: "#ff0", 1: "#fff" };</script>
+<p style="">Red to blue: <code style="">{ 0: "#f00", 1: "#00f" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example5" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[5] = { 0: "#f00", 1: "#00f" };</script>
+<p style="">Red, white, blue: <code style="">{ 0: "#f00", 0.5: "#fff", 1: "#00f" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example6" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[6] = { 0: "#f00", 0.5: "#fff", 1: "#00f" };</script>
+<p style="">White to blue: <code style="">{ 0: "#fff", 1: "#00f" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example7" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[7] = { 0: "#fff", 1: "#00f" };</script>
+<p style="">White, cyan, blue: <code style="">{ 0: "#fff", 0.3: "#0ff", 1: "#00f" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example8" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[8] = { 0: "#fff", 0.3: "#0ff", 1: "#00f" };</script>
+<p style="">White, blue, black: <code style="">{ 0: "#fff", 0.3: "#00f", 1: "#000" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example9" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[9] = { 0: "#fff", 0.3: "#00f", 1: "#000" };</script>
+<p style="">White, cyan, blue, black: <code style="">{ 0: "#fff", 0.3: "#0ff", 0.7: "#00f", 1: "#000" }</code></p>
+<div style="text-align: center; ">
+<canvas id="example10" class="example" width="600" height="10" style=""></canvas>
+</div>
+<script style="">gexamples[10] = { 0: "#fff", 0.3: "#0ff", 0.7: "#00f", 1: "#000" };</script>
+
+<p style=""><a href="#content" style="">« Back to top of page</a>
+<span class="next" style=""><a href="https://www.goat1000.com/tagcanvas-styling.php" style="">Multi-colour and multi-font »</a></span></p>
+</div><div id="rightbox" style="">
+<script async src="TagCanvas%20with%20weighted%20tags_files/adsbygoogle.js" style=""></script>
+<ins class="adsbygoogle" style="display: none !important; width: 160px; height: 600px; visibility: collapse !important; " data-ad-client="ca-pub-7519606359935719" data-ad-slot="7197022972" data-ad-format="auto" data-adsbygoogle-status="done" data-ad-status="filled"><div style="display: none !important; visibility: collapse !important; " id="aswift_1_host" title="advertisement" aria-label="Advertisement"><iframe style="display: none !important; visibility: collapse !important; " id="aswift_1" name="aswift_1" data-google-container-id="a!2" data-google-query-id="00000000000000-00000000000" data-load-complete="true"></iframe></div></ins>
+<script style="">
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+<div id="copyright" style="">Copyright © 2020, Goat 1000</div><script type="text/javascript" style="">
+function track(url) { }
+</script>
+<p style="text-align: center; ">This site uses cookies - <a href="https://www.goat1000.com/cookies.php" style="">details here</a>.</p><script defer src="TagCanvas%20with%20weighted%20tags_files/g1k.min.js" style=""></script>
+
+
+<div id="yawas_highlightswrapper" style=" display: none; position: fixed; z-index: 200000; margin: 0px; font-family: &quot;avenir next&quot;, Helvetica; right: 8px; bottom: 8px; border-radius: 8px; box-shadow: black 0px 0px 2px; color: white; text-align: center; font-size: 14px; font-weight: bold; background-color: rgb(25, 11, 51); padding: 8px 16px;"><div id="dragheader" style="text-align: center; cursor: move; font-size: 16px; color: rgb(136, 170, 136); ">Yawas</div><div title="Click to navigate in highlights" id="highlightcaption" style="cursor: pointer; "></div><div style="color: rgb(170, 34, 34); cursor: pointer; " title="Click to show missing highlights" id="highlightsnotfound"></div><div style="color: rgb(170, 34, 34); display: none; " id="highlightsnotfoundtext"></div><div style="position: absolute; top: 0px; left: 0px; margin: 4px; font-size: 12px; padding: 4px; color: rgb(204, 204, 204); cursor: pointer; ">✕</div></div><table cellspacing="0" cellpadding="0" style="width: 136px; display: none; top: 57px; left: 10px; position: absolute;" role="presentation" class="gstl_50 gssb_c"><tbody><tr><td class="gssb_f"></td><td class="gssb_e" style="width: 100%;"></td></tr></tbody></table></body></html>

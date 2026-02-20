@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_materia" value="name:materia;datatype:string" />
+	<infoitem key="UD_Normas" value="name:id;datatype:int,name:norma;datatype:string,name:tipo;datatype:string,name:numero;datatype:string,name:provincia;datatype:string" />
+	<infoitem key="UD_sql_normas" value="name:id_norma;datatype:int,name:norma;datatype:string,name:numero;datatype:string,name:descripcion;datatype:string" />
+	<infoitem key="UD_consulta_materia" value="name:id_materia;datatype:int,name:materia;datatype:string" />
+	<infoitem key="UD_tesauro_consulta" value="name:SecTermino;datatype:string" />
+	<infoitem key="UD_sql_NumeroNorma" value="name:id_norma;datatype:int,name:norma;datatype:string,name:numero;datatype:string,name:descripcion;datatype:string" />
+</info>

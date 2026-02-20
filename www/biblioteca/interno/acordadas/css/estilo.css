@@ -1,0 +1,575 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin:0; padding:0; font-family: Arial, sans-serif;}
+
+/*p:first-letter{
+font-size:120%;
+color:#FF0000;
+}*/
+
+:link{
+text-decoration:underline;
+color:blue;
+font-weight:bold;
+}
+:link, :visited{
+color:blue;
+font-weight:bold;
+text-decoration:underline;}
+:link:focus, :visited:focus{background-color:#6699FF;}
+:link:hover, :visited:hover {color:blue;}
+:link:active, :visited:active {/*color:fuchsia;*/}
+.linkFallo{
+text-align:right;
+margin-right:3%;
+font-size:75%;
+}
+/*:link:focus, :visited:focus{}
+:visited{}
+:link:hover, :visited:hover{}
+:link:active, :visited:active{}
+/*
+:link, :visited {text-decoration:underline overline;}
+:link:focus, :visited:focus {color:green;}
+:link {color:red;}
+:visited {color:yellow;}
+:link:hover, :visited:hover {color:blue;}
+:link:active, :visited:active {color:fuchsia;}*/
+
+body{
+margin:0;
+padding:0;
+background-color:#6699CC;
+/*background-color:#FFFFFF;*/
+}
+
+#cuerpo{
+text-align: left;
+margin: 0px auto;
+padding: 0px;
+border:0;
+width: 98%;
+background-color:#6699CC;
+background-color:#FFFFFF;
+}
+
+#header {
+background-color:#2C709B;
+margin: 0 0 2px 0;
+padding:2% 0 2% 0;
+text-align:center;
+height:auto;
+color:#FBFBEA;
+font-weight:bold;
+font-size:110%;
+}
+
+#izquierda {
+float: left;
+width: 24%;
+padding-top:0%;
+/*padding-bottom:1%;*/
+padding-right:0%;
+background-color:#6699CC;
+}
+
+#derecha { 
+margin: 0;
+padding-top:0.5%;
+padding-bottom:1%;
+background-color:#ffffff;
+float: left;
+width: 75%;
+/*height:400px;*/
+/*min-height:435px;*/
+}
+
+#footer {
+margin:0px 0 0px 0;
+padding:5px 0 0px 0;
+clear: both;
+background-color:#2C709B;
+font-size:70%;
+text-align:center;
+font-weight:bold;
+height:22px;
+color:#FBFBEA;
+}
+
+#footer a{
+color:#FBFBEA;
+}
+
+#contenedor{
+padding:0;
+margin:0;
+/*min-height: 380px;*/
+overflow: hidden;
+/*height: expression(this.scrollHeight < 381? "380px": "auto");*/
+}
+/**** DIVS ****/
+#esProceso{
+height:320px;
+text-align:center;
+}
+
+#esTitulo, #resCantidad{
+padding:0.5% 0 0.5% 1%;
+text-align:left;
+height:auto;
+color:#00407F;
+font-weight:bold;
+}
+
+#esCantidad{
+padding:0.5% 0 0.5% 1%;
+margin:2% 0 1% 0;
+text-align:left;
+height:auto;
+font-size:80%;
+color:#00407F;
+font-weight:bold;
+}
+
+#esTitulo{
+font-size:110%;
+text-decoration:underline;
+/*margin: 0 0 1% 0;*/
+}
+
+#resCantidad{
+font-size:90%;
+/*border-top:1px solid #00407F;
+border-bottom:1px solid #00407F;*/
+margin: 2% 0 0 0;
+}
+
+#resConsulta, #resBorra{
+height:460px;
+overflow-y:auto;
+border-top:1px solid #00407F;
+border-bottom:1px solid #00407F;
+/*padding:2% 2% 0 2%;*/
+padding-top:2%;
+padding-bottom:0;
+padding-left:2%;
+padding-right:2%;
+font-size:85%;
+}
+#resModificado{padding:10px 20px; }
+
+#esRespuesta{
+height:430px;
+overflow-y:auto;
+border-top:1px solid #00407F;
+/*border-bottom:1px solid #00407F;*/
+/*padding:2% 2% 0 2%;*/
+padding-top:2%;
+padding-bottom:0;
+padding-left:2%;
+padding-right:2%;
+font-size:85%;
+}
+
+
+div.scrol_l {	
+	height:250px;
+	/*width:inherit;*/	
+	width:490px;
+	overflow-y:auto;
+	overflow-x:hidden;
+	border: 1px solid #666;
+	background-color:#FAF9F5;
+	padding-left:8px;
+	padding-top:8px;
+	padding-bottom:8px;*/
+	padding-right:8px;
+	margin-top:8px;	
+	/*padding: 8px;*/
+}
+
+#esLk{
+text-align:right;
+padding-right:3%;
+}
+/* DIVS OCULTOS*/
+#esProceso{
+visibility:hidden;
+display:none;
+}
+/**** FIN DIVS ****/
+
+
+/*** RESPUESTAS ***/
+.resp, .resp_num{
+/**/
+}
+
+.resp_num{
+color:#00407F;
+font-size:110%;
+font-weight:bold;
+}
+
+.resp_tema{
+font-size:90%;
+}
+
+.gris{
+font-size:75%;
+font-weight:bold;
+color:#999999;
+}
+
+/*** FIN RESPUESTAS ***/
+
+/**** TABLA ****/
+.tabla{border-bottom:2px solid #7F9DB9;} 
+
+.celTit{
+text-align:right;
+vertical-align:middle;
+padding-right:5px;
+font-weight:bold;
+font-size:70%;
+color:#00407F;
+}
+
+.eti{
+text-align:right;
+vertical-align:middle;
+padding-right:1%;
+font-weight:bold;
+font-size:70%;
+color:#00407F;
+}  
+/**** END TABLA ****/
+
+/*** FORMULARIO ***/
+
+.fecha{
+width:89%;
+/*margin:0;
+padding:0;*/
+}
+
+
+.txtmenor{
+width:79%;
+margin:0.5%;
+vertical-align:middle;
+}
+
+.txtbis{
+width:15%;
+vertical-align:middle;
+/*margin:0.5%;*/
+}
+
+input{
+width:97%;
+margin:0.5%;
+}
+
+.cbx{
+width:98%;
+margin:0.5%;
+}
+
+.area{
+width:97%;
+margin:0.5%;
+height:80px;
+}
+
+.materia, .cota {
+width:97%;
+margin:0.5%;
+}
+
+.boton{
+font-size:11px;
+width:25%;
+padding:1px;
+margin:1%;
+color:#235A8F;
+}
+
+.boton_nav{
+font-size:11px;
+width:22%;
+padding:1px;
+margin:1%;
+color:#235A8F;
+}
+.nvaConsulta{
+font-size:12px;
+width:50%;
+margin-right:2%;
+color:#235A8F;
+font-weight:bold;
+
+}
+.txtmitad{
+margin:0;
+width:33%;
+}
+
+/*** END FORMULARIO ***/
+
+/*** IMAGENES SIMULAN BOTON ***/
+.botonimagen{
+  background-image:url(../images/borrar.png);
+  background-repeat:no-repeat;
+  background-color:#FFFFFF;
+  height:22px;
+  width:22px;
+  background-position:center;
+  margin-left:-2px;
+  text-align:center;
+}
+
+.botoncalendar{
+  background-image:url(../images/calendar.png);
+  background-repeat:no-repeat;
+  background-color:#FFFFFF;
+ /* height:22px;*/
+  height:5.5%;
+  width:5.5%; 
+  /*width:22px;*/  
+  background-position:center;
+  /*margin-left:-2px;*/
+  text-align:center;
+}
+/*** FIN IMAGENES SIMULAN BOTON ***/
+
+
+/*
+#esFuero{
+text-align:left;
+font-weight:bold;
+font-size:18px;
+padding:5px 5px 5px 5px;
+margin:1px 5px 5px 5px;
+border-bottom:2px solid #7F9DB9;
+border-top:2px solid #7F9DB9;
+}
+
+
+
+#fila{
+text-align:justify;
+padding-left:6px;
+}
+
+
+#m, #total, #esSql, #sqlFal, #sqlSum, #sqlRef, #procesando, #esRespuesta{
+visibility:hidden;
+display:none;
+}
+
+#procesando{
+height:320px;
+text-align:center;
+}
+/*** END OCULTOS ***/
+
+/*a:link, a:visited, a:hover{
+color:#0000FF;
+font-weight:bold;
+}*/
+
+/*
+
+.cantidad{
+text-align:left;
+vertical-align:middle;
+margin-right:2%;
+font-weight:bold;
+font-size:80%;
+color:#00407F;
+}
+
+.resp{
+
+text-align:justify;
+font-weight:bold;
+font-size:100%;
+}
+.respu{
+text-align:justify;
+vertical-align:middle;
+
+font-size:80%;
+
+}
+.tex{
+padding-left:6px;
+padding-right:10px;
+text-align:justify;
+margin-right:10px;
+}
+
+
+
+/*p:first-letter{
+font-size:150%; 
+}*/
+
+
+
+/*** END TABLA ***/
+
+
+
+/*** GENERALES ***/
+/*
+.tri_sc{
+font-size:14px;
+line-height:16px;
+padding-left:5px;
+font-weight:bold;
+color:#333333;
+}
+
+.boNa{
+margin:2% 0% 2% 2%;
+width:22%;
+}
+/*** END GENERALES ***/
+
+
+/*.celTit{padding-right:5px; font-size:75%;}
+.celDer{padding-left:5px; font-size:100%;}
+/*
+#opcion{
+text-align:left;
+}
+.op{
+text-align:left;
+font-weight:bold;
+color:#00407F;
+vertical-align:middle;
+padding-left:1%;
+font-size:75%;
+}
+*/
+/**** IMAGENES ****/
+/*
+.calendario{
+border:2px solid #A4CDEF;
+background-color:#A4CDEF;
+vertical-align:middle;
+}
+*/
+/**** FORMULARIO ****/
+/*
+input{width:85%;}
+.txt_mitad{
+margin:0px 0px 0px 0px;
+width:41.5%;
+}
+
+.txt_corto{width:30%}
+
+select{width:86%;}
+
+textarea{width:85%;}
+
+.boton{
+font-size:11px;
+width:17%;
+padding:1px;
+margin:5px;
+color:#235A8F;
+}
+.bot{
+font-size:11px;
+width:20%;
+padding:1px;
+margin:1px 2px 1px 2px;
+color:#235A8F;
+}
+
+.bot2{
+font-size:11px;
+padding:1px;
+margin:5px;
+color:#235A8F;
+}
+*/
+
+/*** CAPAS ****/
+/*
+.capa{
+width:92%;
+padding-top:1%;
+padding-right:4%;
+padding-bottom:1%;
+padding-left:4%;
+display:block;
+}
+
+#esFallo{
+overflow:auto;
+}
+*/
+/*** HTML TAGS ****/
+/*
+.botoneraSup{
+text-align:center;
+border-bottom:1px solid #6699CC;
+padding:0;
+margin-bottom:2px;
+}
+
+.voces{
+font-weight:bold;
+text-align:justify;
+font-size:105%;
+}
+
+.eti{
+font-weight:bold;
+font-size:80%;
+color:#00407F;
+}
+
+#link{
+text-align:right;
+font-weight:bold;
+font-size:90%;
+}
+
+.expte, .dato{
+font-weight:bold;
+font-size:95%;
+}
+
+.dato{color:#53595F;}
+.expte{color:#00407F;}
+
+*/
+/**** MENU ****/
+/*
+.buttons a{
+color: #000000;
+background-color: #ACC8E3;
+padding-top:0;
+padding-right:2px;
+padding-bottom:2px;
+padding-left: 10px;
+display: block;
+border-left: 10px solid #66FFCC;
+font: 12px Arial, sans-serif;
+font-weight: bold;
+text-decoration: none;
+text-align: left;
+margin-top: 1px;
+}
+
+.buttons a:hover{
+border-left: 10px solid #FFFF00;
+text-decoration: none;
+color: #000000;
+}

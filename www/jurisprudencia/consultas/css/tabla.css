@@ -1,0 +1,191 @@
+@charset "utf-8";
+/* CSS Document */
+@media all
+{
+	.tabla{
+		width:100%;
+	}
+	
+	.fila{
+	width:100%;
+	font-size:95%;
+	}
+	
+	
+	.leyenda, .col1, .col2, .col3, #filafecha, #sFilafecha{
+	/*float:left;*/
+	margin:0;
+	padding:0;
+	margin-top:0.5%;
+	}
+	
+	.leyenda{
+	width:15%;
+	padding-right:1%;
+	text-align:left;
+	font-size:95%;
+	color:#666666;
+	}
+	
+	.col1, #filafecha, #sFilafecha{
+	width:70%;
+	}
+	
+	.col1 input, .col1 textarea, .col1 select{
+	width:99%;
+	font-family:Arial, Helvetica, sans-serif; 
+    border: 1px solid #ddd;
+	font-size:100%;
+	font-weight:normal;
+	padding:0.5% 0 0.5% 0;
+	}
+	
+	 
+	.col1 input:focus,
+	.col1 select:focus,
+	.col1 textarea:focus,
+	.col1 input:hover,
+	.col1 select:hover,
+	.col1 textarea:hover,
+	.col1 input:active,
+	.col1 select:active,
+	.col1 textarea:active {
+	  border: 1px #a66 solid;
+	  background: #fff;
+	}
+	
+	#sTe.col1{
+		overflow:auto;
+		font-size:85%;
+		max-height:15em;
+		border-bottom:1px solid #CCC;
+		border-left:1px solid #CCC;;
+		border-top:1px solid #CCC;
+		border-right:0;
+/		padding:0 1% 0 2%;
+	}
+	
+	#elTe{
+		max-height:8em; 
+		overflow:auto;
+		
+	}
+	
+	.col2{
+	width:5%;
+	}
+	
+	.col2 input{
+		padding:0;
+		margin:0;
+		color:#C00;
+		font-weight:bold;
+	}
+	
+	#filafecha input, #filafecha select, #filaubica select, #sFilafecha input, #sFilafecha select, #sFilaubica select{
+		margin:0;
+	width:46.1%;
+	font-family:Arial, Helvetica, sans-serif; 
+    border: 1px solid #ddd;
+	font-size:100%;
+	font-weight:normal;
+	padding:0.5% 0 0.5% 0;
+	}
+	
+	#filafecha input:focus,
+	#filafecha select:focus,
+	#filaubica select:focus,
+	#sFilafecha input:focus,
+	#sFilafecha select:focus,
+	#sFilaubica select:focus,
+	#filafecha input:hover,
+	#filafecha select:hover,
+	#filaubica select:hover,
+	#sFilafecha input:hover,
+	#sFilafecha select:hover,
+	#sFilaubica select:hover,
+	#filafecha input:active,
+	#filafecha select:active,
+	#filaubica select:active,
+	#sFilafecha input:active,
+	#sFilafecha select:active,
+	#sFilaubica select:active {
+	  border: 1px #a66 solid;
+	  background: #fff;
+	}
+	
+	#filafecha .imag, #sFilafecha .imag{
+	padding:0;
+	margin:0;
+	background-image:url(../images/calendar.gif);
+	background-repeat:no-repeat;
+	height:5%;
+	width:5%;
+	background-position:center;
+	}
+	
+	#filaubica label, #filaNorma label{
+	font-size:80%;
+	}
+	
+	#filaubica input, #filaNorma input{
+	width:19.2%;
+	}
+	
+	#esNormativa{
+	width:46.1%;
+	float:left;
+	}
+	
+	.botonera{
+	/*clear:both;*/
+	margin:0;
+	padding:0;
+	width:100%;
+	text-align:center;
+	margin-top:0.5%;
+	}
+	
+	.botonera input{
+	font-family:Arial, Helvetica, sans-serif;
+	width:24%;
+	margin-top:2%;
+	border-top: 1px #ddd solid;
+    border-left: 1px #ddd solid;
+    border-right: 1px #444 solid;
+    border-bottom: 1px #444 solid;
+    color: #000;
+	font-size:95%;
+	}
+	
+	#botNavega{
+		float:left;
+		width:65%;
+	}
+	
+	.boton_nav{
+		padding:0.5% 0 0.5% 0; width:24%; color:#330; background: #454545 url(../images/button_gray.png) top left repeat-x; font-size:100%;
+	}
+	
+	#linkVolver{
+		float:right;
+		width:30%;
+		text-align:right; 
+		margin-right:1%;
+	}
+	
+	.nvaConsulta {padding:0.5% 0 0.5% 0; width:90%; color:#330; background:#5e5607 url(../images/button_yellow.png) top left repeat-x; display:inline; font-size:106%;  }
+	 
+	
+	#esCantidad{
+	clear:both;
+	font-weight:bold;
+	text-align:left;
+	padding:2% 0 1% 0;
+	}
+	
+	#tes{
+		text-transform:uppercase;
+	}
+	
+}

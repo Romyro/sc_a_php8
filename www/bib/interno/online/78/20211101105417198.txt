@@ -1,0 +1,92 @@
+TÍTULO:
+CONCURSO, SOBREENDEUDAMIENTO Y PANDEMIA
+AUTOR/ES:
+Truffat, Daniel E.
+PUBLICACIÓN:
+Temas de Derecho Comercial Empresarial y del Consumidor
+TOMO/BOLETÍN:
+-
+PÁGINA:
+-
+MES:
+Noviembre
+AÑO:
+2021
+ 
+E. DANIEL TRUFFAT(1)
+CONCURSO, SOBREENDEUDAMIENTO Y PANDEMIA(2)
+“...Yo, que estudié las leyes y los cánones,
+yo, Francisco Narciso de Laprida,
+cuya voz declaró la independencia
+de estas crueles provincias, derrotado,
+de sangre y de sudor manchado el rostro,
+sin esperanza ni temor, perdido,
+huyo hacia el sur por arrabales últimos.
+...Yo que anhelé ser otro, ser un hombre
+de sentencias, de libros, de dictámenes
+a cielo abierto yaceré entre ciénaga;
+pero me endiosa el pecho inexplicable
+un júbilo secreto. Al fin me encuentro
+con mi destino sudamericano”...(3)
+ 
+En 2004 tuve el honor de conversar con el juez de bancarrotas de Hartford (Connecticut) sobre el trámite que asignaba pretorianamente su Tribunal a los concursos de los pequeños deudores. El magistrado me señaló que delegaba la determinación de activos y pasivos y la formulación de un plan en un delegado del Juzgado, que lo hacía discutir por los acreedores en audiencia y que, en función de la información obtenida, o lo homologaba o seguía sin más con la liquidación. Es decir, todo el trámite le insumía una audiencia y un par de resoluciones.
+Al calor de tal idea, al volver a la Argentina, discutí el tema con mis habituales coequipers en estas cuestiones -los Dres. Marcelo Barreiro y Javier Lorente- y proyectamos un texto de ley de pequeñísimo concurso.(4)
+Como hay ciertas ideas que se manifiestan en simultáneo entre personas que no han hablado entre sí, pero que respiran “el aire de los tiempos”, en simultáneo, el maestro Héctor Alegría publicó un trabajo llamando la atención sobre el tópico del pequeño concurso.
+Había sensibilidad y predisposición para que el tratamiento de la cuestión brotara y se popularizara.
+Han transcurrido diecisiete años. Mucha agua ha corrido bajo el puente. 
+El tema empezó el día que se rompió el corset del concurso-gracia estatal (para los deudores registrados y con contabilidad regular), porque solo saltando esa valla se empieza a caminar la senda para pensar en trámites más sencillos e informales.
+La legislación concursal, al menos en su faz preventiva y hasta la ley de facto 22917, parecería reservada para la sociedad regularmente inscripta, para el comerciante individual registrado, y ello en tanto y en cuento llevaran una contabilidad regular. Para los demás solo quedaba la quiebra y la potencial e improbable resurrección del concurso resolutorio. Para los deudores no comerciantes restaban procesos civiles liquidativos.
+En tal escenario, no dejaba de llamar la atención los lucidísimos dispositivos de la ley 11719 que traía una “pequeña quiebra” para deudores de menos de $ 5.000 (Dios sabrá de qué moneda) donde regía una sanísima indefinición y dónde, ante la falta de registraciones adecuadas, solo restaba creer en la palabra del deudor y poner a su disposición un sistema abreviado de concordato judicial(5). O un trámite liquidativo.
+Ahora se entiende el énfasis con el que Favier Dubois (pater) defendía el potencial regreso del instituto, que mirado desde aquí sorprende por su lucidez.(6)
+El artilugio, sin embargo, fue olvidado por una obra magnífica como fue la ley de facto 19551, claramente enrolada en la idea de que era menester un solo y único diseño de proceso para todos los deudores que lo merecían (grandes, medianos o pequeños). Como alguna vez dijimos, este criterio nos parecería un timbre de honor de la legislación argentina. O eso era lo que nos enseñaban en la Facultad y lo que creíamos. Y estábamos equivocados (era un baldón, no un blasón).
+Durante la gestación de la que luego sería ley 24522 el H. Congreso aditó la figura del pequeño concurso. Como dijera con malicia Maffía, un trámite de pequeño concurso sin pequeño concurso. La idea fue muy celebrada por la mejor doctrina -empezando por Alegría-, pero la efectivización fue muy pobre. Casi otro nombre para un proceso sustantivamente análogo al principal: ausencia de certificaciones en el estado detallado y valorado del activo y de los legajos, eventual prescindencia del comité de acreedores, imposibilidad de ocurrir al salvataje y el control a cargo del síndico (hasta con previsión de honorarios). Nada en verdad, salvo preguntas para examen. Sistema previsto quienes debieran menos de $ 100.000 o tuvieran menos de 20 acreedores o menos de 20 dependientes. Actualmente parecido pero cambiando los $ 100.000 (hoy U$S 1.000 a tipo de cambio oficial) por 300 salarios mínimos (hoy más o menos U$S 75.000 a tipo de cambio oficial)
+El anteproyecto de 1997, recogido en el proyecto Branda en su mayoría, intentó minimizar el trámite más aun prescindiendo del informe general.
+Pero la verdad siguió siendo siempre una estructura concursal abreviada. En el texto legal de 1995 se perdió una magnífica sugerencia del proyecto de 1993 que preveía unos 60 días para llegar a la junta con los que habían pedido verificación y que concedía 30 días más para hacerlo tardíamente. Definía el pasivo en 90 días (un due diligence soñado)
+El tema del pequeño concurso giraba en derredor de los pequeños comerciantes no informados y de las pequeñas entidades civiles(7), además de las personas humanas pero sin otra identificación. Así lo propusimos en 2004 con Lorente y Barreiro en el proyecto ya citado que, inspirándose en la práctica americana, trataba de reducir el trámite a dos audiencias -una para determinar a los acreedores y otra para ponderar la propuesta-, que transformaba al síndico en un conciliador que, además de pesquisar qué tenía como bienes el deudor, lo ayudaba a formular (o formulaba) la propuesta. Este enfoque era reflejo de alguna idea que subyacía, porque fue prontamente aceptado y mixturado con la naciente inquietud en el concurso del “consumidor sobreendeudado”.
+Un escalón adicional en el drama de la imposibilidad de pago: el sobreendeudamiento del consumidor. Caso entroncado con hipótesis que Anchával analizó con una lucidez envidiable: el mito del doble ingreso, la falta de previsión frente a eventos de salud o de ruptura del vínculo de pareja, popularización insensata del crédito personal -con ventas cuya única meta real es la “comercialización de la financiación” y no el pago del activo adquirido, cuyo valor se recupera en pocas cuotas, sabiendo que difícilmente se paguen muchas más, pero que resultarán pura ganancia-, difusión casi lavadora de cerebro sobre el consumo y planteo existencial hipnótico de que el “ser” ha sido sustituido por el “tener”(8), abuso de la tarjeta de crédito, etc.
+Esto con algunas patologías muy argentinas como el tema de los códigos de descuento de los policías santafesinos o los docentes mendocinos, Provincias donde han prosperado fallos que niegan el derecho a pedir la propia quiebra a quien no puede cumplir o donde, violando las competencias delegadas al Estado federal, se ha legislado una especie de APE ad-hoc para los consumidores.
+En el mundo consumeril se proponen instituciones en general administrativas, y se hace mucho y muy justificado hincapié en la educación para el consumo. Pero el problema subsiste.
+Parece haber consenso, sin embargo, que en el caso del consumidor sobreendeudado los parámetros han de flexibilizarse y debe empoderarse al juez al punto de que pueda reformular el modo de pago y hasta extinguir total o parcialmente la deuda concurrente.
+En 2015 se formuló un muy interesante proyecto que, sin embargo, y aunque recurre al conciliador y a la posibilidad de que el juez pueda liberar al debitor del pasivo, línea seguida por los proyectos de El Arca(9), lo cierto es que, en su formulación y presentación, este texto (como todos los que lo precedieron) sigue creyendo en “pequeños trámites concursales”. En artículos 11 en miniatura, en autos de apertura, en conformidades con firma certificada.
+Aunque superior a todos los otros, el proyecto de concurso para el consumidor sobreendeudado de la Sala de Máquinas(10) de El Arca, también se queda en un pequeño y breve trámite concursal (aunque, cabe resaltar, con fuerte despapelización y dando trascendencia a la palabra de deudor y sujetando el trámite todo y sus decisiones a que lo declarado sea veraz). 
+Y esto, es justo señalar, puede entenderse y admitirse como trámite para pequeños comercios, para entidades civiles y hasta para profesionales con severos problemas de solvencia.
+Pero si ya sonaba lejano antes de la pandemia, para parte del universo de pobres, que -además- hubieran caído en el sobreconsumo, hoy parece de sci-fi.
+El panorama pospandemia se parece al que deja una inundación dantesca o un huracán o un terremoto. Retiradas las agua, idos los vientos, cesados los remezones, lo que queda es pavoroso. Difícil de definir y describir. Como un campo de batalla pletórico de cadáveres de uno y otro lado, en el momento en que se disipa la bruma...
+Con un 40% de pobres, que el 56% de los menores de 14 años lo sean, que vengamos de año y medio con escuelas digitales que sirvieron (si lo hicieron) a los niños de clase media o alta, con decenas de miles de negocios pequeños que cerraron y cuyos dueños “se fueron”, con una pérdida enorme de trabajos (formales, pese a la prohibición de despido, y mayormente informales) permite pensar que aquello que analizamos merece una respuesta doble.
+Lo que pensamos y escribimos sirve para cierto grupo de pequeños concursos. Los descriptos más arriba -comercios reducidos, clubes de barrio, profesionales “en la lona”- y que tienen algún grado de formalidad y registración. Pero es obvio del relato anterior que hay un subuniverso a los que aquello que venimos pensando no le calza. Se dice con dos palabras, sencillas y dolorosas: “los pobres”.
+Vaya una semblanza, en parte intuitiva y en parte producto de la opinión de líderes sociales, sobre cómo es ese mundo.(11)
+En los barrios pobres hay consumo -en los términos del art. 1092, CCyCo.- pero se comercia desde la informalidad. Mayoritariamente se paga cash y no se da factura o ticket.
+En esa relación, casi sin crédito ni cuotas para lo más elemental, la inflación se percibe con otra intensidad (pega en la comida y en los remedios).
+Hay cierto crédito pero usualmente es un crédito canalla de imposible repago.
+En general, está dañada la percepción de inclusión. La sensibilidad y reacción frente a la discriminación de grupos relevantes (y a veces mayoritarios) no se toma como una actividad que alegra el alma, sino con cierta indiferencia en el mejor de los casos. Y en el peor como una muestra de que el interés público no está puesto en la situación de pobre de cada uno. Cuando la sensibilidad de las clases más afortunadas está marcada frente a grupos minoritarios se puede percibir como una inquietud burguesa (de esas que los que se lo permiten es porque tienen el estómago lleno). Son “causas ajenas”. Peor: distractivas.
+Los planes sociales y beneficios complementarios no llegan a todos los pobres. Con certeza solo lo hacen respecto de los sectores más politizados.
+Existe mucha percepción de que para los que mandan “los problemas de los otros -incluidas minorías que merecen tutela- son siempre más importantes que los propios de los pobres”.
+La falta de trabajo y de escuela, laceran. 
+La brecha entre la educación de sectores pobres y la demanda laboral en función de conocimientos se ha agrandado.
+El ingreso del trabajo, muchas veces, desluce -hasta la desincentivación- por los costos asociados (el traslado -y los riegos de este-, la comida fuera del hogar, el cuidado de los niños, etc.).
+Los trabajos que sí se consiguen son inestables, breves, mal pagados, informales, etc. Y se gestan sectores que nunca han trabajado ni visto trabajar a sus progenitores.
+La tasa de criminalidad asciende. Y la tentación de servir al delito es muy intensa. Muchas veces en pequeñas raterías que van tapizando el camino de ingreso a ese mundo.
+En caso de sobreendeudamiento, ¿es imaginable un trámite como el descripto más arriba?, ¿un pequeño artículo 11? Obvio que no.
+Si se debe a entes crediticios (por poco formales que resulten) el ser un deudor contumaz podría sellar cualquier chance de recibir en algún momento préstamos imprescindibles. Si se debe a particulares, el tema podría concluir en un bloqueo de todo consumo legal. Lo que equivale a arrojar al situado en tal estatus, en las manos del delito...
+Amigos que han leído los borradores me dicen que apuesto a un sobreconsumo imposible, en gente tan humilde que no tiene chance de crédito alguno. Que esto que aquí digo parece dirigido básicamente a los antiguos sectores de clase media hoy empobrecidos, o a sectores que aún en su necesidad siguen teniendo alguna posibilidad de crédito -aunque sea infame o usurario-.
+Concedo que, en líneas generales, es así y que el régimen ultrasimplificado que propugno, una versión más que abreviada y privada de formalidades del proyecto de El Arca, en principio, aparece destinado a los sujetos recién señalados.
+Pero no resigno la posibilidad de que, aún entre sectores más carenciados, sea menester el obrar estatal para poner en orden “las cuentas”.
+A veces, el tema se solventa con la intermediación y arbitraje de líderes sociales positivos: el cura villero, el pastor, algún dirigente social. Pero muchas veces, si el Estado no lo provee, la solución no vendrá nunca y el problema quedará agazapado o, lo que es peor, quienes intermediarán y decidirán serán el puntero político o el “transa” de alguna gavilla local.
+Mucha gente que ha perdido su patrimonio y bienestar y otros que nunca tuvieron mucho de ninguno de ambos, pero incluso aquellos que primero atenderán el hambre urgente, pero a renglón seguido se preocuparán por su autoestima, necesitarán ayuda frente al agravamiento de su situación durante la pandemia. Y algo que hacer para “regularizarse” ante el tendal de deudas que estas dejaron. Se asumirán pobres, pero no por eso liberados de cumplir con su palabra.
+Obvio que más allá de la imposibilidad de cumplimiento o la pluralidad de acreedores el tema tendrá magros puntos de contacto con la concursalidad propiamente dicha. Será una zona gris donde se mezclen el derecho falencial, el consumeril y reglas de justicia distributiva. Un cóctel que exigirá prudencia y sabiduría.
+Aquí y por algún tiempo, hay que hacer de tripas corazón con nuestro gusto por los papelitos y los esquemas. Se impone un régimen fundamentalmente verbal y con audiencias. Con dos vistas de causa y un juez que en ellas solucione el tópico. Incluso extinguiendo el pasivo. Algo quizá desprolijo. Quizá algo carente de encanto. Pero que parece mucho más eficiente que expedientes bien intencionados.
+ 
+Notas:
+(1) Abogado (UBA, 1984). Doctor en Derecho y Ciencias Sociales (Universidad de Córdoba, 2006). Profesor honorario Universidad San Pablo, Tucumán (2014)
+(2) Bajo el título “Consumidor sobreendeudado y pandemia” el Instituto de Derecho Comercial del Colegio de Abogados de San Isidro organizó el 6/10/2021 una conferencia que tuve el honor de dar. Este texto es una versión escrita -con mínimas diferencias respecto de aquello que sostuve en tal ocasión-
+(3) Borges, Jorge L.: “Poema Conjetural”, en “El otro, el mismo” (1964). Una de las diferencias entre la exposición en sí y esta versión escrita radica en el poema elegido. En la exposición verbal volví a leer los conmovedores versos finales de “El Golem”. Pero ya lo hice varias veces. El texto del “Poema Conjetural” nos muestra nuestra naturaleza bifronte. La lucha entre nuestra vocación de ser mujeres y hombres de Derecho y la cercanía -dada la lastimosa situación socioeconómica de la Patria- de todos sus habitantes, más o menos afortunados, del “íntimo cuchillo en la garganta”
+(4) Llegó a tener estado parlamentario porque lo hizo suyo la entonces diputada Vilma Ibarra (acompañada por otros legisladores de su partido)
+(5) Había que pasar por el lago de lava ardiente de la quiebra, pero se llegaba a la posibilidad de una solución concordataria
+(6) No he dejado de recordar, una y otra vez y en cada ocasión en que cuadró, ese planteo de Don Eduardo que, es obvio, tenía la correcta concepción del camino a seguir
+(7) Alguna vez dije: de las “Lunas de Avellaneda”
+(8) Heidegger llorará en la sombra frente al acierto de su enfoque
+(9) Es un grupo de juristas o contadores especializados en derecho concursal que debate en vía digital temas atinentes al derecho mercantil y muy en particular referidos al problema de la insolvencia. Tiene una comisión de redacción que operaba bajo el nombre de fantasía de “La Sala de Máquinas”. Todos los roles y órganos en El Arca rememoran figuradamente cargos marinos o de Starfleet (porque además de amantes del derecho pululan muchos fanáticos de Star Trek entre sus miembros)
+(10) Integrado por: Rafael Mallo, Lidia Vaiser, Ariel G. Dasso, Fabiana Pérez, Germán Mozzi, Javier Lorente y Sergio Ruiz
+(11) Me impactó mucho un polémico pero muy lúcido trabajo de Mayra Arena en Infobae del 16/9/2021
+
+ 

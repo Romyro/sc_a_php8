@@ -1,0 +1,53 @@
+@charset "iso-8859-1";
+
+/*******************************************************************************
+*  fonts.css : 2004-06-28 : Ruthsarian Layouts
+* ------------------------------------------------------------------------------
+*  handles the font type (family), sizes, line-height, alignment, and any other
+*  properties relating to fonts - with the exception of color.
+*
+*  Perhaps font color declarations should be in this file as well. 
+*  However, certain CSS validators (hello w3!) will complain if colors
+*  and background colors are not declared in the same selector or
+*  at least within the same stylesheet. So font colors, including links,
+*  are defined in colors.css.
+*******************************************************************************/
+
+body{font-family:Arial, Helvetica, sans-serif; font-size: 100%; /* 16px */ }
+
+#pageWrapper{font-size:80%; }
+
+#footer{text-align: center;}
+
+h1{font-size: 210%;}
+h2{font-size: 180%;}
+h3{font-size: 140%;}
+h4{font-size: 126%;}
+h5{font-size: 110%;}
+h6{font-size: 100%;}
+
+/*
+
+Pixels 	EMs 		Percent Points
+6px 	0.375em 	37.5% 	5pt
+7px 	0.438em 	43.8% 	5pt
+8px 	0.5em 		50% 	6pt
+9px 	0.563em 	56.3% 	7pt
+10px 	0.625em 	62.5% 	8pt
+11px 	0.688em 	68.8% 	8pt
+12px 	0.75em 		75% 	9pt
+13px 	0.813em 	81.3% 	10pt
+14px 	0.875em 	87.5% 	11pt
+15px 	0.938em 	93.8% 	11pt
+16px 	1em 		100% 	12pt
+17px 	1.063em 	106.3% 	13pt
+18px 	1.125em 	112.5% 	14pt
+19px 	1.188em 	118.8% 	14pt
+20px 	1.25em 		125% 	15pt
+21px 	1.313em 	131.3% 	16pt
+22px 	1.375em 	137.5% 	17pt
+23px 	1.438em 	143.8% 	17pt
+24px 	1.5em 		150% 	18pt
+*/
+
+/******************************************************************************/

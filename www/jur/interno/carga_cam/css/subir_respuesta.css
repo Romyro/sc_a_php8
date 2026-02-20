@@ -1,0 +1,3 @@
+#esRespuesta .encabezado {font-weight:bold; }
+#esRespuesta .row { border-bottom:1px solid #999; }
+#esRespuesta .row > div { padding:10px 1px; }

@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_fecha" value="name:id;datatype:int,name:fallo;datatype:string,name:relacionados;datatype:string,name:fecha;datatype:date,name:expediente;datatype:string,name:actor;datatype:string,name:demandado;datatype:string,name:objeto;datatype:string,name:magistrados;datatype:string,name:disidentes;datatype:string,name:referencias;datatype:string,name:publicacion;datatype:string,name:instancia;datatype:string,name:sala;datatype:string,name:circunscripcion;datatype:string,name:tipo;datatype:string,name:libro;datatype:string,name:fojas;datatype:string,name:alta;datatype:datetime,name:f_completo;datatype:blob" />
+</info>

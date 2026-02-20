@@ -1,0 +1,137 @@
+/*@font-face {
+font-family: Minion; 
+src: url("../minion/Minion Web.eot");
+src: url("../minion/Minion Web.svg");
+src: url("../minion/Minion Web.ttf");
+src: url("../minion/Minion Web.woff");
+src: url("../minion/Minion Web.woff2");
+src: url("../minion/Minion Web.otf");
+font-weight: normal;
+font-style: normal;
+}
+*/
+*{box-sizing:border-box; margin:0; padding:0; font-family:Constantia; }
+
+body{width:99%; margin:0px auto; }
+
+/* Header/logo Title */
+/*.header{ background-color:#FFFFFF; background-image:url("../images/logo.gif"); background-repeat:no-repeat; padding:60px; }*/
+.header{background-color:#FFFFFF; background-image:url(../images/escudo.gif); background-repeat:no-repeat; padding:40px 0px 60px 150px; }
+
+
+
+.header span.ti1{display:block; color:#000000; font-family:Constantia; font-size:35px; font-weight:bold; }
+.header span.ti2{display:block; color:grey; font-family:Constantia; font-size:29px; }
+.header span.ti3{display:block; color:#1B60AD;  font-family:Constantia; font-size:23px; border-top:2px solid #1B60AD; padding-top:5px;}
+
+/*  padding: 60px;
+  text-align: center;
+  background: #1abc9c;
+  color: white;
+}*/
+
+/* Style the top navigation bar */
+.navbar {
+  display: flex;
+  background-color: #1B60AD;
+}
+
+/* Style the navigation bar links */
+.navbar a {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+  font-family:Constantia;
+}
+
+/* Change color on hover */
+.navbar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Column container */
+#esPrincipal{  
+  display: flex;
+  flex-wrap:wrap;
+}
+
+/* Create two unequal columns that sits next to each other */
+/* Sidebar/left column */
+.side {
+  flex:20%;
+  background-color: #f1f1f1;
+  padding: 5px;
+}
+
+/* Main column */
+.main {
+  flex:80%;
+  background-color: white;
+  padding: 20px;
+}
+
+/* Fake image, just for this example */
+.fakeimg {
+  background-color: #aaa;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  background: #ddd;
+}
+.row{width:100%; overflow:hidden; text-align:left; padding:0; margin:0;}
+
+/* Formulario */
+input[type=text], select, textarea{width:100%; padding:9px; border:1px solid #ccc; border-radius:4px; resize:vertical; }
+
+label{padding:12px 12px 12px 0; display:inline-block; }
+
+input[type=button]{background-color:#4CAF50; color:white; padding:12px 40px; border:none; border-radius:4px;cursor:pointer;  }
+
+input[type=button]:hover{background-color:#45a049; }
+
+input[type=image]{padding:5px; width:33px; height:33px; border:1px solid #ccc; border-radius:4px; resize:vertical; cursor:pointer; margin:0 0 0 7px; }
+input[type=image]:hover{background-color:#FFFFFF; width:34px; height:34px; }
+
+.container{border-radius:5px; background-color:#f2f2f2; padding:20px; width:98%; margin:auto; }
+
+.c05, .c10, .c15, .c20, .c25, .c40, .c75, .c80, .c100{float:left; margin-top:6px; }
+
+.c05{width:5%; }
+.c10{width:10%; }
+.c15{width:15%; }
+.c20{width:20%; }
+.c25{width:25%; }
+.c40{width:40%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c100{width:100%; }
+
+
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+
+
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+  .row, .navbar {   
+    flex-direction: column;
+  }
+}

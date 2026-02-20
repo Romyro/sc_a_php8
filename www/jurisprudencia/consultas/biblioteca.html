@@ -1,0 +1,294 @@
+
+
+<html>
+
+
+
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+
+<meta name="ProgId" content="FrontPage.Editor.Document">
+
+<title></title>
+
+<script language="javascript">
+
+function je(lin) {
+
+if (lin=='1') {ff.mensaje.value='       Ingrese palagras unidas por  * . Ej.: HONORARIOS * ABOGADOS.-'};
+
+if (lin=='2') {ff.mensaje.value='Datos del autor: Palabras unidas por *.- ==>TARABORRELLI * JOSE'};
+
+if (lin=='3') {ff.mensaje.value='                   Se puede acotar la búsqueda ingresando un año.-'};
+
+if (lin=='4') {ff.mensaje.value='Borra el contenido del TITULO / TEMA DE LA OBRA'};
+
+if (lin=='5') {ff.mensaje.value='Borra el contenido del AUTOR DE LA OBRA'};
+
+if (lin=='6') {ff.mensaje.value='Borra el contenido de FECHA'};
+
+if (lin=='7') {ff.mensaje.value='Inicia la Búsqueda en la base de Doctrina'};
+
+if (lin=='8') {ff.mensaje.value='Borra el contenido de toda la ficha'};
+
+
+
+
+
+
+
+
+
+}
+
+</script>
+
+<script language="javascript">
+
+function chek(l) {
+
+if (l=='4')  {ff.tag110.value=''};
+
+if (l=='5')  {ff.tag111.value=''};
+
+if (l=='6')  {ff.tag112.value=''};
+
+
+
+}
+
+</script>
+
+
+
+<script language="javascript">
+
+function buscar() {
+
+var bus='';
+
+ff.tag113.value='';
+
+if (ff.tag110.value!='') {bus=ff.tag110.value;
+
+	if (ff.tag111.value!='') {bus=bus + '*' + ff.tag111.value};
+
+	if (ff.tag112.value!='') {bus=bus + '*' + 'A' + ff.tag112.value}} else
+
+		{ if (ff.tag111.value!='') {bus=ff.tag111.value;
+
+			if (ff.tag112.value!='') {bu=bus + '*' + 'A' + ff.tag112.value}}}
+
+if (bus=='') {alert ('Debe ingresar datos en TITULO/MATERIA y/O AUTOR para poder realizar una BUSQUEDA. Todavía no se ha habilitado el sistema TELEPATICO')};
+
+		
+
+if (bus!='') {ff.tag113.value=bus;document.ff.submit()};
+
+}
+
+</script>
+
+
+
+
+
+</head>
+
+
+
+<body bgcolor="#FFFFFF">
+
+<table width="98%" border="1" bgcolor="#F5F5F5" height="59" align="center">
+
+  <tr> 
+
+    <td width="41%"> 
+
+      <div align="center"><img src="/imagenes/titu_mediano.gif" width="320" height="46"></div>
+
+    </td>
+
+    <td width="24%"> 
+
+      <div align="center"><img src="/imagenes/escu_mediano.gif" width="200" height="68"></div>
+
+    </td>
+
+    <td width="35%"> 
+
+      <div align="center"> <b><font size="4" color="#330066" face="Arial, Helvetica, sans-serif">Doctrina 
+
+        de la Biblioteca</font></b><font size="4" color="#330066" face="Arial, Helvetica, sans-serif"><b> 
+
+        Martin Zapata</b></font></div>
+
+    </td>
+
+  </tr>
+
+</table>
+
+<div align="center"></div>
+
+<p>&nbsp;</p><form method="POST" action="/juris/wwwi32.exe/[in=biblioteca1.in]" name="ff">
+
+  <div align="center">
+
+    <table border="0" cellpadding="2" cellspacing="0" width="78%">
+
+      <center>
+
+        <tr bgcolor="#999966"> 
+
+          <td width="100%" colspan="2"> 
+
+            <p align="center"><b><font face="Verdana" color="#FFFFFF">CONSULTAS 
+
+              A LA BASE DE DATOS</font></b>
+
+          </td>
+
+        </tr>
+
+      </center>
+
+      <tr bgcolor="#CCCC99"> 
+
+        <td width="77%" align="center" valign="middle"> 
+
+          <p align="center"><b><font face="Verdana" size="2">Ingrese Título de la obra o palabras del Tema</font></b></td>
+
+          <center>
+
+          <td width="23%">&nbsp;</td>
+
+          </center></tr>
+
+          
+
+      <tr bgcolor="#CCCC99"> 
+
+        <td width="77%" align="center" valign="middle"> 
+
+          <input type="text" name="tag110" onmouseover="je(1)" size="50" style="border-style: ridge" tabindex="1">&nbsp;&nbsp;
+
+              
+
+          <input type="button" value=" Borrar " name="B3" onclick="chek(4)" onmouseover="je(4)" style="background-image: url('../images/80-60-20.gif'); background-repeat: no-repeat; background-position: center 50%">
+
+        </td>
+
+            
+
+        <td width="23%" rowspan="2" valign="middle" align="center"> 
+
+          <p align="center">
+
+              <input type="BUTTON" onmouseover="je(7)" value="Enviar" name="B1" onclick="buscar()" tabindex="4"></td>
+
+            </tr>
+
+          
+
+          
+
+      <tr bgcolor="#CCCC99"> 
+
+        <td width="77%" align="center" valign="middle"> 
+
+          <p align="center"><b><font face="Verdana" size="2">Si dipones datos
+
+          del Autor Ingréselo</font></b></td>
+
+            </tr>
+
+            <center>
+
+            
+
+        <tr bgcolor="#CCCC99"> 
+
+          <td width="77%" align="center" valign="middle"> 
+
+            <input type="text" name="tag111" onmouseover="je(2)" size="46" style="border-style: ridge" tabindex="2">&nbsp;
+
+                
+
+            <input type="button" value=" Borrar " name="B4" onclick="chek(5)" onmouseover="je(5)" style="background-image: url('../images/80-60-20.gif'); background-repeat: no-repeat; background-position: center 50%">
+
+          </td>
+
+              
+
+          <td width="23%" rowspan="2" valign="middle" align="center"> 
+
+            <input type="reset" onmouseover="je(8)" value="Restablecer" name="B2" tabindex="5"></td>
+
+            </tr>
+
+            
+
+        <tr bgcolor="#CCCC99"> 
+
+          <td width="77%" align="center" valign="middle"><b><font face="Verdana" size="2">Año&nbsp; 
+
+            </font></b> 
+
+            <input type="text" name="tag112" onmouseover="je(3)" size="8" style="border-style: ridge" tabindex="3">&nbsp;
+
+                
+
+            <input type="button" value=" Borrar " name="B5" onclick="chek(6)" onmouseover="je(6)" style="background-image: url('../images/80-60-20.gif'); background-repeat: no-repeat; background-position: center 50%">
+
+          </td>
+
+            </tr>
+
+            
+
+        <tr bgcolor="#CCCC99"> 
+
+          <td width="77%">&nbsp;</td>
+
+              
+
+          <td width="23%">&nbsp; </td>
+
+            </tr>
+
+            
+
+        <tr bgcolor="#CCCC99"> 
+
+          <td width="100%" colspan="2" align="center"> 
+
+            <input type="text" name="mensaje" onfocus="this.blur()" onclick="this.blur()" size="64" style="background-color: #000000; color: #FFFFFF; border-style: ridge"></td>
+
+            </tr>
+
+            </center></table>
+
+          
+
+        </div>
+
+        <p align="center">&nbsp;</p>
+
+        <input type="hidden" name="tag113" value="nada">
+
+      </form>
+
+      <p align="center"><map name="FPMap0">
+
+      <area href="home.html" shape="rect" coords="14, 0, 82, 23"></map><!--webbot bot="ImageMap" text=" (14,0) (82, 23) {Salir} {Times New Roman} 12 B #000000 CT 0  home.html" border="0" src="../images/dos_.GIF" u-originalsrc="../images/dos_.GIF" u-overlaysrc="_overlay/biblioteca.html_txt_dos_.gif" width="94" height="25" startspan --><!--webbot bot="ImageMap" endspan i-checksum="0" --></p>
+
+    </body>
+
+
+
+    </html>
+

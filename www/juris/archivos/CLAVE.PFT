@@ -1,0 +1,4 @@
+'Registro interno: ',mfn(5),/'Nombre Completo',c16': ',v10,/'Usuario',c16': ',v2
+0,/'Password',c16': ',v30,/C25if (v40='s') or (v40='S') or (a(v40)) then 'USUARI
+O <<- ACTIVO ->>',else 'USUARIO <<- NO ACTIVO ->>',FI,/IF P(V50) THEN 'Observaci
+ones',c16': ',v50,FI,/'-----------------------------------------',//

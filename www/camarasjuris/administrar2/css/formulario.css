@@ -1,0 +1,50 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+input[type=text], select, textarea {
+  width:100%;
+  padding:10px 12px;
+  border:1px solid #ccc;
+  border-radius:4px;
+  resize:vertical;
+}
+
+label, .eti {
+  padding:10px 12px 10px 0;
+  display:inline-block;
+}
+
+.eti{padding:10px 12px 0px 0; font-size:15px; }
+
+input[type=submit], input[type=button] {
+  background-color:#4CAF50;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  float:right;
+}
+
+input[type=button]{
+/*width:100%;*/
+}
+
+input[type=submit]:hover, input[type=button]:hover{
+  background-color:#45a049;
+}
+
+
+
+
+.container, .container2{
+  border-radius:5px;
+  background-color:#f4f4f4;
+  padding:20px 25px;
+  border:1px solid #f1f1f1;
+}
+
+.container2{background-color:#FFFFFF; border:1px solid #77add7; margin:10px 0; }
+
+

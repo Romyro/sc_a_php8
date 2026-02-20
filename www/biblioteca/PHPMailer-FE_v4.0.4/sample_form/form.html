@@ -1,0 +1,132 @@
+<html>
+<head>
+<title>Sample form from codeworxtech.com</title>
+<style>
+body, p, table, th, td, div {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+th {
+  background-color:#0080C0;
+  color:white;
+  font-weight:bold;
+  font-size:18px;
+  border: 1px solid #0080C0;
+}
+input.text, textarea {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 99%;
+}
+.text:focus, textarea:focus {
+  background-color: #FFFACC;
+  border: 1px solid #000000;
+}
+#mydiv {
+  position: absolute;
+  left: 50%;
+  margin-left: -250px;
+  width: 500px;
+  text-align: left;
+}
+td.colone {
+  text-align: right;
+  vertical-align: top;
+  padding-top:4px;
+#  border-top: 1px solid #0080C0;
+#  border-bottom: 1px solid #0080C0;
+#  border-left: 1px solid #0080C0;
+}
+td.coltwo {
+  color:red;
+  text-align: center;
+  vertical-align: top;
+  padding-top:6px;
+#  border-top: 1px solid #0080C0;
+#  border-bottom: 1px solid #0080C0;
+}
+td.colthree {
+#  border-top: 1px solid #0080C0;
+#  border-bottom: 1px solid #0080C0;
+#  border-right: 1px solid #0080C0;
+}
+table.border {
+  border: 1px solid #0080C0;
+  border-collapse: collapse;
+}
+</style>
+</head>
+<body>
+<div id="mydiv">
+<form method="POST" action="_lib/phpmailer-fe.php" enctype="multipart/form-data">
+<input type="hidden" value="form.html" name="referer">
+<table class="border" width="500" cellpadding="3" cellspacing="0">
+  <tr>
+    <th colspan="3">Codeworxtech.com Sample Form</th>
+  </tr>
+  <tr>
+    <td colspan="3"><div style="height:5px;"></div></td>
+  </tr>
+  <tr>
+    <td class="colone">First Name</td>
+    <td class="coltwo">*</td>
+    <td class="colthree"><input class="text" type="text" name="frmFirstname" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Last Name</td>
+    <td class="coltwo">*</td>
+    <td class="colthree"><input class="text" type="text" name="frmLastname" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Qty1</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input class="text" type="text" name="frmQty_1" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Unit Price1</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input class="text" type="text" name="frmUnitPrice_1" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Qty2</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input class="text" type="text" name="frmQty_2" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Unit Price2</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input class="text" type="text" name="frmUnitPrice_2" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Email</td>
+    <td class="coltwo">*</td>
+    <td class="colthree"><input class="text" type="text" name="email" size="20"></td>
+  </tr>
+  <tr>
+    <td class="colone">Message</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><textarea rows="2" name="comment" cols="20"></textarea></td>
+  </tr>
+  <tr>
+    <td class="colone">Upload 1</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input type="file" name="file1" size="50"><br /><small> only accept files with extensions: doc|xls|pdf|jpg|jpeg|png|gif|zip|rar|gz</small></td>
+  </tr>
+  <tr>
+    <td class="colone">Upload 2</td>
+    <td class="coltwo">&nbsp;</td>
+    <td class="colthree"><input type="file" name="file2" size="50"><br /><small> only accept files with extensions: doc|xls|pdf|jpg|jpeg|png|gif|zip|rar|gz</small></td>
+  </tr>
+  <tr>
+    <td class="colone" colspan="2">&nbsp;</td>
+    <td class="colthree"><input type="submit" value="Submit" name="B1"><input type="reset" value="Reset" name="B2"></td>
+  </tr>
+  <tr>
+    <td colspan="3"><div style="height:5px;"></div></td>
+  </tr>
+</table>
+</form>
+<span style="color:red;">*</span> = required<br />
+</div>
+</body>
+</html>

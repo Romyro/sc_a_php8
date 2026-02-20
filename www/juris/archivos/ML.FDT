@@ -1,0 +1,42 @@
+W:ML    
+F:ML    cfal  csum  
+S:ML    
+***
+NRO.REGISTRO                  LN                  100 12 0 0
+NRO.EXPEDIENTE                                    1 10 2 0
+ACTOR                                             2 200 0 0
+FECHA FALLO:                  DMF                 3 14 0 0
+MAG.OPINANTE:                                     4 100 0 0
+REF.NORMATIVAS:               TPNAFMDIO           7 200 0 1
+TIT./DESCRIP.:                                    8 500 0 1
+TEXTO:                                            9 1650 0 0
+INSTANCIA:                                        10 15 0 0
+CIRCUNSCRIPCION:                                  11 1 2 0
+SALA                                              12 3 0 0
+TIPO:                                             13 50 0 0
+REFERENCIAS:                                      14 100 0 0
+PUBLICACIONES:                                    15 500 0 1
+SUMARIOS RELACIONADOS                             103 100 0 0
+NRO.FALLO:                                        104 8 2 0
+SUMARIO NRO.                                      17 20 0 0
+DEMANDADO                                         18 100 0 0
+OBJETO                                            19 100 0 0
+MATERIA:                                          20 50 1 0
+Remitido al Centro Cooperante                     200 1 1 0
+Ficha impresa                                     201 1 1 0
+TIPO                                              202 3 0 0
+NUMERO                                            203 6 2 0
+ARTICULO                                          204 4 2 0
+BIS/T/C                                           205 3 2 0
+INC/AP                                            206 6 0 0
+DIA                                               207 2 2 0
+MES                                               208 2 2 0
+A¤O                                               209 4 2 0
+PROVINCIA                                         210 1 1 0
+MAGISTRADO 2                                      211 100 0 0
+MAGISTRADO 3                                      212 100 0 1
+MAGISTRADO DISIDENTE                              214 100 0 1
+Articulo hasta                                    215 4 2 0
+Bis/T/C                                           216 3 2 0
+Modificado                                        105 1 0 0
+Fichero manual p/ S.Corte                         101 100 0 0

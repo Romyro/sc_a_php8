@@ -1,0 +1,72 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin:0; padding:0; font-family: Arial, sans-serif; font-size:100%}
+
+body{
+margin:0;
+padding:0;
+background-color:#eee;
+}
+
+#cuerpo {
+text-align: left;
+margin: 0px auto;
+border:0;
+height:29.7cm;
+width:21cm;
+background-color:#FFF;
+}
+
+#contenedor{
+overflow:auto;
+height:100%;
+max-width:100%;
+}
+
+#t1{display:none;}
+
+#esMenu{display:none;}
+
+#esMenu a, #esMenu a:visited, #esMenu a:link {display:none;}
+
+#esMenu a:hover{
+display:none;
+}
+
+#esTribunal{
+text-transform:uppercase;
+text-align:right;
+padding-right:3%;
+margin:0;
+font-size:90%;
+}
+
+#esRespuesta{
+margin:0;
+padding:0;
+/*display:none;*/
+padding-right:2%;
+padding-left:2%;
+text-align:justify;
+font-size:95%;
+}
+
+#esCantidad{
+padding-right:2%;
+text-align:right;
+display:none;
+}
+
+#botNavega input, #linkVolver input{display:none;}
+
+#linkVolver input{display:none;}
+
+#esRegistro{
+margin:0;
+border-top-width:0.2%;
+border-top-color:#778899;
+border-top-style:solid;
+padding-top:2%;
+}
+
+.eti{display:none;}

@@ -1,0 +1,219 @@
+<?php error_reporting(E_ALL);
+include("../../../adodb/adodb.inc.php"); 
+include('../../../Connections/conex.php');
+$db = NewADOConnection("mysql"); 
+$db-> Connect("$hostname", "$username", "$password", "$database") or die ("No es posible conectar!"); 
+?>
+<?php
+foreach($_POST AS $clave => $valor) {	
+	${$clave} =utf8_decode($valor);
+	///echo $clave." = ".$valor."\n";
+}// exit;
+?>
+<?php
+$intervalo = 40;
+
+if($funcion=="buscaBol"){
+	//$alta = date('YmdHis');
+	$hoy = date("Ymd"); 
+	//$hoy = date("20291205");
+	$fmax="";
+	$menu="";
+	if($accion=="visibles"){
+		$sql = "(SELECT DISTINCT fecha FROM bol_doctrina ";	
+		$sql.= "WHERE fecha > DATE_SUB('$hoy', INTERVAL ".$intervalo." DAY))"; 
+		$sql.= "UNION ";
+		$sql.= "(SELECT DISTINCT fecha FROM bol_fallo ";	
+		$sql.= "WHERE fecha > DATE_SUB('$hoy', INTERVAL ".$intervalo." DAY))"; 
+		$sql.= "ORDER BY fecha DESC "; 	//echo $sql; exit;	
+		$res = $db->Execute($sql) or die("ERROR en consulta: $sql." . $db->ErrorMsg());	
+		$can = $res->RecordCount(); //echo $can; exit;
+		if($can == 0 OR $can==""){ echo $menu; exit; }
+		else{
+			$fmax = $res->fields[0];			
+			$menu = armaMenu($db,$res,$accion);
+		}
+		//echo $menu; exit;
+	}//$accion=="visibles"
+	
+	$canF = 0; $canD = 0;
+	$fallos = ""; $doctrina = "";
+	
+	//if($fmax!=""){$f=$fmax; }
+	//else{
+		$F = explode("/",$fecha);
+		$f = $F[2].$F[1].$F[0];
+	//}
+	
+	$ADODB_FETCH_MODE = ADODB_FETCH_ASSOC;	
+	//DOCTRINA
+	$sql = "SELECT * FROM bol_doctrina ";
+	$sql.= "WHERE fecha = '".$f."' ";
+	//$sql.= "WHERE fecha = '".$hoy."' ";  //echo $sql; exit;
+	$res = $db->Execute($sql) or die("Error en consulta: $sql. " . $db->ErrorMsg());
+	$can = $res->RecordCount(); //echo $can; exit;
+	if($can>0){
+		$canD = $can;
+		$doctrina = armaDo($db,$res,$can);	// echo $doctrina; exit;	
+	}
+	//FALLOS
+	$sql = "SELECT * FROM bol_fallo ";
+	$sql.= "WHERE fecha = '".$f."' ";// echo $sql; exit;
+	//$sql.= "WHERE fecha = '".$hoy."' ";// echo $sql; exit;
+	$res = $db->Execute($sql) or die("Error en consulta: $sql. " . $db->ErrorMsg());
+	$can = $res->RecordCount(); //echo $can;
+	if($can>0){
+		$canF = $can;
+		$fallos = armaFa($db,$res);		
+	}
+	
+	echo trim($menu."@@".$doctrina."".$fallos."@@".date('d/m/Y',strtotime($f)));
+}	
+
+
+
+function armaMenu($db,$re,$accion){
+	$me = ""; $id=""; $ac="muestra"; $n=1;//indica la posicion del enlace para poder darle active o no 
+	while(!$re->EOF){
+		$fec = date('d/m/Y',strtotime($re->fields['fecha']));
+		//$fec = $re->fields['fecha'];
+		$me.= ' <a href="#" class="l_menuv" ';
+		$me.= 'onClick="buscaBol(\''.$id.'\',\''.$fec.'\',\''.$ac.'\')"> ';
+		$me.= $fec;
+		//$me.= date('d/m/Y',strtotime($re->fields['fecha']));
+		$me.= '</a>';
+		$n++;
+		$re->MoveNext();
+		
+	}//while
+	
+	return $me;
+	
+}
+
+function armaDo($db,$re,$ca){
+	$saleD = "<h2>DOCTRINA - Artículos: ".$ca."</h2>";
+	$enlace = "";
+	while(!$re->EOF){
+		$idD = trim($re->fields['id_doctrina']);// echo $idD; exit;
+		$fec = date('d/m/Y',strtotime($re->fields['fecha']));
+		$tit = trim($re->fields['titulo']);
+		$aut = trim($re->fields['autor']);
+		$tex = trim($re->fields['texto']);
+		$edi = trim($re->fields['editorial']);		
+		$www = trim($re->fields['enlace']);		
+		
+		$saleD.= '<div id="D'.$idD.'" class="w3-container">';
+		$saleD.= '<div class="renglon">'.$tit.'</div>';
+		$saleD.= '<div class="renglon"><span class="eti">Autor: </span>'.$aut.'</div>';		
+		$saleD.= '<div class="renglon"><span class="eti">Editorial: </span>'.$edi.'</div>';
+		
+		if($www!=""){
+			$enlace = '<a href="'.$www.'" target="_blank" title="Texto Doctrina">Doctrina</a>';
+		}else{
+			$enlace = "<a href='http://www2.jus.mendoza.gov.ar/biblioteca/interno/boletines2/doctrina.php?id=".$idD."' target='_blank' title='Texto Doctrina'>Doctrina</a>"; // echo $enlace; exit;
+		}
+		
+		$saleD.= '<div class="renglon der">'.$enlace.'</div>';
+		$saleD.= '<hr>';
+		$saleD.= '</div><!--w3-container-->';
+		$re->MoveNext();
+	}//while
+	return $saleD;
+}
+
+function armaFa($db,$re){
+	$saleF = "";
+	$fMza = 0; //$Mza = "";
+	$fOri = 0; $Ori = ""; //ORIGEN
+	$fEdi = 0; $Edi = ""; //EDITORIALES
+	$fJur = 0; $Jur = ""; //OF. JURISPRUDENCIA
+	//$fNac = 0; $Nac = "";
+	$fOts = 0; $Ots = "";
+	
+	
+	while(!$re->EOF){
+		$idF = $re->fields['id_fallo'];
+		$fec = date('d/m/Y',strtotime($re->fields['fecha']));
+		$num = trim($re->fields['numero']);
+		$car = trim($re->fields['caratula']);
+		$ori = trim($re->fields['origen']);
+		//$voz = strip_tags(trim($re->fields['voces']),'<br><div>');
+		$voz = trim($re->fields['voces']);
+		$edi = trim($re->fields['editorial']);		
+		$www = trim($re->fields['enlace']);		
+		$tex = trim($re->fields['texto']);
+		
+		
+		
+		
+		//Procesar campo voces
+		$aux3="";
+		$pos = strpos($voz,"</div>");
+		if($pos !== false){
+			$V = explode("</div>",$voz);
+			for($i=0;$i<count($V);$i++){
+				$aux = $V[$i]; 
+				$aux2 = "<br>&nbsp;<br>".strip_tags($aux);
+				$aux3.= $aux2;
+			}
+		}else{
+		}
+		if($aux3!=""){$voz = $aux3; }
+		
+		//
+		$sale = '<div class="w3-container">';
+		$sale.= '<div class="renglon">'.$voz.'</div>';
+		$sale.= '<div class="renglon"><span class="eti">Expte.: </span>'.$num.' - '.$car.'</div>';
+		
+		switch(strtoupper($edi)){
+			case "MO": $fOri++;
+				$sale.= '<div class="renglon"><span class="eti">Origen: </span>'.$ori.'</div>';
+				break;
+			case "ME": $fEdi++;
+				$sale.=  '<div class="renglon"><span class="eti">Origen: </span>'.$ori.' - Publicado por Editorial citada </div>';
+				break;
+			case "MJ": $fJur++;
+				$sale.=  '<div class="renglon"><span class="eti">Origen: </span>'.$ori.' - Publicado por Departamento de Jurisprudencia </div>';
+				break;
+			default: $fOts++;
+				$sale.=  '<div class="renglon"><span class="eti">Origen: </span>'.$ori.'</div>';
+				$sale.=  '<div class="renglon"><span class="eti">Editorial: </span>'.$edi.'</div>';
+				break;
+			
+		}//switch
+	
+		if($www!=""){
+			$sale.= '<a href="'.$www.'" target="_blank" title="Fallo Completo">Fallo</a>';
+		}else{
+			$sale.= '<a href="http://www2.jus.mendoza.gov.ar/biblioteca/interno/boletines2/fallo.php?id="'.$idF.'" target="_blank" title="Fallo Completo">Fallo</a>';
+		}
+	
+		$sale.= '<hr></div>';
+		
+		switch(strtoupper($edi)){
+			case "MO": $Ori.= $sale; break;
+			case "ME": $Edi.= $sale; break;
+			case "MJ": $Jur.= $sale; break;
+			default: $Ots.= $sale; break;
+		}//switch		
+		$re->MoveNext();
+	}//while
+	
+	if(($fOri + $fEdi + $fJur + $fOts)>0){$saleF.= "<h2>JURISPRUDENCIA - Fallos: ".($fOri+ $fEdi + $fJur+ $fOts)."</h2>"; }
+	if(($fOri+ $fEdi + $fJur) >0){$saleF.= '<h3>FALLOS DESTACADOS DE MENDOZA: '.($fOri+ $fEdi + $fJur).'</h3>';}
+	if($fOri>0){$saleF.= '<h4>Fallos de Mendoza Proporcionados por los Tribunales de Origen: '.$fOri.'</h4>'.$Ori;}
+	if($fEdi>0){$saleF.= '<h4>Fallos de Mendoza Publicados por Editoriales: '. $fEdi.'</h4>'.$Edi;}
+	if($fJur>0){$saleF.= '<h4>Fallos de Mendoza Publicados por Jurisprudencia: '.$fJur.'</h4>'.$Jur;}
+	if($fOts>0){$saleF.= '<h3>FALLOS PUBLICADOS POR EDITORIALES: '.$fOts.'</h3>'.$Ots;}
+	//$saleF.= "<h3>JURISPRUDENCIA - Fallos: ".($fOri+ $fEdi + $fJur+ $fOts)."</h3>";
+	//$saleF.= '<h4>FALLOS DESTACADOS DE MENDOZA: '.($fOri+ $fEdi + $fJur).'</h4>';
+	//$saleF.= '<h5>Fallos de Mendoza Proporcionados por los Tribunales de Origen: '.$fOri.'</h5>'.$Ori;
+	//$saleF.= '<h5>Fallos de Mendoza Publicados por Editoriales: '. $fEdi.'</h5>'.$Edi;
+	//$saleF.= '<h5>Fallos de Mendoza Publicados por Jurisprudencia: '.$fJur.'</h5>'.$Jur;
+	//$saleF.= '<h4>FALLOS PUBLICADOS POR EDITORIALES: '.$fOts.'</h4>'.$Ots;
+	return $saleF;
+}
+
+
+?>

@@ -1,0 +1,36 @@
+@media screen and (max-width: 600px) {
+
+	*,
+	.panel a.panel_enlace {
+		font-size: 13px !important;
+	}
+	
+	
+	/*.buscador_principal i#verMas,*/
+	.buscador_principal button#borraTes,
+	.buscador #masBuscador button#borraFec,
+	.buscador #masBuscador button#borraLib,
+	.buscador #masBuscador button#borraUbi,
+	.buscador #masBuscador button#borraCau,
+	.buscador #masBuscador button#borraComp {
+		display: none;
+	}
+	
+	.buscador #masBuscador {
+		display: block;
+	}
+	
+
+	.buscador #masBuscador .botonera button { 
+		width:45% !important;
+	}
+	
+	
+	
+	button.accordion {
+		padding: 10px;
+	}
+	button.accordion::after{
+		display:none;
+	}
+}

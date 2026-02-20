@@ -1,0 +1,46 @@
+@charset "iso-8859-1";
+body{
+background-color:#6699CC;
+color: #000000;
+}
+
+#cuerpo, #izquierda{background-color:#6699CC; }
+
+#arriba{background:#66FFCC;}
+
+#pie{
+background-color:#EFFFF9;
+color:#000000;
+}
+
+#derecha{background-color:#ACC8E3; border-right-color:#EFFFF9; }
+
+
+/*
+#izquierda, #invisibleColumn, #derecha{color: #000;}
+*/
+.vnav ul li a{
+	
+}
+/*
+#invisibleColumn .vnav ul li a:hover, .vnav ul li a:hover{
+	background-color: #336;
+	color: #fff;
+} 
+#invisibleColumn .vnav ul li a{
+	color: #336;
+	background-color: #ddb;
+}
+.hnav, .hnav ul li a{
+	background-color: #cc9;
+	color: #336;
+}
+.hnav ul li a:hover{
+	background-color: #336;
+	color: #fff;
+}
+#pagina, #innerColumnContainer, #arriba, #pie, .hnav{
+	border-color: #000;
+}
+
+/******************************************************************************/

@@ -1,0 +1,43 @@
+.sidebar {
+	height: 100%;
+	width: 28%;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 0;
+	overflow-x: hidden;
+	/*background-color:#FFC;*/
+}
+
+.maneja_sidebar {
+	height: 100%;
+	width: 2%;
+	padding-top: 20px;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 28%;	
+	/*background-color:#FCF;
+	background-color:#F1F1F1;*/
+}
+
+.maneja_sidebar div {
+	height:100%;
+	cursor:pointer;
+}
+
+.maneja_sidebar i {
+	font-size: 22px;
+	padding: 10px 0;
+	color: #2CB9EE;
+	/*background-color:#F1F1F1;*/
+}
+
+.main {
+	transition: margin-left .5s;
+	margin-left: 30%;
+	padding-right: 10px;
+	/*padding: 0 10px 16px 0;
+	max-height: 50vh;
+	overflow-y: auto;*/
+}

@@ -1,0 +1,126 @@
+/* CSS Document */
+/* CSS Document */
+
+*{
+margin:0;
+padding:0;
+height:1px;
+font-family:Arial, Helvetica, sans-serif;
+font-size:12px;
+}
+
+P{
+margin:5px;
+text-align:left;
+}
+
+/*
+A:link {text-decoration:underline;color:#0000FF;}
+A:visited {text-decoration:underline;color:#0000FF;}
+A:active {text-decoration:underline;color:#0000FF;}
+A:hover {text-decoration:underline;color:#0000FF;}
+*/
+body{
+background-color:#F3F5F7;
+text-align:center; /*centrado para IE5 Parte 1 */
+}
+
+#contenedor{
+margin:0 auto; /*centrado para browsers compatibles con css */
+width:600px;
+height:auto;
+text-align:left; /*centrado para IE5 parte 2 */
+padding:1px;
+}
+
+.titulo{
+margin:5px;
+text-align:left;
+font-size:15px;
+text-decoration:underline;
+font-weight:bold;
+}
+
+.negrita{
+font-weight:bold;
+vertical-align:middle;
+}
+
+.gris{
+color:#666666;
+font-weight:bold;
+font-size:11px;
+}
+
+#contenedorform{
+width:600px;
+margin-left:5px;
+margin-top:5px;
+}
+/*
+.casilla{
+font-size:11px;
+font-weight:bold;
+vertical-align:middle;
+height:auto;
+width:auto;
+margin-right:20px;
+}
+*/
+.negrita{
+font-weight:bold;
+vertical-align:middle;
+}
+
+
+#contenedorform form label{
+clear:both;
+width:95px;
+margin-right:5px;
+float:left;
+font-size:11px;
+font-weight:bold;
+height:auto;
+text-align:right;
+vertical-align:middle;
+}
+
+
+.boton{
+font-size:12px;
+width:100px;
+height:20px;
+margin:5px;
+color:#000000;
+}
+
+#caja{
+margin:5px;
+padding:5px;
+width:17cm;
+height:auto;
+background-color:#FFFFFF;
+border:3mm solid #ECE9D8;
+text-align:left;
+vertical-align:middle;
+}
+.escudo{
+height:119px;
+width:180px;
+}
+
+.firma{
+height:14px;
+width:180px;
+text-align:center;
+}
+/*
+#arriba{
+margin:5px;
+width:inherit;
+height:auto;
+text-align:right;
+vertical-align:middle;
+border-bottom:1px solid #000000;
+}
+*/

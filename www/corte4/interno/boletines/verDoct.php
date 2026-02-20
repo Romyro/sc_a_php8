@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=iso-8859-1" />	
+	
+	
+	<title>BOLETINES</title>
+	<link rel="stylesheet" type="text/css" href="css/ventana.css" media="screen"/>
+	<script language="javascript" type="text/javascript" src="funciones/ajax.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/cookies.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/menu.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/doctrina.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/diario.js"></script>
+	
+</head>
+
+<body>
+	
+	<div id="container">		
+		<div id="main">
+			<div id="desc"></div>	
+			<div id="sonDatos">Datos</div>
+			<hr />			
+			<div id="esTexto">Texto</div>
+		</div><!--main-->
+		
+		<div id="footer"></div>
+	</div><!--container-->
+	
+</body>
+
+</html>
+
+<script language="javascript" type="text/javascript">
+estado = leerCookie();
+var id = '<? echo $_GET[id]; ?>'
+//alert(id);
+if(estado==true){
+	//armaTopTabs();
+	//setTimeout('armaNavitabs()', 200);	
+	buscaDoct(id);
+}
+
+</script>

@@ -1,0 +1,25 @@
+@charset "iso-8859-1";
+
+@import "base.css";
+@import "fonts.css";
+
+#izquierda, #derecha{float: none;	/* since left and right columns are being hidden,
+			   there's no need to float any columns. */
+}
+
+#izquierda, .hnav, .printHide{display: none;}
+
+#arriba, #pie{
+border: solid 1px #000;
+border-width: 1px 0;
+padding: 0.5em;		/* add some borders to the arriba and pie
+				   for presentation */
+}
+
+a{
+text-decoration: none;
+background-color: inherit;
+color: inherit;		/* we're printing, so there's no need to
+				   differentiate links from regular text. so
+				   remove any formatting the links get. */
+}

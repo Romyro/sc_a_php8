@@ -1,0 +1,175 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin:0; padding:0; font-family: Arial, sans-serif; font-size:100%}
+
+body{
+margin:0;
+padding:0;
+background-color:#6699CC;
+}
+
+#cuerpo {
+text-align: left;
+margin: 0px auto;
+padding:0;
+border:0;
+height:100%;
+max-width:100%;
+width:770px;
+background-color:#FFF;
+}
+
+#contenedor{
+overflow:auto;
+height:700px;
+max-width:100%;
+border-top:2px solid #e3e6eb;
+border-bottom:1px solid #e3e6eb;
+}
+
+#esFallo, #cantS, #sonSumarios, #sonFallos{
+padding:0;
+margin:0;
+margin-bottom:1%;
+margin-top:1%;
+padding-bottom:1%;
+padding-left:1%;
+padding-right:1%;
+text-align:justify;
+border-bottom:2px solid #6699CC;
+}
+
+#sonFallos{
+border-bottom-width:0;
+}
+
+#sonSumarios{
+padding-bottom:0;
+border-bottom-style:none;
+
+}
+#sonSumarios .sum{
+border-bottom:2px solid #999;
+margin-top:1%;
+}
+
+#cantS{
+border-top:2px solid #6699CC;
+font-size:80%;
+padding-top:1%;
+padding-bottom:1%;
+color:#185063;
+font-weight:bold;
+}
+
+#esMenu{
+padding-bottom:0.5%;
+/*padding-top:0.5%;
+border-top:2px solid #6699CC;*/
+border-bottom:2px solid #185063;
+font-size:85%;
+font-weight:bold;
+}
+
+#esMenu a, #esMenu a:visited, #esMenu a:link {
+padding:6px;
+text-transform:capitalize;
+color:#185063;
+text-decoration:none;
+}
+
+#esMenu a:hover{
+color:#EAEBEC;
+background-color:#6699CC;
+}
+
+#esTribunal{
+text-transform:uppercase;
+font-weight:bold;
+color:#EAEBEC;
+padding:5px;
+margin:0;
+background-color:#6699CC;
+border-bottom:2px solid #185063;
+border-top:2px solid #185063;
+}
+
+#tabla1 input, #tabla1 select, #tabla1 textarea {
+width:80%;
+margin-left:1%;
+font-size:90%;
+}
+
+#tabla1 input{
+text-transform:uppercase;
+}
+
+.botonera{
+text-align:center;
+}
+
+.botonera input{
+margin:0;
+padding:0;
+width:20%;
+margin-top:1%;
+font-weight:bold;
+font-size:70%;
+color:#185063;
+}
+
+.leyenda{
+margin:0;
+padding:0;
+margin-top:1%;
+padding-left:1%;
+text-align:left;
+font-weight:bold;
+font-size:68%;
+color:#185063;
+}
+
+.derecha{
+margin:0;
+padding:0;
+text-align:right;
+padding-right:1%;
+font-weight:bold;
+font-size:68%;
+color:#185063;
+}
+
+.eti1{
+margin:0;
+padding:0;
+font-weight:bold;
+font-size:65%;
+color:#185063;
+}
+
+.eti2{
+margin:0;
+padding:0;
+font-weight:bold;
+font-size:85%;
+color:#185063;
+}
+
+.voces{
+margin:0;
+padding:0;
+margin-bottom:1%;
+margin-top:0.5%;
+font-weight:bold;
+font-size:90%;
+color:#185063;
+}
+.texto{
+margin:0;
+padding:0;
+margin-bottom:1%;
+margin-top:0.5%;
+/*font-weight:bold;*/
+font-size:90%;
+color:#185063;
+}

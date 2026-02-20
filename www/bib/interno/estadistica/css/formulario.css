@@ -1,0 +1,164 @@
+.formulario {
+	padding: 10px;
+	background-color:#F2F2F2;
+}
+
+label, .eti {
+  display: inline-block;
+  color: var(--color_celeste);
+  font-weight: normal;
+ /* font-size: 14px;*/
+  padding:7px 5px;
+}
+
+label {
+	font-weight: 600;
+}
+
+
+input[type="text"], input[type="date"], select, textarea {
+  width: 100%;
+  padding: 7px 5px;
+  border: 1px solid #CCC;
+  border-radius: 4px;
+  resize: vertical;
+ /* font-size: 16px;*/
+}
+
+select {
+	background-color:#FFFFFF;
+}
+
+select:focus{
+	background-color: var(--gris_claro);
+}
+
+input[type="text"]:focus-visible, input[type="date"]:focus-visible, textarea:focus-visible,
+select:focus {
+	outline-width: 1px;
+	outline-style: solid;
+	outline-color: var(--color_azul);
+    border-radius: 4px;
+}
+
+button {
+	border: none;
+	border-top-color: currentcolor;
+	border-top-style: none;
+	border-top-width: medium;
+	border-left-color: currentcolor;
+	border-left-style: none;
+	border-left-width: medium;
+	border-radius: 4px;
+	text-align: center;
+	background-color: var(--gris_claro);
+	cursor: pointer;
+	outline: none;
+	box-shadow: 0px 3px 5px #CCCCCC;
+	box-shadow: 2px 2px 4px 0px #CCCCCC;
+	border-top: 1px solid #DADADA;
+	border-left: 1px solid #DADADA;
+	transition: .5s;	
+}
+
+button.x {
+	padding: 5px 10px 5px 10px;
+	color: #F00;
+	margin-left:5px;
+}
+
+button.x:hover,
+button.x:active {
+	background-color:#F00; 
+	color:#FFF;
+}
+
+button.x:active {
+	box-shadow: 0px 1px 5px #CCCCCC;
+	transform: translateY(2px);
+}
+
+/*
+#sonDatos .row {
+	margin-bottom:1px;
+}
+#sonDatos .row .c15.der label {
+	padding:12px 6px 0 0;
+}
+
+
+
+#sonDatos .row button.x,
+#bBusca, #bBorra, #bJuSel {
+	border: none;
+	border-radius: 5px;
+	text-align: center;
+	background-color: var(--gris_claro);
+	cursor: pointer;
+	outline: none;
+	box-shadow: 2px 2px 4px 0px #CCCCCC;
+	border-top: 1px solid #DADADA;
+	border-left: 1px solid #DADADA;
+	transition: .5s;  
+	border-radius: 7px;
+}
+
+
+#sonDatos .botonera{
+	margin: 50px auto;
+	padding-top:30px;
+	width:95%;
+	border-top: 3px solid;
+	border-top-color: var(--color_celeste); 
+}
+
+
+
+#bBusca, #bBorra, #bJuSel {
+	width: 25%;
+	padding:10px 20px;
+	color: var(--gris_oscuro);
+	margin-left:10px;
+}
+
+#bBusca:hover, #bBorra:hover, #bJuSel:hover {
+  background: #3CB0FD;
+  background-image: -webkit-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -moz-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -ms-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: -o-linear-gradient(top, #3cb0fd, #3498db);
+  background-image: linear-gradient(to bottom, #3cb0fd, #3498db);
+  text-decoration: none;
+  color:#FFFFFF;
+}
+
+#bBusca:active, #bBorra:active {
+	background-color: var(--color_azul);
+	color: #FFFFFF;	
+	transform: translateY(2px);
+}
+
+
+@media only screen and (max-width: 600px) {
+	
+	#sonDatos .row button.x {
+		display: none;
+	}
+	
+	input[type="text"], input[type="date"], select, textarea {		 
+		padding: 6px 5px;
+	}
+	
+	#sonDatos .botonera{
+		margin: 20px auto;
+		padding-top:10px;
+		width:100%;
+	}
+	
+	#bBusca, #bBorra, #bJuSel {
+		width: 99%;
+		padding:5px;
+		margin: 3px auto;
+	}
+
+}*/

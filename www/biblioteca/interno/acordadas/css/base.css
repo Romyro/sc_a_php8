@@ -1,0 +1,210 @@
+:root {
+  background: #e1e1e1;
+}
+*{box-sizing:border-box; margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; color:#34495E; }
+
+body{width:95%; margin:0px auto; background-color:#FFFFFF;}
+
+.header{padding:7px 10px; /*text-align:center; background:#1abc9c; color:white;*/ border-top:5px solid #5480b9; }
+
+/* Style the top navigation bar */
+.navbar{width:100%; background-color:#34495E; overflow:auto; }
+.navbar a{color:#F0F3F7; padding:10px 10px; text-decoration:none; text-align:center; font-size:15px; font-weight:bold; float:left; width:12.5%; border-right:1px solid silver; }
+.navbar a#usuario{width:37.5%; text-align:right; color:#FFFFFF; border-right:0; font-weight:normal; font-size:13px; padding-right:20px;  }
+.navbar a:hover{/*background-color:#ddd;*/ color:#9EB4C9; }
+.navbar a#usuario:hover{color:#FFFFFF; cursor:text; }
+/* Column container */
+.row{width:100%; overflow:hidden; text-align:left; padding:0; margin:0;}
+.main{background-color:white; padding:20px; height:auto;  }
+.footer{padding:5px; text-align:center;/* background:#ddd;*/ }
+
+/* Formulario */
+input[type=text], input[type=password], select, textarea{width:100%; padding:9px; border:1px solid #ccc; border-radius:4px; resize:vertical; font-size:14px; }
+
+label{padding:12px 12px 12px 0; display:inline-block; font-size:13px }
+
+input[type=button]{background-color:#4CAF50; color:white; padding:12px 40px; border:none; border-radius:4px;cursor:pointer; }
+
+input[type=button]:hover{background-color:#45a049; }
+
+input[type=image]{padding:5px; width:33px; height:33px; border:1px solid #ccc; border-radius:4px; resize:vertical; cursor:pointer; margin:0 0 0 7px; }
+input[type=image]:hover{background-color:#FFFFFF; width:34px; height:34px; }
+
+.container{border-radius:5px; background-color:#F2F2F2; padding:15px 20px; width:98%; margin:auto; border:1px solid #C8C8C8; }
+
+.c05, .c15, .c20, .c25, .c40, .c50, .c75, .c80, .c100{float:left; margin-top:6px; }
+
+.c05{width:5%; }
+.c15{width:15%; }
+.c20{width:20%; }
+.c25{width:25%; }
+.c40{width:40%; }
+.c50{width:50%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c100{width:100%; }
+
+
+
+/* Clear floats after the columns */
+.row:after {
+ content: "";
+ display: table;
+ clear: both;
+}
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+
+
+html body div.row div.main div.container div.row div.c15{text-align:right; }
+
+.header > h1{padding:10px; }
+.main h2#titu{padding:10px 20px 10px 25px; color:#34495E; }
+
+.res{padding:20px 25px; border-bottom:1px dotted #34495E; }
+
+
+.renglon{margin:7px 5px 1px 5px; text-align:justify; }
+
+.res > div:nth-child(1){padding:5px 0 10px 0; color:#34495E; font-weight:bold;  }
+
+.eti{font-weight:bold; font-size:14px; color:#999999; }
+.renglon p{padding:6px 10px 5px 0; text-align:justify; /*line-height:140%;*/ }
+
+.enlace{display:block; text-align:right; padding:5px 10px; }
+
+.enlace a{font-weight:bold; font-size:14px; color:#0000FF; }
+.enlace a:hover{color:#0033FF; }
+
+
+.coincid{padding:30px 20px 5px 25px; font-weight:bold; border-bottom:1px solid #34495E; color:#34495E; }
+
+#bTop {
+ display: none;
+ position: fixed;
+ bottom: 5px;
+ right: 5px;
+ z-index: 99;
+ font-size:21px;
+ font-weight:bold;
+ border: none;
+ outline: none;
+ background-color:#FFFFFF;
+ color:#34495E;
+ cursor: pointer;
+ padding:3px 7px 5px 7px;
+ border-radius: 2px;
+}
+
+#bTop:hover {
+ background-color:#34495E; color:#FFFFFF;
+}
+
+
+/* Center the image and position the close button */
+.mod{background-color:#FFFFFF; border:0; }
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+  position: relative;
+}
+
+img.avatar {
+  width:10%;
+  border-radius: 50%;
+}
+
+/* The Modal (background) */
+.modal{
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+  padding-top: 30px;
+}
+
+/* Modal Content/Box */
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto 5% auto; /* 5% from the top, 15% from the bottom and centered */
+  border: 1px solid #888;
+  width: 50%; /* Could be more or less, depending on screen size */
+}
+
+.bmod{
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 14px;
+  margin: 20px 0;
+  border: none;
+  cursor: pointer;
+  border-radius:4px;
+  width:99%;
+
+}
+
+
+/* The Close Button (x) */
+.close {
+  position: absolute;
+  right: 25px;
+  top: 0;
+  color: #000;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: red;
+  cursor: pointer;
+}
+
+/* Add Zoom Animation */
+.animate {
+  -webkit-animation: animatezoom 0.6s;
+  animation: animatezoom 0.6s
+}
+
+@-webkit-keyframes animatezoom {
+  from {-webkit-transform: scale(0)} 
+  to {-webkit-transform: scale(1)}
+}
+  
+@keyframes animatezoom {
+  from {transform: scale(0)} 
+  to {transform: scale(1)}
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+   .cancelbtn {
+     width: 100%;
+  }
+}
+
+
+
+
+/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+ .row, .navbar { 
+ flex-direction: column;
+ }
+}
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+ .col25, .col75, input[type=submit] {
+ width: 100%;
+ margin-top: 0;
+ }
+}

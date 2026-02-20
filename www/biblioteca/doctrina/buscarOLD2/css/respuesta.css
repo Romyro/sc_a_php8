@@ -1,0 +1,49 @@
+@charset "UTF-8";
+@media all{
+	
+.fondoA{background-color:#FFC973; } /*fondo autor: amarillo*/
+.fondoTi{background-color:#9FEE00; } /*fondo titulo: verde*/
+.fondoTe{background-color:#FC717B; } /*fondo tema_referencia: rosado*/
+
+.navega, .navega2{
+	border-top:1px solid #CAD8E9;
+	background-color:#DCE5F1;
+	text-align:right;
+	padding-top:1px;
+	padding-bottom:1px;
+	padding-right:10px;
+	margin-bottom:0px;
+	border-bottom:1px solid #CAD8E9;
+	font-size:90%;
+}
+
+.dato {
+	margin:0;
+	border-bottom:1px solid #CAD8E9;
+	padding:3px 5px 3px 15px;
+	text-align:left;
+	font-size:100%;
+}
+
+.eti{font-weight:normal; color:#86B89C; color:#337873; font-size:90%; }
+
+.tipo{
+	text-align:right; 
+	padding:0px 20px 0px 20px; 
+	font-weight:bold;
+	font-size:80%;
+	color:#337873;
+	font-weight:bold;
+}
+
+.titulo{
+	border-bottom:2px solid #CAD8E9;
+	color:#337873;
+	font-size:110%;
+	font-weight:bold;
+	padding:3px 5px 5px 3px;
+}
+
+.verde{color:#337873; font-weight:bold; }
+.rojo{color:#F00; }
+}

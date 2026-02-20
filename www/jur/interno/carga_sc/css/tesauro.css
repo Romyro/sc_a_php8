@@ -1,0 +1,53 @@
+#listadoV {
+	padding: 30px;
+	/*font-weight: bold;*/
+	max-height:98vh;
+	overflow-y:auto;
+}
+
+#listadoV a.listavoces{
+	display: block; 
+	padding: 4px; 
+	text-decoration: none;
+}
+
+#listadoV a.listavoces:hover {
+	text-decoration:underline;
+}
+
+
+#listadoV a.agrega {
+	margin-left:1em;
+}
+
+
+
+#listadoV .te_materia,
+#listadoV .te_generico,
+#listadoV .te_dt,
+#listadoV .te_usadopor,
+#listadoV .te_relacionado,
+#listadoV .te_especifico,
+#listadoV .te_reldocu,
+#listadoV .te_asociados{
+	padding: 8px 4px 4px 4px;
+}
+
+
+#listadoV div span {
+	color:#999;
+}
+
+#listadoV div a {
+	text-decoration: none;
+}
+
+#listadoV div a:hover {
+	text-decoration: underline;
+}
+
+
+#listadoV .te_usadopor a {
+	display: block; 
+	padding: 8px 4px 4px 0;	
+}

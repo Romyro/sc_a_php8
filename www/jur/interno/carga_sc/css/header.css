@@ -1,0 +1,91 @@
+header {
+    display: flex;
+    justify-content: space-between; /* Separa h1 y los enlaces */
+    align-items: center;
+    padding: 15px 20px;
+    background-color:  #2C3E50;
+    color: #FFFFFF;;
+}
+
+
+
+header h1 {
+	margin: 0;
+	font-size: 1.5em;
+}
+
+/* Estilos del menú */
+.header-right {
+    display: flex;
+    gap: 15px;
+}
+
+.header-right a {
+    color: #DDDDDD;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;	
+	transition: background-color 0.3s ease, color 0.3s ease;
+	margin-left:15px;
+}
+
+.header-right a:hover {
+	background-color: #DDDDDD;
+	color: #343A40;	
+}
+
+.header-right a.active {
+	background-color: #3498DB;
+	color: #FFFFFF;
+}
+
+#menu_responsive {
+	display: none; /* Oculta el menú hamburguesa en pantallas grandes */
+}
+
+
+/* Responsive: Ocultar h1 en pantallas menores a 768px*/
+@media (max-width: 768px) {
+    header h1 {
+        display: none; /* Oculta el título en pantallas pequeñas */
+    }
+
+    header::before {
+        content: "\f24e"; /* Ícono de balanza (Unicode FontAwesome) */
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+        font-size: 24px;
+        color: white;
+    }
+
+    .header-right {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+        background: #1076AB;
+        width: 100%;
+        top: 50px;
+        left: 0;
+        padding: 10px;
+    }
+
+    .header-right a {
+        display: block;
+        text-align: center;
+        padding: 10px;
+		font-size: 14px;
+    }
+
+    #menu_responsive {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        font-size: 24px;
+        color: white;
+        cursor: pointer;
+    }
+}
+
+

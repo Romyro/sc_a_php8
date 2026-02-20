@@ -1,0 +1,29 @@
+/*
+#menuh{margin-top:141px}
+*/
+#menuh ul{
+padding: .2em 0;
+margin: 0;
+list-style-type: none;
+background-color: #036;
+color: #FFF;
+width: 100%;
+font: normal 90% arial, helvetica, sans-serif;
+text-align: center;
+text-align:right;
+}
+
+#menuh ul li{ display: inline; }
+
+#menuh ul li a{
+text-decoration: none;
+background-color: #036;
+color: #FFF;
+padding: .2em 1em;
+border-right: 1px solid #fff;
+}
+
+#menuh ul li a:hover{
+background-color: #369;
+color: #fff;
+}

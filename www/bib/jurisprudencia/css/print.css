@@ -1,0 +1,79 @@
+@media print {
+	@page {
+	  size: A4;
+	  margin: 2cm 1cm;
+	  /*header: "My Header";
+	  footer: "Page " counter(page);*/
+	}
+	
+	* { 
+		overflow:visible !important;
+		position:relative !important;
+		font-family: Arial, Helvetica, sans-serif;
+		font-size:15px !important;
+		line-height: normal !important;
+	 }
+	
+	body {
+    	margin: 0;
+    	color: #000;
+    	background-color: #fff;
+  	}
+	
+	.modal {
+		height: 0 !important; 
+	}
+
+	#context-menu,
+	#barraLateral,
+	#datosBuscar,
+	.modal,  
+	.navegadorReg,
+	.infoReg,
+	.linkfallo,
+	.nimp, 
+	.enlace, 
+	.enlace_Salir {
+		display: none;
+	}
+	
+	
+	#esRespuesta { 
+		display: block;
+		width: 100%;		
+	}
+	
+	#esRespuesta .todasfichas{
+		border: 0 !important;
+	}
+	
+	#esRespuesta .todasfichas .ficha {
+		padding: 5px 0 20px 0 !important;
+		border-bottom: 1px solid #000000;
+	}
+	/*
+	#esRespuesta .todasfichas .ficha .materia,
+	#esRespuesta .todasfichas .ficha .voces { 
+		padding:15px 0;
+	}
+	*/
+	
+	
+	#esRespuesta .todasfichas .ficha * {
+		padding:10px 0 10px 0 !important;
+	}
+	
+	#esRespuesta .todasfichas .ficha .texto {
+		padding-bottom:15px !important;
+	}
+	
+	#esRespuesta .todasfichas .ficha .expte,
+	#esRespuesta .todasfichas .ficha .fecha,
+	#esRespuesta .todasfichas .ficha .trib,
+	#esRespuesta .todasfichas .ficha .juez,
+	#esRespuesta .todasfichas .ficha .ubi {
+		/*padding:15px 0;*/
+		font-size:14px !important;
+	}
+	#temporal hr { display:block; }
+}

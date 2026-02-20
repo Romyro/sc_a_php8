@@ -1,0 +1,127 @@
+/* CSS Document*/
+#esRespuesta{border-top:1px solid #006699; padding-top:1px; display:none; }
+
+#esRespuesta #navega1, #esRespuesta #navega2{background-color:#FAFAFA; padding:5px 0 2px 0;}
+
+.bt_activo, .bt_inactivo, .neoconsulta{
+display:inline-table; text-align:center;
+background-color:#CCCCCC;
+background-image:url(/camarasjuris/images/bt_gris.png);
+background-repeat:repeat-x;
+padding:4px 5px;
+text-align:center;
+font-size:80%;
+margin:1px;
+width:105px;
+}
+
+.bt_inactivo{color:#CCCCCC;}
+
+.neoconsulta{background-color:#E6D73A; background-image:url(/camarasjuris/images/bt_amarillo.png); background-repeat:repeat-x; }
+
+a.bt_activo, a.neoconsulta{color:#0000FF; text-decoration:none; }
+
+#sonFichas{padding:10px; }
+#sonFichas .expte{font-size:88%; font-weight:bold; }
+#sonFichas .lineaV{font-size:100%; font-weight:bold; margin:10px 0; text-align:justify; }
+#sonFichas .linea{margin:10px 0; text-align:justify; }
+
+#sonFichas .lineaMas{font-size:84%;}
+#sonFichas .lineaMas label{font-size:100%; }
+
+#sonFichas .lineaLinks{text-align:right; padding-bottom:10px; margin-bottom:30px; border-bottom:1px dotted #0A3355; }
+
+
+#sonFichas .lineaMas .recurso{color:#828282; font-weight:bold;  }
+
+/*
+a.bt_activo, .bt_inactivo, a.neoconsulta{
+background-color:#CCCCCC; 
+/*background-image:url(/jurisprudencia/n/images/bt_gris.png);
+background-repeat:repeat-x;*/
+/*padding:4px 5px;
+text-align:center;
+font-size:80%;
+margin:1px;
+width:105px;
+}
+
+
+/*
+
+.bt_inactivo{color:#FFFFFF; }
+
+a.bt_activo,
+a:visited.bt_activo,
+a.neoconsulta,
+a:visited.neoconsulta
+{font-weight:normal; color:#0000FF; text-decoration:none; }
+
+a.neoconsulta{background-color:#E6D844; 
+background-image:url(/jurisprudencia/n/images/bt_amarillo.png);
+}
+
+
+
+
+
+.navega{
+margin:5px;
+color:#183E7A; 
+background-color:#FAFAFA;
+}
+*/
+#info1, #info2{font-size:75%; margin:0; padding:0; padding:5px 5px 5px 25px; }
+/*
+#esGif{
+margin:0 5px;
+padding-left:5px;
+color:#183E7A; 
+background-color:#FAFAFA;
+font-size:75%;
+font-weight:bold;
+display:none;
+}
+
+
+
+.materia, .tesauro, .texto, .masdatos, .links, .norma{display:block; }
+
+.materia, .links{padding:1px 10px 15px 0; text-align:right; }
+.materia, .tesauro{font-size:100%; color:#183E7A; font-weight:bold; }
+.tesauro label{color:#999999; font-size:60%; font-weight:bold; }
+.tesauro{margin-bottom:10px; margin-top:-5px; }
+.texto{text-align:justify; padding-right:10px; margin-bottom:15px; }
+.texto{color:#183E7A; font-size:85%; line-height:128%; }
+.texto label{color:#999999; font-weight:bold; font-size:75%; }
+.masdatos{color:#183E7A; font-size:73%; line-height:110%; }
+.masdatos label{color:#999999; font-weight:bold; font-size:85%; }
+.norma{text-indent:30px; }
+
+#sonFichas div.fila span.links a,
+#sonFichas div.fila span.links a:link,
+#sonFichas div.fila span.links a:visited, 
+#sonFichas div.fila span.links a:hover
+{color:#0000FF; font-size:80%; text-decoration:underline; cursor:pointer; }
+#sonFichas div.fila span.links a:hover{font-weight:bold; }
+
+a.l_elige, a:link.l_elige, a:focus.l_elige, a:hover.l_elige, a:visited.l_elige
+{color:#0000FF; font-size:80%; text-decoration:underline; cursor:pointer;  }
+
+#soloTexto{
+border-top-color: #DDDDDD;
+border-top-style: solid;
+border-top-width: 2px;
+margin-bottom: 1%;
+margin-left: 30px;
+margin-right:10px;
+margin-top:2%;
+padding-bottom: 0.5%;
+padding-left: 2%;
+padding-right: 0.5%;
+padding-top: 0.5%;
+}
+
+.schico{width:auto; }
+
+*/

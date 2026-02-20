@@ -1,0 +1,52 @@
+@media all{
+
+ .subcolumns, .subcolumnsB { width: 99%; overflow:hidden; }
+ 
+ .subcolumnsB {text-align:center; padding:2% 0%; } /* fila para botones */
+
+  /* (en) alternative class for optional support of old Mozilla/Netscape browers */
+  .subcolumns_oldgecko { width: 100%; float:left; }
+
+  .c10l, .c15l, .c20l, .c26l, .c33l, .c34l, .c50l, .c60l, .c70l, .c74l, .c80l {float: left; }
+  .c10r, .c15r, .c20r, .c26r, .c33r, .c34r, .c50r, .c60r, .c70r, .c74r, .c80r  {float: right; margin-left: -5px; }
+
+  .c10l, .c10r{width:10%;}	
+  .c15l, .c15r{width:15%;}	
+  .c20l, .c20r{width:20%;}
+  .c26l, .c26r{width:26%;}
+  .c33l, .c33r{width:33%;}
+  .c34l, .c34r{width:34%;}
+  .c50l, .c50r{width:50%;}
+  .c60l, .c60r{width:60%;}
+  .c70l, .c70r{width:70%;}
+  .c74l, .c74r{width:74%;}
+  .c80l, .c80r{width:80%;}
+
+  .subc, .subcl, .subcr, .subcc{color:#FFFFFF;
+  font-family:verdana,sans-serif; font-size:100%; 
+  }
+  
+  .subc { padding: 0 0.5em; }  
+  .subcl { padding: 0.2em 0 0 0.5em; }
+  .subcr { padding: 0.2em 0.5em 0 0; text-align:right; }
+  .subcc { padding: 0.2em 0; text-align:center; } /*centro*/
+
+  
+  .subcl input{
+	  padding:1px;
+	  margin:0.5px;
+	  width:98.9%;
+  }
+  
+  .subcl select{
+	  padding:1px;
+	  margin:0.5px;
+	  width:98.9%;
+  }
+  
+  .subcr input{padding:0; margin-left: -10px; width:92%; }
+  
+  .boton{width:25%; font-size:90%; }
+  
+
+}

@@ -1,0 +1,7 @@
+@charset "UTF-8";
+@import url("formato.css");
+@import url("encabezado.css");
+@import url("tabla.css");
+@import url("rangos.css");
+@import url("grids.css");
+@import url("ventana.css");

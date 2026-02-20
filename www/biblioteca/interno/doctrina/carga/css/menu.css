@@ -1,0 +1,14 @@
+@charset "UTF-8";
+@media all{
+#vertMenu, #vertMenu{margin:0; padding:0; }
+
+#vertMenu h5{
+font-size:90%; 
+font-weight:bold;
+margin:2px; 
+padding:2px;
+/*background-color:#FFCCFF; 
+display:block; */
+}
+
+}

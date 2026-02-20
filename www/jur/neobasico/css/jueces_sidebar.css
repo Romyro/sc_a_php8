@@ -1,0 +1,47 @@
+.sidebar {
+	height: 100%;
+	width: 30%;
+	position: fixed;
+	z-index: 1;
+	top: 0;
+	left: 0;
+	background-color: #051937;
+ 	/*background-image: linear-gradient(to bottom, #051937, #324263, #5f7192, #8fa3c5, #c1d8f9);*/
+	overflow-x: hidden;
+	transition: 0.5s;
+	padding-left: 1%;
+	padding-right:1%;
+}
+
+.sidebar #b_open, .sidebar #b_close {
+	position: absolute;
+	top: 0;
+	right: 5px;
+	font-size:32px;
+  	cursor: pointer;
+  	color: #163339;
+	color:#FFF;
+}
+
+.sidebar #b_open i, .sidebar #b_close i {
+	color:inherit;
+}
+.sidebar #b_open {display:none; } 
+
+#side_main {
+	position:relative;
+	margin-top: 42px;
+}
+
+#main {
+	transition: margin-left .5s;
+	padding: 0 16px 16px 16px;
+	margin-left: 30%;
+}
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+  .sidebar {padding-top: 15px;}
+  /*.sidebar a {font-size: 18px;}*/
+}
+

@@ -1,0 +1,581 @@
+#losSumarios .menu_sumarios {
+	display: flex; /* Usamos flexbox para organizar los elementos en una fila */
+	justify-content: space-between; /* Separa los elementos hacia los extremos: izquierda y derecha */
+	align-items: center; /* Centra verticalmente los botones */
+	background-color: #FFFFFF; /* Color de fondo */
+	 /* padding: 10px;Espaciado interno */
+	width: 100%; /* Ajusta el ancho al contenedor anterior */
+	box-sizing: border-box; /* Incluye relleno en el ancho */
+	margin: 15px auto 15px auto;
+	padding: 1.5rem;
+	border-radius:12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#losSumarios .menu_sumarios .menu-left {
+	display: flex; /* Flexbox para alinear los botones en la izquierda */
+	gap: 10px; /* Espaciado entre botones */
+}
+
+#losSumarios .menu_sumarios .menu-right {
+	display: flex; /* Flexbox para alinear el botón de la derecha */
+}
+
+#losSumarios .menu_sumarios button {
+	background-color: #6c757d; /* Gris similar a botones secundarios */
+	color: #FFFFFF;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 3px;
+	cursor: pointer;
+	font-size: 15px;
+    min-width: 145px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#losSumarios .menu_sumarios button i {
+	font-size: 1.3em;
+}
+
+#losSumarios .menu_sumarios button:hover {
+	background-color: #5a6268;
+	color: #FFFFFF;
+	/* filter: brightness(1.2); Brillo al pasar el cursor */
+}
+
+#losSumarios .menu_sumarios button.nuevo_sumario {
+	background-color: #3498db;
+    transition: background-color 0.3s;
+	/*font-weight: bold;*/
+}
+#losSumarios .menu_sumarios button.nuevo_sumario:hover {
+	background-color: #2980b9;
+	color: #FFFFFF;
+}
+
+#losSumarios .menu_sumarios span.title{ 
+	background-color: transparent;
+	padding: 10px 1px;
+	color: #333;
+	font-size: 1em;
+	font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    #losSumarios .menu_sumarios,
+	#losSumarios .fichaS .actions {
+        flex-direction: column; /* Organiza los elementos en columna */
+        align-items: center;
+        gap: 5px; /* Espaciado entre secciones */
+    }
+
+    #losSumarios .menu_sumarios .menu-left,
+    #losSumarios .menu_sumarios .menu-right,
+	#losSumarios .fichaS .actions .left-section,
+	#losSumarios .fichaS .actions .right-buttons {
+        display: flex;
+        flex-direction: column; /* Coloca los botones uno encima del otro */
+        width: 100%;
+        text-align: left;
+        gap: 5px; /* Separa los botones */
+    }
+
+    #losSumarios .menu_sumarios button,
+	#losSumarios .fichaS .actions button {
+        width: 100%; /* Ocupa todo el ancho disponible */
+        padding: 5px !important; /* Espaciado interno de los botones */
+        max-width: 250px; /* Evita que sean demasiado anchos */
+    }
+	
+	#losSumarios .menu_sumarios span.title,
+	#losSumarios .menu_sumarios button,
+	#losSumarios .menu_sumarios button i,
+	#losSumarios .fichaS .actions button,
+	#losSumarios .fichaS .actions button i {
+		font-size:14px !important;
+	}
+}
+
+
+#losSumarios .fichaS {
+	background-color: #fff;
+	border: 1px solid #e0e0e0; /* Borde gris claro para los bloques de detalle */
+	border-radius: 12px;
+	padding: 15px;
+	margin-bottom: 15px;
+}
+
+#losSumarios .fichaS h3 {
+	font-size: 1em;
+	margin-top: 0;
+	margin-bottom: 8px;
+	/*color: #333;*/
+	padding-bottom: 5px;
+}
+
+#losSumarios .fichaS h3.materia {
+	text-align: right;
+	border-bottom: 1px solid #f0f0f0;	
+}
+
+#losSumarios .fichaS p {
+	line-height: 1.6;
+	/*color: #555;
+	font-size: 0.9em;*/
+	margin-bottom:5px;
+	
+}
+
+#losSumarios .fichaS p.sum_usu {
+	border-top: 1px dotted #F0F0F0;
+	border-bottom: 1px dotted #F0F0F0;
+	margin: 10px 0;
+	padding: 5px 10px;
+	color: #5F5F5F;
+	font-size:small;
+	text-align: right;
+}
+
+
+#losSumarios .fichaS .rojo{
+	color:#F00;
+}
+
+
+#losSumarios .fichaS .actions {
+  display: flex;
+  justify-content: space-between; /* Distribuye los botones a cada extremo */
+  align-items: center;
+  margin-top: 10px;
+  gap: 5px;
+}
+
+
+#losSumarios .fichaS .actions .left-section {
+    display: flex;
+}
+
+#losSumarios .fichaS .actions .right-buttons {
+    display: flex;
+    gap: 5px; /* Espacio entre los botones de la derecha */
+}
+
+
+
+#losSumarios .fichaS .actions button {
+	background-color: #6c757d; 
+	color: #FFFFFF;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 3px;
+	cursor: pointer;
+	font-size: 0.8em;
+	min-width: 90px;	
+	display: flex; /* Alinear icono y texto */
+    align-items: center;
+    gap: 8px; /* Espaciado entre icono y texto */
+}
+
+#losSumarios .fichaS .actions button i {
+    font-size: 1.3em; /* Tamaño del icono */
+}
+
+#losSumarios .fichaS .actions button:hover {	
+	/* filter: brightness(1.2); Brillo al pasar el cursor */
+	background-color: #5a6268;
+	color: #DCF1DF;
+}
+
+#losSumarios .fichaS .actions button:disabled{
+    background-color: #ccc; /* Cambia el color de fondo */
+    color: #666; /* Cambia el color del texto */
+    cursor: not-allowed; /* Cambia el cursor para indicar que no es clickeable */
+    opacity: 0.7; /* Hace que se vea un poco más tenue */
+}
+
+#losSumarios .fichaS .actions button.subido,
+#losSumarios .fichaS .actions button.subido:hover{
+	background-color:#DCE3F1 !important;
+	color:#104B83;
+	cursor:auto;
+	filter: brightness(1);
+	font-weight:bold;
+/*	width: 300px;
+	text-align:center; */	
+}
+
+
+
+
+#datosS {
+	display: flex; /* Alinea los paneles horizontalmente */
+	display: none;
+	width: 100%;
+	/*box-shadow: 0 0px 10px 4px rgba(0, 0, 0, 0.2);*/
+	font-size: 15px;
+	
+	background-color: #FFFFFF;
+	/* border: 1px solid #dee2e6; Borde gris claro para las tarjetas */	
+	margin: 20px auto;
+	padding: 1.5rem;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#panelIzquierdo {
+  flex: 1; /* Ocupa el espacio restante */
+  padding: 0 10px;
+}
+
+#panelDerecho {
+  transition: width 0.3s ease; /* Animación suave para el cambio de ancho */
+  background-color: #FFFFFF;
+  align-items: center; /* Centra verticalmente el contenido */
+  overflow: hidden; /* Oculta cualquier contenido que exceda el ancho */ 
+}
+
+#panelDerecho.collapsed {
+  width: 100px; /* Estado inicial colapsado */
+}
+
+#panelDerecho.expanded {
+  width: 40%; /* Estado expandido */
+}
+
+#panelDerecho #togglePanel {
+  padding: 10px 5px 10px 10px; 
+  cursor: pointer;
+  background-color:#6c757d;
+  width: 100%;
+  color:#FFF;
+  display: flex;
+  gap: 10px;
+  border-top-left-radius:3px;
+  border-top-right-radius:3px;
+}
+
+#panelDerecho #togglePanel:hover{
+	background-color: #5a6268;
+	color: #DCF1DF;
+}
+/* Mostrar solo el togglePanel cuando está colapsado */
+#panelDerecho.collapsed #togglePanel {
+  /*display: block;*/
+  border-radius: 3px;
+  align-items: center;
+  
+}
+
+/* Ocultar todo menos el togglePanel */
+#panelDerecho.collapsed > div:not(#togglePanel) {
+  display: none; /* Esconde todos los elementos excepto el togglePanel */
+}
+
+/* Hacer todo visible cuando está expandido */
+#panelDerecho.expanded > * {
+  display: block;
+}
+
+#panelDerecho .buscador_tesauro{
+	margin: 0;
+	background-color: #F7F7F7;
+	padding: 10px 20px; 
+	border-bottom-left-radius:3px;
+	border-bottom-right-radius:3px;
+}
+
+#panelDerecho input[type=text],
+#panelDerecho select {
+	margin: 5px auto;
+	width: 100%;
+	padding: 10px 10px;
+	
+}
+
+#datosS #panelIzquierdo span{
+	color:#666;
+	font-style:italic;
+	font-size:small;
+	padding-left: 4px;
+}
+
+
+#datosS .titulo {
+	padding: 10px 20px 5px 10px;
+	border-bottom: 1px solid #666;
+ 	width: 100%;
+	margin-bottom: 15px;
+	font-size: 1.17em;
+	font-weight: bold;
+}
+
+#datosS #lasVoces{
+	padding:10px 15px 20px 20px;
+	
+}
+
+#datosS #lasVoces .container{
+	margin-top: 8px;
+	margin-bottom: 4px;
+}
+
+#datosS #lasVoces button {
+	background-color: #F1F1F1;
+	margin-left: 8px;
+	margin-right: 1px;
+	border: none;
+	padding: 3px;
+	width:28px;
+	border-radius:3px;
+	cursor: pointer;
+}
+
+#datosS #lasVoces button:hover {
+	filter: brightness(1.2); /* Brillo al pasar el cursor */
+}
+
+#datosS #lasVoces button.sube i {
+	color: #2E629B;
+}
+
+#datosS #lasVoces button.saca i { 
+	color: #B43636; 
+}
+
+#datosS #contenedor-botones-enlace { 
+	display: flex; /* Hace que los botones se comporten como elementos flexibles */
+    justify-content: flex-end; /* Alinea los elementos hijos (botones) a la derecha */
+    align-items: center; /* Asegura que estén centrados verticalmente */
+    gap: 10px; /* Espaciado entre los elementos */
+}
+
+
+#contenedor-botones-enlace span {
+    margin-right: auto; /* Mueve el span hacia la izquierda */
+}
+
+
+#datosS #contenedor-botones-enlace button {
+    background: none;
+    border: 1px solid #ced4da;
+    color: #495057;
+    font-size: 0.9em;
+    padding: 6px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+	margin-bottom: 5px;
+}
+
+#datosS #contenedor-botones-enlace button[disabled] {
+	background-color: #F2F2F2;
+	color: #999;
+}
+
+#datosS #contenedor-botones-enlace button:not([disabled]) {
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#datosS #contenedor-botones-enlace button:not([disabled]):hover {
+	background-color: #DDDDDD;
+}
+
+
+#datosS #texto {
+    border: 1px solid #ccc;
+	border-radius: 4px;
+    padding: 10px;
+    min-height: calc(1.5em * 5); /* Ajusta según tu line-height */
+    overflow-y: auto;
+    resize: vertical;
+    outline: none;
+	font-size: 16px;
+}
+
+#datosS #texto .enlace-seleccionado {
+	background-color: yellow; /* Resaltar el enlace seleccionado */
+}
+
+#datosS #accordion {
+  width: 100%; /* Ocupa todo el ancho del contenedor */
+ 
+  
+}
+
+#datosS .form-container {
+	display: flex; /* Organiza los elementos en una columna */
+	align-items: center; /* Centra los elementos horizontalmente */
+	gap: 20px; /* Espaciado entre los elementos */
+	width: 100%;
+}
+
+#datosS .form-container #m_libro,
+#datosS .form-container #m_fojas, 
+#datosS .form-container #m_expte {
+  flex: 1;  /*Hace que todos los campos tengan el mismo ancho */
+  padding: 10px; /* Espaciado interno dentro del campo */
+  border: 1px solid #ccc; /* Bordes estándar */
+  border-radius: 4px; /* Bordes redondeados para diseño moderno */
+  font-size: 14px; /* Tamaño de fuente adecuado */
+  
+}
+
+#datosS .form-container .buttons-container {
+  display: flex; /* Organiza los botones en fila */
+  gap: 10px; /* Espaciado entre los botones */
+}
+
+#datosS .form-container .buttons-container button {
+  padding: 10px 20px; /* Espaciado interno para los botones */
+  font-size: 16px; /* Tamaño de fuente adecuado */
+  background-color: #007bff; /* Color de fondo del botón */
+  color: white; /* Color del texto del botón */
+  border: none; /* Sin bordes */
+  border-radius: 4px; /* Bordes redondeados */
+  cursor: pointer; /* Cambia el cursor al estilo de clic */
+  transition: background-color 0.3s ease; /* Efecto de transición en el hover */
+  width: 92px;
+}
+
+#datosS .form-container .buttons-container button:hover {
+  background-color: #0056b3; /* Cambia el color al pasar el cursor */
+}
+
+#datosS #esIdem{
+	margin-top: 10px;
+	margin-bottom: 10px;
+	padding: 5px 10px;
+    border-radius: 3px;
+	background-color: #f8f9fa; /* Fondo suave */
+    background-color: #DCE3F1;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1); /* Sutil sombra */
+}
+
+#datosS #esIdem:empty {
+	background-color:transparent;
+	box-shadow:none;
+}
+
+#datosS #esIdem #dato_idem {
+    display: flex;
+    align-items: center; /* Alinea los elementos verticalmente */
+    gap: 10px; /* Espacio entre el enlace y el botón */
+	padding: 10px;
+}
+
+#datosS #esIdem #dato_idem a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: #007bff; /* Azul vibrante */
+    transition: color 0.3s ease;
+}
+
+#datosS #esIdem #dato_idem a:hover {
+	color: #0056b3;
+	font-style:italic;
+}
+
+#datosS #esIdem #dato_idem button {
+	/*background-color: #F1F1F1;
+    margin-left: 8px;
+    margin-right: 1px;
+    border: none;
+    padding: 3px;
+    width: 28px;
+    border-radius: 3px;
+    cursor: pointer;
+	color: #B43636;*/
+	background-color: #dc3545; /* Rojo elegante */
+	background-color: #F6F6F6;
+    color: #dc3545;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#datosS #esIdem #dato_idem button:hover {
+    color: #c82333; /* Rojo más oscuro al pasar el mouse */
+	background-color: #B7B7B7;
+
+}
+
+#datosS #esMantiene{
+	height: 100%;
+	padding: 30px;
+	color: #000000 !important;
+}
+
+#datosS #esMantiene .mantieneF,
+#datosS #esMantiene .cantS {
+	margin: 10px 0;
+	padding: 10px 10px 10px 10px;
+}
+
+
+#datosS #esMantiene span{
+	padding-left: 0 !important;
+	color: inherit !important;
+	font-style:normal !important;
+	font-size:inherit !important;
+}
+
+#datosS #esMantiene a{
+	color: #007bff !important;
+	cursor: pointer;
+}
+
+#datosS #esMantiene .mantieneS {
+	padding: 10px 10px 10px 10px;
+	border-top: 1px dotted #333;
+}
+
+#datosS #esMantiene .mantieneS div{
+	padding: 5px 0;
+	text-align: justify;
+}
+
+#datosS #esMantiene .mantieneS .m_texto a { 
+	font-size: inherit;
+	text-decoration: none;
+}
+
+#datosS #esMantiene .mantieneS .m_texto a:hover { 
+	text-decoration:underline; 
+}
+
+#datosS #botoneraS {
+	display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+#datosS #botoneraS button{
+    width: 100px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4071ba;
+    color: white;
+    /*font-size: 16px;*/
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#datosS #botoneraS button:hover{
+    background-color: #305a94;
+    transform: scale(1.05);
+}
+
+#datosS #botoneraS button:disabled{
+    background-color: #ccc; /* Cambia el color de fondo */
+    color: #666; /* Cambia el color del texto */
+    cursor: not-allowed; /* Cambia el cursor para indicar que no es clickeable */
+    opacity: 0.7; /* Hace que se vea un poco más tenue */
+}

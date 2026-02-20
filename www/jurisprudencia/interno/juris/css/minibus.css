@@ -1,0 +1,115 @@
+.caja_minibus {
+	width:98%;
+	margin: 10px auto;
+	padding: 0;
+	background-image: linear-gradient(to bottom, #809ace, #8fa6d4, #9eb2da, #adbfdf, #bdcbe5);
+	border-radius: 5px;
+	padding: 40px 20px;
+	transition:0.5s;
+	display:none; 
+
+}
+
+.cantidad { 
+	margin:10px 0; 
+	padding: 20px 20px;
+}
+
+table#miniBus thead, table#miniBus tbody {
+  /*display:table;
+  width: 100%;*/
+}
+
+table#miniBus * {
+	font-size: 14px;
+}
+
+table#miniBus {
+	border-collapse: collapse;
+  	width: 100%;
+	margin: 0;
+	
+}
+
+table#miniBus thead tr th {
+	padding: 16px 0; 
+	text-align: center;
+  	border-top: 1px solid #ddd;
+	border-bottom: 1px solid #ddd;	
+}
+
+
+table#miniBus tbody tr {
+	transition:0.5s;
+}
+
+table#miniBus tbody tr td {
+	padding: 16px 0;
+  	border-bottom: 1px solid #ddd;
+}
+
+table#miniBus tbody tr:hover {
+	background-color: #DCE3F1; 
+	cursor: pointer;
+}
+
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.t_competencia, 
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_competencia, 
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.t_tipo,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_tipo,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.t_fecha,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_fecha,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.t_expte,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_expte,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.tdnum,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_num {
+	width:10%;
+	text-align: center;
+}
+
+
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus thead tr th.t_car,
+html body#esbody div.main div#miniBuscador.caja_minibus table#miniBus tbody tr td.t_car {
+	width: 50%;
+	text-align:left;
+	padding-left: 16px;
+	
+}
+
+/*
+table#miniBus thead tr th.t_car,
+table#miniBus tbody tr td.t_car {
+	width: 50%; 
+}
+
+table#miniBus tr .t_competencia { 
+	width:9%;
+	text-align: center;
+}
+
+table#miniBus tr .t_tipo { 
+	width:7%;
+	text-align: center;
+}
+
+table#miniBus tr .t_fecha { 
+	width:8%;
+	text-align: center;
+}
+
+table#miniBus tr .t_expte { 
+	width:10%;
+	text-align: center;
+}
+
+table#miniBus thead tr th.tdnum,
+table#miniBus tbody tr td.t_num { 
+	width:5%;
+	text-align: center;
+}
+
+table#miniBus tr .t_car { 
+	width: 61%;
+	text-align:left;
+}
+*/

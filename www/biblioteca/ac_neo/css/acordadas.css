@@ -1,0 +1,51 @@
+/* CSS Document */
+*{font-family:Arial, Helvetica, sans-serif; font-size:1em; color:#000066; }
+
+h1{font-size:180%; }
+
+h1.tit{color:#316AC5; display:block; margin:5px 0; padding:5px; }
+p{display:block; margin:5px; padding:5px; text-align:justify; }
+p.estado{display:block; margin:0 ; padding:0px 5px 5px 0; text-align:right;
+border-bottom-color:#CCCCCC; border-bottom-width:2px; 
+border-bottom-style:groove; }
+p.voces{font-size:110%; }
+label{font-size:75%; color:#3300CC; color:#003D79; }
+p.datos{display:block; margin:0; padding:5px 5px 0 10px; font-size:90%; font-weight:normal; font-style:italic; }
+
+b, .gv, .pv, .nv, .gvm, p.voces{font-weight:bold; }
+.azul, .gv, p.voces, label{color:#316AC5; }
+.pv{color:#006600;}
+.nv{color:#CC0000; }
+.gvm{color:#339999;}
+p.textocompleto{text-align:right; padding:5px; }
+
+a, a:link, a:visited, a:hover{
+color:#0000FF; 
+font-weight:normal; 
+font-size:90%;
+text-decoration: none;
+}
+
+a:hover{color:#00CCFF; }
+/*p.textocompleto a, p.datos a,
+p.textocompleto a:link, p.datos a:link,
+p.textocompleto a:visited, p.datos a:visited,
+p.textocompleto a:hover, p.datos a:hover{color:#0000FF; font-weight:normal; font-size:90%;}
+p.textocompleto a:hover, p.datos a:hover{color:#00CCFF; }*/
+table{background-color:#FFFFFB;}
+.resaltado{background-color:#7FFFD4; }
+
+td span.botNav, td span.botNavD{
+border:1px solid #FFFFFF;
+background-color:#D6D6D6;
+text-decoration:none;
+padding:5px;
+font-size:90%;
+color:#0000FF;
+}
+.botNav{text-decoration:none; }
+td span.botNavD{color:#FFFFFF;}/*html body table tbody tr td a span.botNav*/
+
+p.textocompleto a{text-decoration:underline; font-size:90%; }
+
+html body table tbody tr td a span.botNav:hover{color:#00CCFF; font-weight:bold; } 

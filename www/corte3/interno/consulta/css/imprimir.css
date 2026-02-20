@@ -1,0 +1,26 @@
+*{font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#000000; }
+
+#container{width:150cm; margin:0; }
+
+#main{}
+
+a:link,a:visited,a:active{color:#0033CC; font-weight:bold; text-decoration:underline; display:none; }
+a:hover{color:#025EA8; font-weight:bold; text-decoration:underline; display:none; }
+p:first-letter{font-size:xx-large; display:none; }
+
+#respuesta{display:block; width:15cm; margin:0;  }
+
+.capa{display:block;}
+
+#esNavega{display:none; }
+#esResultado{display:block; width:15cm; margin:0; }
+
+.eti, .resp{padding:5px; }
+
+.eti{font-size:95%;}
+
+.resp, .respu{font-size:110%; font-weight:bold; text-transform:uppercase; }
+
+.text{font-size:100%; text-align:justify; }
+
+#pie{display:none;}

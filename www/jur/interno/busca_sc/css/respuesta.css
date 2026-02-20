@@ -1,0 +1,147 @@
+.hnav {
+    overflow: hidden;
+    background-color: #92CAEA;
+    background-color: #B5D3E6;
+    border-radius: 3px;
+    box-shadow: 5px 5px 5px 0px rgba(149, 149, 149, 0.75);
+    -webkit-box-shadow: 5px 5px 5px 0px rgba(149, 149, 149, 0.75);
+    -moz-box-shadow: 5px 5px 5px 0px rgba(149,149,149,0.75);
+    margin-bottom: 10px;
+}
+
+
+.hnav a {
+  float: left;
+  color: #000000;
+  text-align: center;
+  padding: 8px 10px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.hnav a:hover,
+.hnav a.active {
+  border-radius: 3px;
+  background-color: #2896D5;
+  color: #FFFFFF !important;
+}
+
+
+.hnav a.nohabil {
+	cursor:default;
+}
+
+.hnav a.nohabil:hover {
+  border-radius: 0;
+  background-color: transparent;
+  color: #000000 !important;
+
+}
+
+
+#sql { display: none; color:#FFF; background-color:#FFF; }
+
+.div_fijo{
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  background-color:#F1FAFC;  
+}
+
+.div_fijo:empty {
+    padding: 0;
+}
+
+.div_fijo:not(:empty) {   
+  padding: 5px 5px 5px 5px;
+}
+	
+#navPagination .navegadorReg button {
+	width: 24%;
+	text-align: center;
+	padding: 2px 0;
+	border: 1px solid #0064AA;
+	color: #0064AA;
+	background-color:#FFF;
+	border-radius:4px;
+}
+
+#navPagination .navegadorReg button:hover {
+	color: #FFFFFF;
+	background-color: #0064AA;
+}
+
+#navPagination .navegadorReg button:disabled,
+#navPagination .navegadorReg button[disabled]{
+  border: 1px solid #999999;
+  background-color: #F0F2F2;
+  color: #666666;
+}
+
+#navPagination .navegadorReg button i {
+	color: inherit; 
+}
+
+#navPagination .navegadorReg .info {
+	padding: 8px 0;
+	font-size:14px;
+}
+
+#losSumarios .ficha {
+	font-size:15px;
+	margin: 10px 5px;
+	padding: 10px 10px;
+	border-bottom: 1px dotted #000000;	
+}
+
+#losSumarios .ficha .eti{
+	font-size:small;
+
+}
+
+#losSumarios .ficha .linea {
+	padding: 5px 0;
+}
+
+#losSumarios .ficha  a {
+	font-style: italic;
+	color: #1076ab;
+	color: #0064AA;
+}
+
+#losSumarios .ficha a:hover {
+	color: #0064AA;
+	text-decoration: underline;
+}
+
+#losSumarios .ficha .causa {
+	padding: 5px 0;
+}
+
+#losSumarios .ficha .causa a {
+	font-size: 14px;
+	font-weight: bold;		
+}
+
+#losSumarios .ficha span.eti { 
+	margin-right: 5px;
+}
+
+@media (max-width: 768px) {
+	#navPagination .navegadorReg button {
+		width: 20%;
+	}
+	
+	#navPagination .navegadorReg button span {
+		display:none; 
+	}
+	
+	#navPagination .navegadorReg .info{
+		text-align: left !important;
+	}
+	
+	#losSumarios .ficha {
+		font-size: 14px !important;
+		line-height: 1 !important; 
+	}
+}

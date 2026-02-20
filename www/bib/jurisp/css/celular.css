@@ -1,0 +1,246 @@
+
+@media only screen and (max-width: 600px) {
+	
+	.flex-container {
+		flex-direction: column;
+		width:100%;
+	}
+	.flex-container > a {
+		width:99%;
+		margin:2px auto;		
+		padding: 10px 0 !important;
+		font-size:14px !important;
+		font-weight: 500 !important;
+		box-shadow:none !important;
+		border-radius: 5px !important;
+	}
+	.flex-container > a.active:after{
+		display:none;
+	}
+	
+	
+	.main{padding:5px; }
+	
+
+/* Menú contextual */
+
+	.context-menu__link,
+	.context-menu__nohabil {
+		font-size:14px !important;
+	}
+	
+	.context-menu__link i,
+	.context-menu__nohabil i {
+		display: none; 
+	}
+
+
+/* Formulario de búsqueda */
+	
+	.formulario label,
+	.formulario input.x,
+	.formulario #dFecha,
+	.formulario #dUbi,
+	.formulario #dNormativa,
+	#esRespuesta .navegadorReg .btn .boteti,
+	#esRespuesta .ficha .materia {
+		display:none;
+	}
+	
+	.formulario,
+	.formulario *,
+	.formulario #elTe * {font-size:14px !important; }
+	
+	
+/* Loader */
+	
+	.contiene_loader span {font-size:14px !important; }
+	
+	/*
+	ul.sidebar li a {
+		font-size:12px !important;
+		line-height:1.5 !important;
+		margin: 5px auto !important; 
+	}
+
+	
+	ul.sidebar li a.active::after {
+		border-color: transparent transparent transparent transparent;
+	}
+*/
+
+
+/* Respuesta */
+	#esRespuesta,
+	#esRespuesta * {
+		font-size:14px !important; 
+	}
+	
+	
+	
+	#esRespuesta {
+		width:100%;
+		padding:0;
+		margin:0;
+	}
+
+	
+	#esRespuesta .navegadorReg .btn {
+		/*font-size: 14px;*/
+		padding: 6px 12px !important;
+	}
+	
+	#esRespuesta .navegadorReg .btn i {
+		/*font-size: 14px !important;*/
+	}
+	
+	#esRespuesta .navegadorReg .der, 
+	#esRespuesta .ficha * {
+		text-align:left !important; 
+	}
+	
+	#esRespuesta .infoReg *,
+	#esRespuesta .ficha * {
+		/*font-size: 14px !important;*/
+	}
+	
+	#esRespuesta .ficha {
+		padding: 20px 5px 20px 30px !important;
+		/*letter-spacing: -0.5px;*/
+		word-spacing: -0.5px;
+	}
+	
+	#esRespuesta .ficha .nimp{
+		padding:10px 0; 
+	}
+	
+	#esRespuesta .todasfichas .ficha .enlace a.linkfallo {	
+		display: block !important;
+		margin: 10px 0 !important;
+		padding: 5px 0 !important;
+		background-color: transparent !important;
+		border: none;
+		border-radius: 0 !important;
+		box-shadow:none !important;
+		/*color: #0072bb;*/
+		color: var(--color_celeste);
+	}
+	
+	#esRespuesta .todasfichas .ficha .enlace a.linkfallo:hover {
+		background: #3cb0fd;
+		background-image: none !important;
+		text-decoration: underline !important;	
+		color: var(--color_celeste) !important; 
+	}
+	
+/* Barra Lateral */	
+	
+	
+	#barraLateral #menuLateral {
+		top: 15%;
+	}
+	
+	#barraLateral #menuLateral a{
+		left: -80px !important;
+		transition: 0.3s;
+		padding: 10px;
+		width: 110px;
+		text-decoration: none;
+		font-size: 14px !important;
+		/*border-radius: 0 3px 3px 0;*/
+	}
+/*	
+	#barraLateral #menuLateral a i {
+		font-size:14px; 
+	}
+*/
+
+	#barraLateral #menuLateral a#b_subir {
+	  	top: 20px;
+	}
+	
+	#barraLateral #menuLateral a#b_seleccion {
+	  	top: 58px;
+	}
+	
+	#barraLateral #menuLateral a#b_bajar {
+	  	top: 96px;
+	}
+
+	
+	#barraLateral #menuLateral a:hover{
+		left:-80px !important;
+	}
+
+/* Modal */
+	.modal-content{
+		height:95% !important;
+	}
+	
+	#sonElegidos.modal-body,
+	.modal-body *  {
+		font-size: 14px !important;
+		text-align:left !important;
+	}
+	
+	.modal-body {
+		padding: 0 !important;
+	}
+	
+	#sonElegidos.modal-body .selfs .causaS{
+		
+	}
+	
+	
+	#sonElegidos.modal-body .selfs a.noelige,
+	#sonElegidos.modal-body .selfs .fichaS a.noelige {
+		position: relative !important;
+		margin:5px 0 !important;
+		right:inherit !important;
+		top:inherit !important;
+	}
+	
+	#sonElegidos.modal-body .selfs .fichaS {
+		padding: 20px 0 !important;
+	}
+	
+	
+	#ventanaTe {
+		width:60%;
+	}
+	
+	#ventanaTe #listaTe {
+		padding: 10px !important;
+	}
+	
+	#ventanaTe #listaTe a {
+		font-size: 14px !important;
+	}
+	
+}
+
+
+/* FORMULARIO 
+@media screen and (max-width: 600px) {	
+	.formulario label{display:none; }
+	input.w20{width:100%; }
+	input[type="button"]:hover{border:0 !important; }
+	.btn {
+		padding: 10px 15px; 
+ 		font-size: 14px !important; 
+	}
+	
+}
+*/
+
+/* MODAL 
+
+@media only screen and (max-width: 600px) {
+	
+	* {
+		font-size: 15px !important; 
+	}
+	
+}
+*/ 
+

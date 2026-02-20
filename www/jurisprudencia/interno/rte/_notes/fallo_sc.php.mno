@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_bTribunal" value="name:id_tribunal;datatype:int,name:nomenclador;datatype:string,name:juzgado;datatype:string,name:circunscripcion;datatype:string,name:circ;datatype:string,name:breve;datatype:string,name:tipo_trib;datatype:string,name:codigo;datatype:string,name:orden;datatype:int" />
+</info>

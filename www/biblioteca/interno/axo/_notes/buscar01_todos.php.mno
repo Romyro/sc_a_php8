@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_Recordset1" value="name:editorial;datatype:string" />
+	<infoitem key="UD_bUnidades" value="name:id_unidad;datatype:int,name:inventario;datatype:int,name:id_ejemplar;datatype:int,name:ubicacion;datatype:blob,name:estado;datatype:blob,name:un_fealta;datatype:datetime,name:un_febaja;datatype:datetime,name:motivo;datatype:blob" />
+	<infoitem key="UD_bPrestamos" value="name:id_prestamos;datatype:int,name:id_ejemplar;datatype:int,name:inventario;datatype:int,name:nombre;datatype:string,name:domicilio;datatype:string,name:cargo;datatype:string,name:telefono;datatype:int,name:f_prestamo;datatype:date,name:f_devolucion;datatype:date" />
+	<infoitem key="UD_bIndices" value="name:id_indice;datatype:int,name:inventario;datatype:int,name:a_autor;datatype:string,name:in_titulo;datatype:string,name:tema;datatype:string,name:completo;datatype:blob,name:pagina;datatype:int,name:id_ejemplar;datatype:int,name:in_fealta;datatype:datetime" />
+	<infoitem key="UD_pruebba" value="name:id_norma;datatype:int,name:norma;datatype:string,name:numero;datatype:string,name:descripcion;datatype:string" />
+</info>

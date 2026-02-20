@@ -1,0 +1,16 @@
+@charset "iso-8859-1";
+
+#cuerpo{
+border-style: solid;	/* explicitly defined within eact selector in 
+				   case you want change border styles (to mix 
+				   it up) between elements */
+border-width: 0 1px;	/* puts a border on the left and right sides of
+				   the page. #arriba and #pie will handle 
+				   the top and bottom borders */
+}
+/*.vnav{border:2px solid #C3C38D; }*/
+.hnav{border-style: solid; border-width: 0 0 1px 0; }
+#pie{
+border-style: solid;
+border-width: 1px 0;	/* handles the top of the pie section and the bottom of the entire layout */
+}

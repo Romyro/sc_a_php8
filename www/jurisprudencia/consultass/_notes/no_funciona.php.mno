@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_Camara_fallos" value="name:total_fallos;datatype:integer" />
+	<infoitem key="UD_Camara_sumarios" value="name:total_sumarios;datatype:integer" />
+	<infoitem key="UD_Corte_fallos" value="name:total_fallos;datatype:integer" />
+	<infoitem key="UD_Corte_sumarios" value="name:total_sumarios;datatype:integer" />
+	<infoitem key="UD_Digesto_AC" value="name:count(*);datatype:integer" />
+	<infoitem key="UD_Digesto_resoluciones" value="name:count(*);datatype:integer" />
+	<infoitem key="UD_Digesto_autos" value="name:count(*);datatype:integer" />
+	<infoitem key="UD_usuarios" value="name:id;datatype:integer,name:nombre;datatype:varchar,name:documento;datatype:varchar" />
+</info>

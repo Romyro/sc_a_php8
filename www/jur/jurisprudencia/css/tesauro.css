@@ -1,0 +1,47 @@
+
+#ventanaTe {
+	display:none;
+	position: absolute;
+	z-index: 9;
+	background-color: #f9f9f9;	
+	border: 1px solid #d3d3d3;
+	width:30%;
+	right:1%;
+}
+
+#ventanaTe .movilTop {
+/*  padding: 10px;*/
+  cursor: move;
+  z-index: 10;
+/*  background-color:#0F63AB;*/
+  background-color: var(--color_azul);
+  color: #FFFFFF;
+}
+
+#ventanaTe #listaTe{
+	height:300px;
+	padding:10px 20px;
+	overflow:auto;
+
+}
+
+#ventanaTe #listaTe a{
+	display:block;
+	padding:5px 0;
+	text-decoration:none;
+	color: var(--color_azul);
+	
+}
+
+#ventanaTe #listaTe a:hover{}
+
+
+
+a.noT{
+	color:#F00; 
+	text-decoration:none;	
+}
+
+a.noT:hover{
+	font-weight:bold; 
+}

@@ -1,0 +1,23 @@
+/* CSS Document */
+
+
+html body div#contenedor div#top div.subcolumns{
+height:100%;
+}
+
+
+#letralogo{
+text-align:right;
+padding:3% 2% 1% 1%;
+}
+
+#letralogo span#bib,
+#letralogo span#pod{
+font-weight:bold;
+line-height:92%;
+color:#FFFFFF;
+}
+
+#letralogo span#bib{font-size:210%;}
+
+#letralogo span#pod{font-size:180%;}

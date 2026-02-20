@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_fallos" value="name:id;datatype:integer,name:fallo;datatype:varchar,name:relacionados;datatype:varchar,name:fecha;datatype:date,name:expediente;datatype:varchar,name:actor;datatype:varchar,name:demandado;datatype:varchar,name:objeto;datatype:varchar,name:magistrados;datatype:varchar,name:disidentes;datatype:varchar,name:referencias;datatype:varchar,name:publicacion;datatype:varchar,name:instancia;datatype:varchar,name:sala;datatype:char,name:circunscripcion;datatype:char,name:tipo;datatype:varchar,name:libro;datatype:varchar,name:fojas;datatype:char,name:alta;datatype:datetime" />
+	<infoitem key="UD_Oref" value="name:id;datatype:integer,name:id_fallo;datatype:integer,name:libro;datatype:char,name:fojas;datatype:char" />
+</info>

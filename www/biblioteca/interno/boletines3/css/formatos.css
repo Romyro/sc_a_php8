@@ -1,0 +1,126 @@
+@media screen, projection{
+
+a.ayuda{font-weight:bold; font-size:16px; padding:5px; margin:0px; background-color:#F9F9F9; text-decoration:none; color:#000000; }
+
+h4{
+display:block;
+margin:0px;
+padding:5px 20px;
+background-color: #F9F9F9;
+border: 1px solid #F3F3F3;
+
+}
+
+#esCargar, #esListado{
+border:1px solid #CCC;
+margin:0 10px 10px 10px;
+padding:0;
+display:block;
+color:#084C8D; 
+}
+
+#esCargar form div#dFec{margin-top:15px; }
+
+#esTit{
+border:0px solid #CCC;
+border-bottom:6px solid #F2693C;
+margin:11px 10px 0 10px;
+padding:5px 5px 5px 5px;
+color:#2786C8;
+}
+
+
+#esListado div.verlista{
+margin:0;
+text-align:right;
+padding:5px 5px 5px 0;
+background-color:#EEEEEE;
+border-bottom:2px solid #CCCCCC;
+}
+
+#esListadoD ul, #esListado ul{
+padding:15px 10px 10px 25px; 
+border: 1px solid #F3F3F3;
+}
+
+/*#esListado ul{padding:15px 0px 15px 15px;}*/
+
+#esListado ul li.titvoces, 
+#esListadoD ul li.titvoces{
+font-weight:bold;
+padding-bottom:5px;
+margin:0;
+}
+
+#esListado ul li.titvoces b, 
+#esListadoD ul li.titvoces b{
+color:#000066;
+font-size:112.5%; /*18px*/
+}
+
+#esListado ul li,
+#esListadoD ul li{
+text-align:justify;
+margin-left:15px;
+font-size:93.8%;/*15px*/
+}
+
+#esListado ul li a, #esListadoD ul li a,
+#esListado ul li a:link,#esListadoD ul li a:link,
+#esListado ul li a:visited, #esListadoD ul li a:visited,
+#esListado ul li a:hover, #esListadoD ul li a:hover{
+font-size:81.3%;
+text-decoration:underline;
+color:#0000FF;
+}
+
+#esListado ul li a:hover,
+#esListadoD ul li a:hover{font-weight:bold;}
+
+#esListado ul li.link01, 
+#esListadoD ul li.link01{text-align:left; }
+
+#esListado ul li.link01 a
+/*,#esListadoD ul li.link01 a*/{font-size:87.5%; }
+
+#esListado .vetexto{
+margin:10px 0;
+padding:10px 5px;
+border-top: 1px solid #D9D9D9;
+text-align:justify;
+background-color:#F5F5F5;
+}
+
+
+div.subir{
+text-align:right;
+font-size:75%;
+font-weight:bold;
+border:1px solid #F3F3F3;
+border-bottom:0px;
+border-top:0px;
+padding:5px;
+}
+
+div.subir a{
+font-size:100%;
+color:#0000FF;
+text-decoration:none;
+}
+
+div.subir a:hover{text-decoration:underline; font-size:110%; }
+
+h5{color:#F37A1F; padding-left:20px; font-weight:bold; font-size:16px; }
+
+h6{
+display: block;
+padding: 30px 0 30px 20px;
+text-decoration: underline;
+border-left:1px solid #F3F3F3;
+border-right:1px solid #F3F3F3;
+border-top:1px solid #F3F3F3;
+color:#F37A1F;
+}
+#esListado ul li{
+/*font-size:93.8%;15px*/
+}

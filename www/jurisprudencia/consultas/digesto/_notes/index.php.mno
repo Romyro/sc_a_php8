@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_thesauro" value="name:thesauro;datatype:char,name:total;datatype:bigint" />
+	<infoitem key="UD_Taco" value="name:Ultima;datatype:varchar,name:Total;datatype:integer" />
+	<infoitem key="UD_Trep" value="name:Ultima;datatype:varchar,name:Total;datatype:integer" />
+	<infoitem key="UD_Trea" value="name:Ultima;datatype:varchar,name:Total;datatype:integer" />
+	<infoitem key="UD_Taua" value="name:Ultima;datatype:varchar,name:Total;datatype:integer" />
+	<infoitem key="UD_tautos" value="name:VPpal;datatype:varchar,name:total;datatype:integer" />
+</info>

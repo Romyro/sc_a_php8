@@ -1,0 +1,42 @@
+/* CSS Document */
+*{font-size:16px; font-family:Arial, Helvetica, sans-serif; }
+
+#contenedor{
+width:100%;
+margin:10px auto;
+background-color:#fff;
+color:#333;
+border:1px solid gray;
+line-height:130%;
+}
+
+#top{
+background-color:#ddd;
+background-color:#FBFBFA;
+background-color:#4F636C;
+background-color:transparent; background-color:#0E3D4D; 
+background-image:url(/biblioteca/interno/inicio/images/top2.png);
+background-repeat:repeat-x;
+/*height:138px;*/
+}
+
+
+#izquierda{
+float:left;
+width:160px;
+margin:0;
+padding:1em 0.5em;
+}
+
+#derecha{
+margin-left: 200px;
+border-left: 1px solid gray;
+padding:0em;
+/*max-width: 40em;*/
+}
+
+#footer{
+clear: both;
+margin:0;
+padding: .5em;
+}

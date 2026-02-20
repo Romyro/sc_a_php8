@@ -1,0 +1,15 @@
+/* Like banner.css, but with different color.
+ * Use for public Overview and related pages.
+ *
+ * Author: Bert Bos <bert@w3.org>
+ * Created: 26 July 2000
+ * Version: $Id: banner-o.css,v 1.4 2000/09/07 15:50:30 bbos Exp $
+ */
+@import "banner.css";
+
+/* Override the colors */
+div.banner p { background-color: #900; border-color: #900 }
+div.banner a, div.banner em { border-top-color: #900 }
+
+/* Hide from NS4 (there is a higher-specificity rule in banner.css) */
+div.banner { display: none }

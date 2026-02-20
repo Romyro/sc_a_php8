@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_Referencias" value="name:id_fallo;datatype:integer,name:relaciona;datatype:char" />
+	<infoitem key="UD_Rfinal" value="name:id_fallo;datatype:integer,name:libro;datatype:char,name:fojas;datatype:char" />
+</info>

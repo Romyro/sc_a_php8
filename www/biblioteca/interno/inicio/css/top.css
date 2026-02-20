@@ -1,0 +1,25 @@
+/* CSS Document */
+#escudo, #letras{
+margin:0;
+padding:0;
+height:140px;
+background-repeat:no-repeat;
+}
+
+#escudo{
+width:26%;
+float:left;
+background-image:url(/biblioteca/interno/inicio/images/escmza.gif);
+/*background-image:url(/biblioteca/interno/inicio/images/escblancoyneg.gif);*/
+/*background-image:url("/biblioteca/interno/inicio/images/escudo_trans.gif");*/
+background-position:center top;
+}
+
+#letras{
+float:right;
+width:74%; 
+background-image:url(/biblioteca/interno/inicio/images/letras3.gif);
+background-position:30px 30px;
+}
+
+/*#letras .logo{margin-left:15px;  }*/

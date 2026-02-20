@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_Unidades" value="name:id_unidad;datatype:int,name:inventario;datatype:int,name:id_ejemplar;datatype:int,name:ubicacion;datatype:blob,name:estado;datatype:blob,name:un_fealta;datatype:datetime,name:un_febaja;datatype:datetime,name:motivo;datatype:blob" />
+	<infoitem key="UD_Ejemplares" value="name:id_ejemplar;datatype:int,name:inventario;datatype:int,name:tipo;datatype:blob,name:tomo;datatype:blob,name:titulo;datatype:string,name:autor;datatype:blob,name:editorial;datatype:string,name:ano;datatype:year,name:paginas;datatype:int,name:ubica;datatype:string,name:unidades;datatype:int,name:isbn;datatype:string,name:direccion;datatype:string,name:coordinacion;datatype:string,name:ej_observaciones;datatype:string,name:ej_fealta;datatype:datetime,name:estado;datatype:blob,name:revista;datatype:string" />
+	<infoitem key="UD_lasBajas" value="name:id_unidad;datatype:int,name:inventario;datatype:int,name:id_ejemplar;datatype:int,name:ubicacion;datatype:blob,name:estado;datatype:blob,name:un_fealta;datatype:datetime,name:un_febaja;datatype:datetime,name:motivo;datatype:blob" />
+</info>

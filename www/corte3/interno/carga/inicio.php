@@ -1,0 +1,81 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+	<link rel="stylesheet" type="text/css" href="css/estilo.css" media="screen"/>
+	<script language="javascript" type="text/javascript" src="funciones/inicio.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/ajax.js"></script>
+	<script language="javascript" type="text/javascript" src="funciones/fallo.js"></script>
+	<!----CALENDARIO---->
+	<link rel="stylesheet" type="text/css" media="all" href="../calendario/calendar-green.css" title="win2k-cold-1" />
+	<script type="text/javascript" src="../calendario/calendar.js"></script>
+	<script type="text/javascript" src="../calendario/calendar-es.js"></script>
+	<script type="text/javascript" src="../calendario/calendar-setup.js"></script>	
+	<!--FIN CALENDARIO-->
+	<title>JURISPRUDENCIA - SUPREMA CORTE - CARGA</title>
+</head>
+
+<body>
+	<div id="container">
+		<div id="main">
+			<div id="sonDatos">
+				<form action="" method="get" name="f1">
+				<table width="100%"  border="0" cellspacing="0" cellpadding="0">
+				  <tr>
+					<td width="17%" class="celTit">Fecha:</td>
+					<td width="83%">
+						<input name="fecha" type="text" id="fecha" readonly="" />
+				    	<input type="button" id="lanzador" value="..." style="height:auto; width:auto" />					
+					</td>
+				  </tr>
+				  <tr>
+					<td class="celTit">N&ordm; de Expte.:</td>
+					<!--<td><input name="numero" type="text" class="texto" id="numero" onKeyPress="return acceptNum(event)"></td>-->
+					<td><input name="numero" type="text" class="texto" id="numero" ></td>
+				  </tr>
+				  <tr>
+					<td class="celTit">Tipo:</td>
+					<td>
+						<select name="tipo" id="tipo">
+						  <option value="0" selected>Seleccionar</option>
+						  <option value="S">Sentencia</option>
+						  <option value="P">Plenario</option>
+						  <option value="CP">Corte en Pleno</option>
+						  <option value="A">Auto</option>							
+						</select>
+					</td>
+				  </tr>
+				  <tr>
+					<td colspan="2">&nbsp;</td>
+				  </tr>
+				  <tr>
+					<td colspan="2" align="center">
+						<input name="bAceptar" type="button" class="boton" id="bAceptar" value="Aceptar" onClick="validaInicio();">
+						<input name="bBorrar" type="button" class="boton" id="bBorrar" value="Borrar" onClick="borraInicio();">
+					</td>
+				  </tr>
+				  <tr>
+					<td colspan="2">&nbsp;</td>
+				  </tr>
+				</table>		
+				</form><!--f1-->
+				<form action="" method="get" name="f2" id="f2">
+					<input name="id" type="text" id="id">					
+				</form><!--f2-->
+				
+			</div><!--sonDatos-->
+		</div><!--main-->
+		
+		<div id="sidebar">&nbsp;</div>
+		
+		<div id="footer">pie</div>
+	</div><!--container-->
+</body>
+</html>
+<script language="javascript" type="text/javascript">
+Calendar.setup({
+	inputField     :    "fecha",      // id del campo de texto
+	ifFormat       :    "%d/%m/%Y",  // formato de la fecha, cuando se escriba en el campo de texto
+	button         :    "lanzador"   // el id del botón que lanzará el calendario
+});
+</script>

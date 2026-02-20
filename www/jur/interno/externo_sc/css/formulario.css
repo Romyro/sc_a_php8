@@ -1,0 +1,94 @@
+.formulario {
+	border-radius: 5px;
+	/*border: 1px solid #456AB3;*/
+	padding: 20px 20px;
+	margin:20px auto;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+	border: 1px solid #dee2e6; /* Borde gris claro para las tarjetas */
+	
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input[type=text], 
+input[type=number], 
+textarea {
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	resize: vertical;
+}
+
+input[type=date],
+select {
+	width: 100%;
+	padding: 11px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	resize: vertical;
+}
+label {
+	padding: 12px 12px 12px 0;
+	display: inline-block;
+}
+
+button {
+	/*padding: 12px 20px;
+	border: none;  
+	border-radius: 5px;*/
+}
+
+input[type=submit] {
+	background-color: #04AA6D;
+	color: white;
+	padding: 12px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+
+input[type=submit]:hover {
+	background-color: #45a049;
+}
+
+.cerrarIcono {
+	position: absolute; /* Posiciona el icono en relación al div */
+	top: 15px;          /* Ubicación desde la parte superior */
+	right: 20px;        /* Ubicación desde el lado derecho */
+	font-size: 24px;    /* Tamaño del icono */
+	color: #607d8b;     /* Color base del icono */
+	cursor: pointer;    /* Cambia el cursor al pasar sobre el icono */
+	background-color: transparent; /* Fondo transparente */
+	transition: color 0.3s ease, transform 0.3s ease; /* Efectos de transición */
+}
+
+.cerrarIcono:hover {
+	color: #000000;     /* Cambia el color */
+	transform: scale(1.2); /* Aumenta ligeramente el tamaño */
+}
+
+
+button.btnx,
+button.btnb {
+	width: 30px; /* Ancho del botón cuadrado */
+	height: 40px; /* Alto del botón cuadrado */
+	border: none; /* Sin bordes */
+	border-radius: 4px; /* Esquinas ligeramente redondeadas */
+	/* background-color: #9fb5d7; Color de fondo del botón */
+	 /*color: white; Color del icono o texto */
+	cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+	box-sizing: border-box; /* Asegura que el borde y el padding no afecten el tamaño total */
+	display: flex; /* Para centrar el contenido dentro del botón */
+	align-items: center;
+	justify-content: center;
+	transition: background-color 0.3s ease, transform 0.3s ease; /* Transición suave */
+}
+
+/* Efecto al pasar el mouse */
+button.btnx:hover,
+button.btnb:hover {
+	/*background-color: #7e9dc0;  Un tono más oscuro para el hover */
+	color: #DB3545;
+	/* transform: scale(1.1); Aumenta ligeramente el tamaño al pasar el mouse */
+}

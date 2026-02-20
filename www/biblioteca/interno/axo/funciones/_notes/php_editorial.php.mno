@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_sqlConsultar" value="name:id_autor;datatype:int,name:apellido;datatype:string,name:nombre;datatype:string,name:falta;datatype:datetime" />
+	<infoitem key="UD_bEditorial" value="name:id_editorial;datatype:int,name:editorial;datatype:string" />
+</info>

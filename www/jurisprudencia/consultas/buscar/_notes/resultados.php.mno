@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_Ref_corte" value="name:id;datatype:integer,name:norma;datatype:char,name:numero;datatype:varchar,name:articulo;datatype:varchar,name:tipo;datatype:varchar,name:ano;datatype:varchar,name:inciso;datatype:varchar,name:provincia;datatype:char,name:sumario;datatype:integer" />
+	<infoitem key="UD_ORef" value="name:id;datatype:integer,name:id_fallo;datatype:integer,name:libro;datatype:varchar,name:fojas;datatype:varchar,name:observaciones;datatype:varchar" />
+</info>

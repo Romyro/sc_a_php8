@@ -1,0 +1,3 @@
+'Reg.N§: ',mfn(5),/'Lista Diaria del: ',v02^d,'-',v02^m,'-',v02^f,'.-',/'Tribuna
+l : ',v01," - Sec.: "v08,/'Car tula : ',v03,' ',v04,/'Prove¡do : ',v09,/'-------
+----------',/

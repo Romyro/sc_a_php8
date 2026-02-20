@@ -1,0 +1,177 @@
+
+@media screen {
+body {
+    margin: 0;
+    padding: 0;
+    width: 780px;
+}
+
+#esBoleta {
+	display:block;
+    border: 1px solid #C0C0C0;
+    margin: 5px auto;
+    padding: 5px;
+    width: 90%;
+	background-color:#FFFFFF;
+}
+
+#logo {
+    margin: 5px 0 0 0;
+	text-align:center;	
+}
+#logo img{display:none; }
+
+
+#esBoleta h1{font-size:100%; }
+
+.sublista {
+    border-bottom: 1px solid #C0C0C0;
+    font-weight: bold;
+    overflow: hidden;
+    padding: 0.5% 1%;
+    text-align: left;
+    width: 98%;
+}
+
+#esBoleta #encabezado .sublista div label{
+font-size:11px; color:#000000; font-weight:bold;
+}
+
+#esBoleta #sonElegidos .sublista div{font-size:14px; font-weight:bold; }
+#esBoleta #sonElegidos .sublista div div.masdatos{font-size:12px; font-weight:bold; }
+#esBoleta #sonElegidos .sublista div div.masdatos label{font-weight:normal; color:#000000; }
+
+#esBoleta #sonElegidos .sublista div.c10r{text-align:center; }
+html body div#esVentana div#esBoleta div#sonElegidos div#s1.sublista div.c10r a{color:#FF0000; cursor:move; }
+
+/*
+#encabezado {
+    margin: 10px 0 0;
+    padding: 5px;
+}
+#sonUnidades {
+    padding: 5px 0;
+}
+
+
+
+
+
+#esUsuario {
+    border-top: 1px solid #C0C0C0;
+    margin: 5px 0 0;
+    padding: 5px 0;
+}
+#esFecha {
+    border-top: 3px solid #C0C0C0;
+    margin: 10px 0 5px;
+    padding: 5px 10px;
+    text-align: right;
+}
+*/
+
+/*
+#esFirma label {
+    border-top: 2px dotted #000000;
+    display: block;
+    margin: 30px auto;
+    width: 30%;
+}
+*/
+}
+@media print {
+#contenedor {
+display:none;
+   /* border: 1px solid #000000;*/
+}
+
+
+#logo {
+    margin: 5px 0 0 0;
+	text-align:center;
+}
+
+#logo p.bib{
+	border-bottom: 3px solid #C0C0C0;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 30px 30px 5px;
+    padding: 1px 0 10px;
+}
+
+#logo p.subt{
+font-size: 12px;
+    font-weight: normal;
+    margin: 5px 30px 10px;
+    padding: 1px 5px;
+}
+/*
+
+
+
+#top {
+    margin: 0 0 0.2cm;
+    padding: 0;
+}
+#encabezado {
+    margin: 0.1cm 0 0;
+    padding: 0.2cm 0 0.1cm;
+}
+#sonUnidades {
+    margin: 0.1cm 0 0;
+    padding: 1% 0;
+}
+#esUsuario {
+    border-top: 1px solid #C0C0C0;
+    padding: 1% 0;
+}
+#esFecha {
+    border-top: 3px solid #C0C0C0;
+    padding: 1% 0;
+    text-align: right;
+}
+.sublista {
+    border-bottom: 1.5px solid #C0C0C0;
+    font-weight: bold;
+    overflow: hidden;
+    padding: 0.2cm;
+    text-align: left;
+    width: 98%;
+}
+#esFirma label {
+    border-top: 0.09cm dotted #000000;
+    display: block;
+    margin: 2cm auto 0.3cm;
+    width: 30%;
+}
+a {
+    background: none repeat scroll 0 0 #FFFFFF;
+    color: #000000;
+    text-decoration: none;
+}
+h1, h2, h3 {
+    background: none repeat scroll 0 0 #FFFFFF;
+    border-bottom: 1px solid #808080;
+    color: #000000;
+    padding-bottom: 1px;
+}
+DIV.adbanner {
+    display: none;
+}
+#top p.bib {
+    border-bottom: 3px solid #C0C0C0;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 30px 30px 5px;
+    padding: 1px 0 10px;
+}
+#top p.subt {
+    font-size: 12px;
+    font-weight: normal;
+    margin: 5px 30px 10px;
+    padding: 1px 5px;
+}
+
+*/
+}
+

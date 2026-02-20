@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>13-02847996-9</title>
+
+<style>
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; box-sizing:border-box; }
+body{margin:10px 30px; }
+p{text-align:justify; font-size:15px; line-height:150%; padding:10px 15px; }
+</style>
+</head>
+
+
+<body>
+<p>CUIJ: 13-02847996-9((012174-11040301))<br>
+QUERELLA RIVAS GATTARI PEDRO ALEJANDRO C/ TOBARES VIDELA ALEJANDRO, FERNANDEZ FARIAS MIGUEL ADRI&Aacute;N Y MARTIN ZAPATA FABIANA LORENA S/ CALUMNIAS (143807) P/ RECURSO EXT. DE CASACI&Oacute;N<br>*102870432*</p>
+<p>&nbsp;</p>
+<p>En Mendoza, a los quince d&iacute;as del mes de mayo del a&ntilde;o dos mil diecinueve, reunida la Sala Segunda de la Excelent&iacute;sima Suprema Corte de Justicia en acuerdo ordinario, tom&oacute; en consideraci&oacute;n para dictar sentencia definitiva la causa n&deg;<b>13-02847996-9</b>, caratulada &ldquo;<b>Querella Rivas Gattari, Pedro Alejandro c/ Tobares Videla, Alejandro y ots. s/ casaci&oacute;n&rdquo;</b>.</p>
+<p>De conformidad con lo determinado en audiencia de deliberaci&oacute;n qued&oacute; establecido el siguiente orden de votaci&oacute;n de la causa por parte de los se&ntilde;ores ministros del Tribunal: primero, <b>Dr. Jos&eacute; V. Valerio,</b> segundo <b>Dr. Omar A. Palermo</b>, y tercero <b>Dr. Mario D. Adaro.</b></p>
+<p>El querellante Pedro Alejandro Rivas Gattari, con el patrocinio del Dr. Lucas Lecour, interpone recurso de casaci&oacute;n contra la sentencia N&deg; 4.577, en cuanto dispuso sobreseer definitivamente a Nicol&aacute;s Alejandro Tobares Videla, Miguel Adri&aacute;n Fern&aacute;ndez Far&iacute;as y Fabiana Lorena Mart&iacute;n Zapata, por prescripci&oacute;n de la acci&oacute;n penal por el delito de calumnias (arts. 25.990, 67 y 109 del C.P.; y art. 373 del CPP); pronunciamiento dictado en autos N&deg; 143.807 por el Primer Juzgado Correccional de esta Primera Circunscripci&oacute;n Judicial.</p>
+<p>De conformidad con lo establecido por el art&iacute;culo 160 de la Constituci&oacute;n de la Provincia, esta Sala se plantea las siguientes cuestiones a resolver:</p>
+<p><b>Primera:</b> &iquest;Es procedente el recurso interpuesto?</p>
+<p><b>Segunda:</b> En su caso, &iquest;qu&eacute; soluci&oacute;n corresponde?</p>
+<p><b>Tercera:</b> Pronunciamiento sobre costas</p>
+<p><b>Sobre la primera cuesti&oacute;n, el Dr. Jos&eacute; V. Valerio dijo:</b></p>
+<p><b>I.- Resoluci&oacute;n recurrida</b></p>
+<p>El tribunal <i>a quo</i>dispuso el sobreseimiento cuestionado por entender que hab&iacute;a operado en la presente causa la prescripci&oacute;n de la acci&oacute;n penal, en virtud de lo dispuesto por el art. 67 del CP, conforme ley 25.990. Para decidir de tal modo, el sentenciante consider&oacute; que el &uacute;ltimo acto con capacidad interruptiva de la prescripci&oacute;n lo constituye el decreto de fs. 247, de fecha 18 de diciembre de 2.012 (resoluci&oacute;n de fs. 274).</p>
+<p><b>II.- Recurso de casaci&oacute;n</b></p>
+<p>El recurrente promueve su impugnaci&oacute;n a tenor de lo dispuesto por el art. 475, incisos 1&deg; y 2&deg; del CPP, por considerar que existen vicios <i>in iudicando</i>y vicios <i>in procedendo</i>en la resoluci&oacute;n que cuestiona.</p>
+<p>a) Vicios sustantivos. Interpretaci&oacute;n <i>contra legem</i> del art. 67 del C&oacute;digo Penal.</p>
+<p>Expresa que la resoluci&oacute;n impugnada carece de fundamentos y que el <i>a quo</i> ha interpretado err&oacute;neamente el art. 67 del CP, donde se establece que la suspensi&oacute;n del curso de la prescripci&oacute;n se extiende a&uacute;n &laquo;<i>para todos los que hubiesen participado, mientras cualquiera de ellos se encuentre desempe&ntilde;ando un cargo p&uacute;blico</i>&raquo;.</p>
+<p>Sostiene que ese extremo se encuentra comprobado con la prueba instrumental acompa&ntilde;ada con el escrito de presentaci&oacute;n de la querella y que, teniendo en cuenta que las injurias fueron vertidas por los imputados en el ejercicio de una funci&oacute;n p&uacute;blica, la prescripci&oacute;n de la acci&oacute;n penal en la presente causa se encuentra suspendida.</p>
+<p>Se&ntilde;ala adem&aacute;s que el sentenciante ha hecho hincapi&eacute; en que la modificaci&oacute;n realizada al art&iacute;culo 67 del C&oacute;digo Penal por la ley 25.188 no incluye a los miembros de la polic&iacute;a, lo que no responde a las reglas de la l&oacute;gica y de la sana cr&iacute;tica racional en la interpretaci&oacute;n de la norma.</p>
+<p>b) Vicios formales. Defectuoso tr&aacute;mite de la excepci&oacute;n interpuesta</p>
+<p>Sostiene que el <i>a quo</i> no ha observado el tr&aacute;mite establecido por ley procesal para la sustanciaci&oacute;n de la excepci&oacute;n interpuesta por la defensa de los imputados.</p>
+<p>As&iacute;, expresa que, por un lado, los plazos establecidos por el art. 19 del CPP se encontraban extinguidos al momento en que se dedujo la incidencia; y que, por otro, se omiti&oacute; correr vista a esa parte querellante de la excepci&oacute;n interpuesta, conforme dispone el art. 21 del c&oacute;digo de rito.</p>
+<p>En virtud de ello, solicita se declare la nulidad de la sentencia atacada.</p>
+<p><b>III.- La soluci&oacute;n del caso</b></p>
+<p>Por diversas razones estimo que corresponde hacer lugar al recurso de casaci&oacute;n deducido por el representante legal de la querella, en raz&oacute;n de verificarse en la resoluci&oacute;n cuestionada vicios que ameritan su anulaci&oacute;n. Paso a explicarlo.</p>
+<p>Tal como surge de la sentencia en crisis y del escrito recursivo, la cuesti&oacute;n a dilucidar en esta instancia se circunscribe a determinar si: a) la causal de suspensi&oacute;n del curso de la prescripci&oacute;n basada en la calidad de funcionario p&uacute;blico resulta aplicable al caso concreto, y b) si en el tratamiento dado por el sentenciante a la excepci&oacute;n de prescripci&oacute;n deducida por la defensa de los querellados se han observado las reglas dispuestas por el CPP.</p>
+<p>En consecuencia, ese ser&aacute; el orden en que se abordar&aacute; el planteo casatorio sometido a estudio.</p>
+<p>a)Delitos de acci&oacute;n privada. Causales de suspensi&oacute;n del curso de la prescripci&oacute;n.</p>
+<p>En relaci&oacute;n a esta primera cuesti&oacute;n, corresponde se&ntilde;alar que el art. 67, segundo p&aacute;rrafo del C&oacute;digo Penal &ndash;a partir de la modificaci&oacute;n introducida por ley 25.188&ndash; establece que la prescripci&oacute;n se suspende &laquo;<i>en los casos de delitos</i> <i>cometidos en el ejercicio de la funci&oacute;n p&uacute;blica, para todos los que hubiesen participado, mientras cualquiera de ellos se encuentre desempe&ntilde;ando un cargo p&uacute;blico</i>&raquo;.</p>
+<p>En ese orden, cabe recordar, por un lado, que antes de la reforma aludida, la causal de suspensi&oacute;n s&oacute;lo operaba en relaci&oacute;n a algunos delitos contra la administraci&oacute;n p&uacute;blica &ndash;se mencionaban: cohecho, malversaci&oacute;n de caudales p&uacute;blicos, negociaciones incompatibles con el ejercicio de funciones p&uacute;blicas, exacciones ilegales, enriquecimiento il&iacute;cito y prevaricato&ndash;, pero a partir de la ley 25.188, antes citada, la suspensi&oacute;n se aplica a &laquo;<i>cualquier delito cometido en el ejercicio de la funci&oacute;n p&uacute;blica</i>&raquo; (D&rsquo;Alessio, Andr&eacute;s Jos&eacute;; <i>C&oacute;digo Penal Comentado y Anotado</i>, La Ley, Buenos Aires, 2011, Tomo I, p&aacute;g. 679), por lo que quedan comprendidos todos aquellos casos en que se utilice un cargo p&uacute;blico. Ello, en virtud de dos razones: la primera, porque la finalidad de la norma en cuesti&oacute;n no es otra que el correcto desempe&ntilde;o de la funci&oacute;n p&uacute;blica y, la segunda, en virtud de que el texto legal no hace distinciones en cuanto al tipo de delito, por lo que no es posible distinguir donde la ley no lo hace.</p>
+<p>Por otro lado, se advierte que no es posible predicar de la disposici&oacute;n se&ntilde;alada que no resulte aplicable a los funcionarios de polic&iacute;a, como sostiene el <i>a quo</i>.</p>
+<p>En efecto, tal afirmaci&oacute;n no cuenta con ning&uacute;n sustento legal, m&aacute;xime cuando el art. 77 del C&oacute;digo Penal define al &laquo;funcionario p&uacute;blico&raquo; como &laquo;<i>todo el que participa accidental o permanentemente del ejercicio de funciones p&uacute;blicas</i>[&hellip;] <i>por nombramiento de autoridad competente</i>&raquo;, lo que, sin necesidad de esfuerzo interpretativo alguno, resulta aplicable a los funcionarios policiales y as&iacute; ha sido receptado por la doctrina y jurisprudencia.</p>
+<p>Lo dicho se ve reforzado con el propio texto de la ley 25.188 de &laquo;&Eacute;tica en el ejercicio de la funci&oacute;n p&uacute;blica&raquo;, la que en su art. 1&deg; establece que son sujetos de aplicaci&oacute;n &laquo;<i>todas las personas que se desempe&ntilde;en en la funci&oacute;n p&uacute;blica en todos sus niveles y jerarqu&iacute;as, en forma permanente o transitoria, por elecci&oacute;n popular, designaci&oacute;n directa, por concurso o por cualquier otro medio</i> <i>legal, extendi&eacute;ndose su aplicaci&oacute;n a todos los magistrados, funcionarios y empleados del Estado</i>&raquo;, y en su art. 2&deg; explicita cu&aacute;les son los deberes y pautas de comportamiento &eacute;tico que aquellas deben observar, sin que se advierta la exclusi&oacute;n de ese cat&aacute;logo de conductas pasibles de ser encuadradas en delitos de acci&oacute;n privada, como sostiene el sentenciante.</p>
+<p>Ahora bien, aclarados estos conceptos, corresponde determinar si en el caso sometido a estudio los querellados eran funcionarios p&uacute;blicos al momento de los hechos denunciados, si esos acontecimientos tuvieron lugar en el ejercicio de la funci&oacute;n p&uacute;blica de aqu&eacute;llos y, finalmente, si las personas denunciadas contin&uacute;an despe&ntilde;ando tal funci&oacute;n.</p>
+<p>En esa l&iacute;nea de an&aacute;lisis, de las constancias de la causa surge con claridad que, al menos dos de esas circunstancias, se verifican en el caso de autos. As&iacute;, conforme consta a fs. 241/243 de la querella, Alejandro Tobares Videla, Fabiana Lorena Mart&iacute;n Zapata y Miguel Adri&aacute;n Fern&aacute;ndez Far&iacute;as vertieron dichos injuriantes en relaci&oacute;n a Pedro Alejandro Rivas Gattari, mientras se desempe&ntilde;aban como Cabo P.P., Auxiliar P.P. y Oficial Ayudante, respectivamente, de la Polic&iacute;a de Mendoza y su conducta habr&iacute;a tenido lugar &ndash;conforme la pretensi&oacute;n del querellante&ndash; en el ejercicio de su funci&oacute;n, puesto que ostentando los cargos que desempe&ntilde;aban presentaron la denuncia contra el hoy querellante ante la Inspecci&oacute;n General de Seguridad (Sumario Administrativo agregado en copia a fs. 01/240).</p>
+<p>Con respecto a la tercera circunstancia requerida para que opere la suspensi&oacute;n de la persecuci&oacute;n penal, esto es si alguno o todos los querellados contin&uacute;an ejerciendo la funci&oacute;n p&uacute;blica, deber&aacute;n arbitrarse los medios para salvar la duda y dilucidar si la causal de suspensi&oacute;n invocada por la parte querellante resulta o no aplicable al caso, teniendo en cuenta que hasta el momento tal informaci&oacute;n no se encuentra agregada al expediente.</p>
+<p>En virtud de ello, considero que los fundamentos dados por el <i>a quo</i> para adoptar la decisi&oacute;n cuestionada no deriva de las constancias de la causa ni de la normativa vigente en la materia, por lo que el presente agravio casatorio debe ser acogido.</p>
+<p>b)Excepci&oacute;n de prescripci&oacute;n. Tr&aacute;mite</p>
+<p>En relaci&oacute;n a este punto, el recurrente sostiene que, a fin de dar tratamiento al planteo de prescripci&oacute;n de la acci&oacute;n penal deducido por la defensa de los querellados, el <i>a quo</i>no sigui&oacute; el tr&aacute;mite expresamente establecido por el art. 21 del CPP.</p>
+<p>En este aspecto, entiendo que le asiste raz&oacute;n al representante de la querella, puesto que, presentada la petici&oacute;n de la defensa, el juez del Primer Juzgado Correccional actualiz&oacute; los antecedentes de los denunciados e inmediatamente despu&eacute;s &ndash;sin correr vista al querellante&ndash; dict&oacute; la resoluci&oacute;n que aqu&iacute; se impugna.</p>
+<p>No obstante, considero que este agravio ha devenido en abstracto y, por ello, no puede ser acogido. Tal afirmaci&oacute;n obedece a que la opini&oacute;n del hoy recurrente, aunque en forma tard&iacute;a, fue efectivamente tenida en cuenta por el <i>a quo</i>a instancias del propio querellante, tal como surge de la presentaci&oacute;n de fs. 275 y de la resoluci&oacute;n agregada a fs. 277, mediante la que el Tribunal ratific&oacute; la decisi&oacute;n que aqu&iacute; se cuestiona.</p>
+<p>Si bien es cierto que previamente &ndash;como dispone la ley de procedimiento&ndash; no se le corri&oacute; vista al apoderado de la querella para garantizar el contradictorio, &eacute;ste pudo hacer conocer su parecer en relaci&oacute;n al planteo de prescripci&oacute;n, el que, luego de o&iacute;do, motiv&oacute; que el juez a cargo de la causa se pronunciara al respecto. Esta circunstancia pone de manifiesto que el presente agravio se funda tan s&oacute;lo en aspectos formales y no instrumenta ning&uacute;n inter&eacute;s concreto, m&aacute;xime teniendo en cuenta la soluci&oacute;n que he propiciado al tratar el agravio precedente.</p>
+<p>En definitiva, de conformidad a los argumentos desarrollados, entiendo que la sentencia atacada se aparta de las disposiciones legales vigentes y de las constancias de la causa, en funci&oacute;n de lo cual corresponde su anulaci&oacute;n.</p>
+<p>Por las razones expuestas, debe darse respuesta afirmativa a la primera cuesti&oacute;n propuesta.</p>
+<p>AS&Iacute; VOTO.</p>
+<p>Sobre la misma cuesti&oacute;n el Dres. Mario D. Adaroadhiere, por sus fundamentos, al voto que antecede.</p>
+<p><b>Sobre la segunda cuesti&oacute;n, el Dr. Jos&eacute; V. Valerio dijo:</b></p>
+<p>Atento el resultado a que se arriba en la cuesti&oacute;n que antecede, corresponde hacer lugar al recurso de casaci&oacute;n interpuesto y, en consecuencia, anular la sentencia N&deg; 4.577 obrante a fs. 274 y vta. de autos, debiendo remitir el expediente al Primer Juzgado Penal Colegiado de esta Primera Circunscripci&oacute;n Judicial, a fin de que la OGAP siga el tr&aacute;mite de ley y se emita un nuevo pronunciamiento, conforme al resultado aqu&iacute; arribado.</p>
+<p>AS&Iacute; VOTO.</p>
+<p>Sobre la misma cuesti&oacute;n el Dres. Mario D. Adaro adhiere al voto que antecede.</p>
+<p><b>Sobre la tercera cuesti&oacute;n, el Dr. Jos&eacute; V. Valerio, dijo:</b></p>
+<p>Atento al resultado que se arriba en el tratamiento de las cuestiones que anteceden, corresponde imponer las costas por su orden y diferir para su oportunidad la regulaci&oacute;n de honorarios profesionales correspondientes al Dr. Lucas Lecour por la labor desarrollada en esta etapa (arts. 557 y 560 del CPP y 16 de la Ley 9131).</p>
+<p>AS&Iacute; VOTO.</p>
+<p>Sobre la misma cuesti&oacute;n, el Dres. Mario D. Adaro, adhiereal voto que antecede.</p>
+<p>Con lo que se dio por terminado el acto, procedi&eacute;ndose a dictar la sentencia que a continuaci&oacute;n se inserta.</p>
+<p><b>S E N T E N C I A:</b></p>
+<p>Por el m&eacute;rito que resulta del acuerdo precedente la Sala Segunda de la Excma. Suprema Corte de Justicia fallando en definitiva, se</p>
+<p><b>Resuelve:</b></p>
+<p><b>1.-</b>Hacer lugar al recurso de casaci&oacute;n formulado por el representante del querellante Pedro Alejandro Rivas Gattari y, en consecuencia, anular la sentencia N&deg; 4.577 obrante a fs. 274 y vta. de estas actuaciones.</p>
+<p><b>2.-</b> Remitir la presente causa al Primer Juzgado Penal Colegiado de esta Primera Circunscripci&oacute;n Judicial, a fin de que la OGAP siga el tr&aacute;mite de ley y se emita un nuevo pronunciamiento, conforme al resultado aqu&iacute; arribado.</p>
+<p><b>3.-</b>Imponer las costas a la vencida y diferir la regulaci&oacute;n de los honorarios profesionales del Dr. Lucas Lecour para su oportunidad.</p>
+<p>Reg&iacute;strese. Notif&iacute;quese.</p>
+
+<p>DR. MARIO D. ADARO Ministro<br>DR. JOS&Eacute; V. VALERIO Ministro </p>
+<p>Se deja constancia de que el Dr. Omar A. Palermo no suscribe la presente por encontrarse en uso de licencia (arts. 484 y 411 inc. 5&deg; del CPP). Secretar&iacute;a, 15 de mayo de 2019.-</p>
+<p>&nbsp;</p>
+</body>
+</html>

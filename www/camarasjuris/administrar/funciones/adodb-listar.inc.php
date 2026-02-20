@@ -1,0 +1,241 @@
+<?php
+
+class ADODB_Pager {
+	var $id; 	// unique id for pager (defaults to 'adodb')
+	var $db; 	// ADODB connection object
+	var $sql; 	// sql used
+	var $rs;	// recordset generated
+	var $curr_page;	// current page number before Render() called, calculated in constructor
+	var $rows;		// number of rows per page
+
+	var $first = '<code>&lt;&lt; Primero</code>';
+	var $prev = '<code>&lt; Anterior</code>';
+	var $next = '<code>Siguiente ></code>';
+	var $last = '<code>&Uacute;ltimo >></code>';
+	var $page = 'P&aacute;gina: ';
+	
+	var $next_p;
+	var $encontrados;
+	//----------------------------------------------
+	// constructor
+	//
+	
+	function ADODB_Pager(&$db,$sql,$next_p,$encontrados,$id='adodb'){// echo $sql; return $sql; exit;
+		global $PHP_SELF;	
+		$curr_page = $id.'_curr_page';
+		if (empty($PHP_SELF)) $PHP_SELF = htmlspecialchars($_SERVER['PHP_SELF']); // htmlspecialchars() to prevent XSS attacks
+		
+		$this->sql = $sql; //echo $sql; exit;
+		$this->id = $id;
+		$this->db = $db;		
+		$this->next_p = $next_p;
+		$next_page = $id.'_next_page';	
+		$this->encontrados = $encontrados;
+	//*********************************************************************
+	// Obtener valor de variable $next_p a través de AJAX, en este caso   *
+	// por medio de POST                                                  *
+	//*********************************************************************
+		if(isset($next_p)){$_SESSION[$curr_page] = (integer) $next_p; }
+	//*********************************************************************	
+		if (empty($_SESSION[$curr_page])) $_SESSION[$curr_page] = 1; ## at first page
+		$this->curr_page = $_SESSION[$curr_page];
+		
+		
+		
+	}
+	
+	//---------------------------
+	// Display link to first page
+	function Render_First($anchor=true){
+		//global $PHP_SELF;
+		if($anchor){?>
+			<a class="bt_activo" href='#' onClick='armaListado("1")'><?php echo $this->first; ?></a><?php
+		}else{print '<span class="bt_inactivo"'."$this->first".'</span>'; }
+	}
+	
+	//--------------------------
+	// Display link to next page
+	function render_next($anchor=true){
+		//global $PHP_SELF;	
+		if($anchor){?>
+			<a onClick='armaListado("<?php echo $this->rs->AbsolutePage() + 1; ?>")' class="bt_activo" href='#'><?php echo $this->next;?></a><?php
+		}else{echo '<span class="bt_inactivo"'."$this->next".'</span>'; }
+		/*if($anchor){
+		?>
+		<a href="<?php echo $PHP_SELF,'?',$this->id,'_next_page=',$this->rs->AbsolutePage() + 1 ?>"><?php echo $this->next;?></a> &nbsp; 
+		<?php
+		}else{print "$this->next &nbsp; "; }
+		*/
+	}
+	
+	//------------------
+	// Link to last page
+	// 
+	// for better performance with large recordsets, you can set
+	// $this->db->pageExecuteCountRows = false, which disables
+	// last page counting.
+	function render_last($anchor=true){
+		//global $PHP_SELF;	
+		if(!$this->db->pageExecuteCountRows){ return; }
+		if($anchor){?>			
+			<a class="bt_activo" href='#' onClick='armaListado("<?php echo $this->rs->LastPageNo(); ?>")' ><?php echo $this->last; ?></a><?php
+		}else{print '<span class="bt_inactivo"'."$this->last".'</span> '; }
+		/*if(!$this->db->pageExecuteCountRows) return;
+		if($anchor){
+		?>
+			<a href="<?php echo $PHP_SELF,'?',$this->id,'_next_page=',$this->rs->LastPageNo() ?>"><?php echo $this->last;?></a> &nbsp; 
+		<?php
+		}else{print "$this->last &nbsp; "; }
+		*/
+	}
+	
+	//---------------------------------------------------
+	// original code by "Pablo Costa" <pablo@cbsp.com.br> 
+       /* function render_pagelinks(){
+        	global $PHP_SELF;
+            $pages        = $this->rs->LastPageNo();
+            $linksperpage = $this->linksPerPage ? $this->linksPerPage : $pages;
+            for($i=1; $i <= $pages; $i+=$linksperpage){
+                if($this->rs->AbsolutePage() >= $i){$start = $i; }
+            }
+			$numbers = '';
+            $end = $start+$linksperpage-1;
+			$link = $this->id . "_next_page";
+            if($end > $pages) $end = $pages;
+						
+			if ($this->startLinks && $start > 1) {
+				$pos = $start - 1;
+				$numbers .= "<a href=$PHP_SELF?$link=$pos>$this->startLinks</a>  ";
+            } 
+			
+			for($i=$start; $i <= $end; $i++) {
+                if ($this->rs->AbsolutePage() == $i)
+                    $numbers .= "<font color=$this->linkSelectedColor><b>$i</b></font>  ";
+                else 
+                     $numbers .= "<a href=$PHP_SELF?$link=$i>$i</a>  ";            
+            }
+			
+			if ($this->moreLinks && $end < $pages) 
+				$numbers .= "<a href=$PHP_SELF?$link=$i>$this->moreLinks</a>  ";
+            print $numbers . ' &nbsp; ';
+        }
+		*/
+	// Link to previous page
+	function render_prev($anchor=true){		
+		if($anchor){?>
+			<a class="bt_activo" href='#' onClick='armaListado("<?php echo $this->rs->AbsolutePage() - 1; ?>")'><?php echo $this->prev; ?></a><?php 
+		}else{print '<span class="bt_inactivo"'."$this->prev".'</span>';}
+		//global $PHP_SELF;
+		/*if ($anchor) {
+	?>
+		<a href="<?php echo $PHP_SELF,'?',$this->id,'_next_page=',$this->rs->AbsolutePage() - 1 ?>"><?php echo $this->prev;?></a> &nbsp; 
+	<?php 
+		}else{print "$this->prev &nbsp; "; }*/
+	}
+	
+	//--------------------------------------------------------
+	// Simply rendering of grid. You should override this for
+	// better control over the format of the grid
+	//
+	// We use output buffering to keep code clean and readable.
+	function RenderGrid(){
+		global $gSQLBlockRows; // used by rs2html to indicate how many rows to display
+		include_once('formatoL.inc.php');
+		ob_start();
+		$gSQLBlockRows = $this->rows;
+		rs2html($this->rs);
+		$s = ob_get_contents();
+		ob_end_clean();
+		return $s;
+	}
+	
+	//-------------------------------------------------------
+	// Navigation bar
+	//
+	// we use output buffering to keep the code easy to read.
+	function RenderNav(){
+		ob_start();
+		if (!$this->rs->AtFirstPage()) {
+			$this->Render_First();
+			$this->Render_Prev();
+		} else {
+			$this->Render_First(false);
+			$this->Render_Prev(false);
+		}
+       
+		if (!$this->rs->AtLastPage()) {
+			$this->Render_Next();
+			$this->Render_Last();
+		} else {
+			$this->Render_Next(false);
+			$this->Render_Last(false);
+		}
+		$s = ob_get_contents();
+		ob_end_clean();
+		return $s;
+	}
+	
+	//-------------------
+	// This is the footer
+	function RenderPageCount()
+	{
+		if (!$this->db->pageExecuteCountRows) return '';
+		$lastPage = $this->rs->LastPageNo();
+		if ($lastPage == -1) $lastPage = 1; // check for empty rs.
+		if ($this->curr_page > $lastPage) $this->curr_page = 1;
+		return 'Coincidencias: '.$this->encontrados.' - '.$this->page.' '.$this->curr_page.'/'.$lastPage;
+	}
+	
+	//-----------------------------------
+	// Call this class to draw everything.
+	function Render($rows=10){
+		global $ADODB_COUNTRECS;
+		$this->rows = $rows;		
+		$savec = $ADODB_COUNTRECS;
+		if ($this->db->pageExecuteCountRows) $ADODB_COUNTRECS = true;
+		$rs = &$this->db->PageExecute($this->sql,$rows,$this->curr_page);
+		$ADODB_COUNTRECS = $savec;
+		$this->rs = &$rs;
+		if (!$rs) {
+			print "<h3>Query failed: $this->sql</h3>";
+			return;
+		}
+		
+		if(!$rs->EOF && (!$rs->AtFirstPage() || !$rs->AtLastPage())){
+			$header = $this->RenderNav();
+		}else{
+			$header = "&nbsp;";
+		}
+		
+		$grid = $this->RenderGrid();
+		$footer = $this->RenderPageCount();
+		
+		$this->RenderLayout($header,$grid,$footer);
+		
+		$rs->Close();
+		$this->rs = false;
+		//echo $header.$grid.$footer;
+	}
+	
+	//------------------------------------------------------
+	// override this to control overall layout and formating
+	function RenderLayout($header,$grid,$footer,$attributes='border=1 bgcolor=beige')
+	{
+		echo '<table class="info"><tr class="uno"><td style="width:80%;">',
+				$header,
+			 '</td><td><a href="#" onclick="nuevaConsulta()" class="bt_nueva" >Nueva Consulta</a></td></tr>',
+			 '<tr class="dos"><td colspan="2">',
+				$footer,
+			'</td></tr></table>',
+				$grid,
+			'<table class="info"><tr class="uno"><td style="width:80%;">',
+				$header,
+			 '</td><td><a href="#" onclick="nuevaConsulta()" class="bt_nueva" >Nueva Consulta</a></td></tr>',
+			 '<tr class="dos"><td colspan="2">',
+				$footer,
+			'</td></tr></table>';
+	}
+}
+
+
+?>

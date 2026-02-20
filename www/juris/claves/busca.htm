@@ -1,0 +1,267 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title></title>
+<script language="JavaScript">
+<!--
+function mover(bb) {
+var newdate=new Date();
+aa = aa + bb;
+// var hoy=newdate.gettime;
+// if (dd<=hoy.getdate) dd=1;
+var newtimems=newdate.getTime()+(aa*24*60*60*1000);
+newdate.setTime(newtimems);
+var dia = newdate.getDate();
+var mes = newdate.getMonth() +1;
+var ano = newdate.getYear();
+dd = dia;
+mm = mes;
+yy = ano;
+if (dia < 10 ) dia='0'+dia;
+if (mes < 10 ) mes='0'+mes;
+dd = dd-1;
+document.FrontPage_Form1.tag101.value=dia + "-" + mes + "-" + ano;
+}
+// -->
+</script>
+
+
+
+<script language="JavaScript">
+<!--
+function ejemplo() {
+	alert('(1-) Utilice (*) para buscar mas de 1 palabra en la carátula;'+
+	' Necesito el expediente de Juan Lorenzo García'+
+	' <escribo>: JUAN * GARCIA.-     '+
+	' (2-) Si ingreso palabras de distintas carátulas las uno con signo (+) '+
+	'Necesito ubicar los expedientes de GARCIA Y DE RAMOS <escribo>:'+
+	'GARCIA + RAMOS')
+}// -->
+</script>
+
+<script language="JavaScript">
+var aa=0;
+var dd;
+var mm;
+var yy;
+<!--
+function setDate(bb) {
+aa=aa*bb;
+var fecha = new Date();
+var newtimems=fecha.getTime()+(aa*24*60*60*1000);
+fecha.setTime(newtimems);
+  var dia = fecha.getDate();
+  var mes = fecha.getMonth() +1;
+  var ano = fecha.getYear();
+  dd = dia;
+  mm = mes;
+  yy = ano;
+  if (ano == "99") ano = '19' + ano;
+  if (ano == "100") ano="2000";
+  if (dia < 10) dia = "0" + dia;
+  if (mes < 10) mes = "0" + mes;
+  return dia + "-" + mes + "-" + ano
+}// -->
+</script>
+
+<script language="javascript">
+function getCookie(name) {
+var arg = name + "="
+var alen = arg.length
+var clen = document.cookie.length
+var i=0
+while (i<clen) {
+	var j=i + alen
+	if (document.cookie.substring(i,j)==arg)
+	return getCookieVal(j)
+	i=document.cookie.indexOf(" ",i) + 1
+	if (i==0) break
+	}
+	return null;
+}
+</script>
+
+<script language="javascript">
+function getCookieVal(offset) {
+var endstr = document.cookie.indexOf(";",offset)
+if (endstr==-1)
+endstr=document.cookie.length
+return unescape(document.cookie.substring(offset, endstr));   
+}
+</script>
+
+<script language="javascript">
+function traer(name) {
+var us = getCookie(name);
+FrontPage_Form1.tag107.value=us;
+//FrontPage_Form1.tag102.value=us;
+}
+
+</script>
+
+</head>
+
+
+<body topmargin="0" leftmargin="0" bgproperties="fixed">
+<div align="center">
+  <center>
+  <table border="0" cellpadding="2" cellspacing="0" width="100%">
+    <tr>
+      <td width="43%">
+        <p align="center"><font face="Verdana" size="4"><b>CAMARAS CIVILES</b></font></td>
+        <td width="57%">
+          <p align="center"><b>LISTA EXPEDIENTES SALIDOS DE DESPACHO&nbsp;</b></p>
+          <p align="center"><b><font color="#FF0000">1ra. Circunscripción
+        Judicial</font></b></td>
+        </tr>
+      </table>
+    </center>
+  </div>
+  <div align="center">
+    <center>
+    <table border="0" cellpadding="2" cellspacing="0" width="100%">
+      <tr>
+        <td width="100%" bgcolor="#808080">
+          <p align="center"><b><font face="Verdana" size="1" color="#FFFFFF">Indique
+        fecha y Cámara para buscar&nbsp;</font></b></td>
+        </tr>
+      </table>
+    </center>
+    </div>
+    <!--webbot BOT="GeneratedScript" PREVIEW=" " startspan --><script Language="JavaScript"><!--
+function FrontPage_Form1_Validator(theForm)
+{
+
+  if (theForm.tag101.value == "")
+  {
+    alert("Please enter a value for the \"tag101\" field.");
+    theForm.tag101.focus();
+    return (false);
+  }
+
+  if (theForm.tag101.value.length < 10)
+  {
+    alert("Please enter at least 10 characters in the \"tag101\" field.");
+    theForm.tag101.focus();
+    return (false);
+  }
+
+  if (theForm.tag101.value.length > 10)
+  {
+    alert("Please enter at most 10 characters in the \"tag101\" field.");
+    theForm.tag101.focus();
+    return (false);
+  }
+
+  var checkOK = "0123456789-";
+  var checkStr = theForm.tag101.value;
+  var allValid = true;
+  for (i = 0;  i < checkStr.length;  i++)
+  {
+    ch = checkStr.charAt(i);
+    for (j = 0;  j < checkOK.length;  j++)
+      if (ch == checkOK.charAt(j))
+        break;
+    if (j == checkOK.length)
+    {
+      allValid = false;
+      break;
+    }
+  }
+  if (!allValid)
+  {
+    alert("Please enter only digit characters in the \"tag101\" field.");
+    theForm.tag101.focus();
+    return (false);
+  }
+  return (true);
+}
+//--></script><!--webbot BOT="GeneratedScript" endspan --><form method="POST" action="/juris/wwwi32.exe/[in=claves/listas_param.in]" onsubmit="return FrontPage_Form1_Validator(this)" name="FrontPage_Form1">
+      <div align="center">
+        <center>
+        <table border="0" cellpadding="2" cellspacing="0" width="89%" height="131">
+          <tr>
+            <td width="34%" valign="middle" align="right" height="38"><p style="line-height: 100%; margin-bottom: -5"><font face="Verdana" size="2"><b>Ingrese Fecha</b></font></p>
+            </td>
+            <td width="50%" valign="middle" height="38" colspan="2">
+              <p style="line-height: 100%"><!--webbot bot="Validation" S-Data-Type="String" B-Allow-Digits="TRUE" B-Value-Required="TRUE" I-Minimum-Length="10" I-Maximum-Length="10" --><input type="text" name="tag101" size="10" maxlength="10" style="border-style: outset" tabindex="1">
+              <input type="button" value="&lt;&lt;" name="B4" onclick="mover(-1)">&nbsp; 
+              <input type="button" value="&gt;&gt;" name="B5" onclick="mover(1)"></td>
+              <td width="46%" height="34" align="center"><input type="button" value="Fecha Hoy" name="B3" onclick="document.FrontPage_Form1.tag101.value=setDate(0)" tabindex="2"></td>
+            </tr>
+            <tr>
+              <td width="34%" valign="top" align="right" height="25">
+                <p style="line-height: 100%; margin-bottom: -5"><font face="Verdana" size="2"> <b> Tribunal</b></font></p>
+              </td>
+              <td width="50%" valign="top" height="25" colspan="2">
+                <p style="line-height: 100%"><select size="1" name="tag104" style="border-style: inset" tabindex="3">
+                  <option value="camciv" selected>Todas Cám. Civiles</option>
+                  <option value="CC1">1ra Cám. Civil</option>
+                  <option value="CC2">2da Cám. Civil</option>
+                  <option value="CC3">3ra Cám. Civil</option>
+                  <option value="CC4">4ta Cám. Civil</option>
+                  <option value="CC5">5ta Cám. Civil</option>
+                </select></td>
+                <td width="46%" height="33" align="center">
+                  <p style="line-height: 100%"></td>
+                </tr>
+                <tr>
+                  <td width="82%" colspan="3" valign="middle" align="center" height="15">
+                    <p style="line-height: 100%"><font face="Verdana" size="2"><u>Si
+          gusta, ingrese algún dato del Expediente</u></font></td>
+                    <td width="46%" align="right" height="15">
+                      <p style="line-height: 100%">&nbsp;<input type="submit" value="Buscar" name="B1" tabindex="7">&nbsp;
+                      <input type="reset" value="Borrar" name="B2" tabindex="8">
+                      </td>
+                    </tr>
+                    <tr>
+                      <td width="34%" valign="top" align="right" height="36"><p style="line-height: 100%; margin-bottom: -5"><font face="Verdana" size="2"><b>Nº Expte.</b></font></p>
+                      </td>
+                      <td width="50%" valign="top" height="36" colspan="2">
+                        <p style="line-height: 100%"><input type="text" name="tag102" size="29" style="border-style: ridge" tabindex="4"></td>
+                        <td width="46%" height="36"><font face="Verdana" size="1">+ de 1 número
+          unalos con signo (+)</font></td>
+                      </tr>
+                      <tr>
+                        <td width="34%" valign="top" align="right" height="1">
+                          <p style="line-height: 100%"><font face="Verdana" size="2"><b>Carátula</b></font> </td>
+                          <td width="48%" valign="top" height="1" colspan="2">
+                            <p style="line-height: 100%"><input type="text" name="tag103" size="29" style="border-style: ridge" tabindex="5"> 
+                            </td>
+                            <td width="48%" valign="middle" height="9" rowspan="2" align="center">
+                              <input type="button" value="Ejemplos" name="E" onclick="ejemplo()"></td>
+                          </tr>
+                          <tr>
+                            <td width="34%" valign="top" align="right" height="14">
+                              <b><font face="Verdana" size="2">Cualquier Fecha</font></b> </td>
+                            <td width="8%" valign="top" height="14">
+                              <input type="checkbox" name="tag105" value="si" tabindex="6"> </td>
+                            <td width="40%" valign="top" height="14">
+                              <font face="Verdana" size="1">Solo si utiliza Nº expte. y/o Carátula
+          puede eliminar el buscador por fecha al marcar el casillero.</font></td>
+                          </tr>
+                          <tr>
+                            <td width="41%" height="21">
+                            </td>
+                            <td width="41%" height="21" colspan="2">
+                              <p style="line-height: 100%"></p>
+                            </td>
+                            <td width="46%" height="21">
+                              <p style="line-height: 100%"></p>
+                            </td>
+                          </tr>
+                        </table>
+                      </center>
+                    </div>
+                    <input type="hidden" name="tag106" value="1"><input type="hidden" name="tag107" value="null">
+                  </form>
+                  <p style="line-height: 100%"><script language="JavaScript"><!--
+document.FrontPage_Form1.tag101.value = setDate(1);
+document.load = traer("USR");
+// --></script></p>
+                </body>
+
+              </html>

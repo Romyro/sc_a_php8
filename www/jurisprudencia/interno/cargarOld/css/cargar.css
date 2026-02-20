@@ -1,0 +1,193 @@
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; font-size:12px;}
+
+a:link{color:#0000FF; }
+a:visited{ color:#0000FF;}
+a:hover{color:#FF0099;}
+h1{
+font-size:14px;
+font-weight:bold;
+text-decoration:underline;
+}
+
+label{
+font-weight:bold;
+font-size:11px;
+margin:1px 5px 1px 5px;
+vertical-align:middle;
+}
+
+/*-----FORMULARIO-----*/
+.texto {
+width:450px;
+margin:1px 1px 1px 5px;
+}
+.seleccion{
+width:454px;
+margin:1px 5px 1px 5px;
+}
+
+.fojas{
+width:40px;
+margin:1px;
+}
+#sSala, #sFallo{
+width:100px;
+margin:1px 0 1px 1px;
+}
+.boton{
+width:120px;
+}
+.fec{
+width:100px;
+margin:1px 1px 1px 5px;
+}
+
+.lanzador{width:25px;}
+
+/*-----TABLAS-----*/
+.izq{
+font-weight:bold;
+text-align:right;
+font-size:11px;
+padding-right:5px;
+height:25px;
+}
+
+td.etiqueta{
+font-weight:bold;
+font-size:11px;
+}
+
+.gris{
+font-size:10px;
+font-weight:bold;
+color:#666666;
+padding:0 3px 3px 0;
+vertical-align:top;
+}
+
+
+.alto{height:25px;}
+
+.dato{
+font-size:11px;
+font-weight:bold;
+padding:0 3px 3px 0;
+text-align:justify;
+}
+
+/*--divs--*/
+#agregaSumario{
+text-align:center;
+}
+
+#esSumario{
+max-width:98%;
+min-height:195px;
+max-height:300px;
+/*height:300px;*/
+overflow-x:hidden;
+overflow-y:auto;
+border: 1px solid #CCC;
+background-color:#FAF9F5;
+padding-left:10px;
+padding-top:10px;
+padding-bottom:10px;
+padding-right:10px;
+text-align:justify;
+margin:10px 0 10px 0;
+}
+
+#esSumario p{
+font-size:11px;
+}
+
+#esSumario li{
+font-size:11px;
+margin-left:25px;
+}
+
+#todo:hover{
+background-color:#CCFF00;
+cursor:text;
+font-weight:bold;
+font-size:12px;
+}
+
+#esSumario label{
+color:#666666;
+font-size:11px;
+text-decoration:underline;
+margin:0 5px 0 0;
+padding:0;
+font-weight:normal;
+}
+.sumario{text-align:right;}
+
+#totalSumario{
+font-weight:bold;
+font-size:11px;
+padding-left:5px;
+text-decoration:underline;
+}
+
+#dLink{
+text-align:right;
+}
+
+
+/*------*/
+
+body{
+margin:0;
+padding:0;
+line-height: 1.5em;
+}
+
+em{color: red;}
+
+#maincontainer{
+width:100%;/*Width of main container*/
+margin: 0 auto; /*Center container on page*/
+}
+
+#topsection{
+background: #EAEAEA;
+background-image:url(../../imagenes/headerImg.jpg);
+background-repeat:no-repeat;
+background-position:center;
+padding:10px;
+height: 90px; /*Height of top section*/
+}
+
+#topsection h1{
+margin: 0;
+padding-top: 15px;
+}
+
+#contentwrapper{
+width: 100%;
+}
+
+#contentcolumn{
+margin:20px;
+}
+
+#footer{
+/*clear: left;*/
+width: 100%;
+background: black;
+color: #FFF;
+text-align: center;
+padding: 4px 0;
+}
+
+#footer a{
+color: #FFFF80;
+}
+
+.innertube{
+margin: 10px; /*Margins for inner DIV inside each column (to provide padding)*/
+margin-top: 0;
+}
+

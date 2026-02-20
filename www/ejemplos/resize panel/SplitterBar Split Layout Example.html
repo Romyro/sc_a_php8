@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link href="SplitterBar%20Split%20Layout%20Example_files/SplitterBar.css" type="text/css" rel="stylesheet">
+    <title>SplitterBar Split Layout Example</title>
+<link href="SplitterBar%20Split%20Layout%20Example_files/sticky.css" rel="stylesheet" type="text/css">
+    <style>
+        #container {
+            height: 400px;
+            background-color: aqua;
+            position: relative;
+            width: 50%;
+            margin: auto;
+        }
+        h1 { margin: 150px auto 50px auto; text-align: center; }
+    </style>
+
+</head>
+<body><div id="css-script-menu">
+  <div class="css-script-center">
+    <ul>
+      <li><a href="https://www.cssscript.com/countdown-timer-js/">Download</a></li>
+      <li><a href="https://www.cssscript.com/">Back To CSS Script</a></li>
+    </ul>
+    <div class="css-script-ads">
+    <script async="" src="SplitterBar%20Split%20Layout%20Example_files/analytics.js"></script><script async="" src="SplitterBar%20Split%20Layout%20Example_files/adsbygoogle.html"></script>
+<!-- CSSScript Demo Page -->
+<ins class="adsbygoogle" style="display:inline-block;width:728px;height:90px" data-ad-client="ca-pub-2783044520727903" data-ad-slot="3025259193"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+    <div class="css-script-clear"></div>
+  </div>
+</div>
+    <h1>SplitterBar Split Layout Example</h1>
+    <div id="container">
+
+    <div class="splitter" style="width: 10px; left: 253px; background: black none repeat scroll 0% 0%;"></div><div class="leftSide" style="left: 0px; top: 0px; width: 253px;"><div style="background-color: yellow;"><div class="div-1-content">Left side</div></div></div><div class="rightSide" style="left: 263px; top: 0px; width: 389px;"><div style="background-color: green;"><div class="div-2-content">Right side</div></div></div></div>
+
+
+    <script src="SplitterBar%20Split%20Layout%20Example_files/splitterbar.js"></script>
+
+    <script>
+        const div1 = document.createElement('div');
+        div1.style.backgroundColor = 'yellow';
+
+        const div2 = document.createElement('div');
+        div2.style.backgroundColor = 'green';
+
+
+        const div1Content = document.createElement('div');
+        div1Content.innerHTML = 'Left side';
+        div1Content.classList.add('div-1-content')
+        div1.appendChild(div1Content);
+
+        const div2Content = document.createElement('div');
+        div2Content.innerHTML = 'Right side';
+        div2Content.classList.add('div-2-content')
+        div2.appendChild(div2Content);
+
+        const splitterBar = new SplitterBar(document.getElementById('container'), div1, div2);
+    </script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-46156385-1', 'cssscript.com');
+  ga('send', 'pageview');
+
+</script>
+
+</body></html>

@@ -1,0 +1,83 @@
+/* MARGENES */
+#listadoV, 
+#listadoV ul, 
+#listadoV ul li,
+#listadoV div,
+#lasVoces{margin:0; }
+
+#listadoV{margin:5px 0; }
+#listadoV ul li.conestilo{margin-left:20px; }
+
+#listadoV div.determinado,
+#listadoV ul.especifico,
+#listadoV ul.usadopor{margin-left:20px; }
+
+#listadoV ul.relacionado{margin-left:40px; }
+
+#listadoV ul.reldoc{margin-left:60px; }
+
+/* PADDING */
+#listadoV, 
+#listadoV ul, 
+#listadoV ul li, 
+#listadoV div, 
+#lasVoces{padding:0; }
+
+#listadoV{padding:5px; }
+
+#listadoV ul li, 
+#listadoV div{padding:2px 3px; }
+
+#lasVoces{padding:10px 15px 20px 20px; }
+#lasVoces div{padding:3px 0 4px 0; }
+
+/* COLOR */
+#listadoV label, #listadoV .nolink{color:#999999; }
+
+/* LINEA ALTURA */
+#listadoV ul li.conestilo{line-height:75%; }
+#lasVoces div{line-height:100%; }
+
+/* FUENTE: FONT-FAMILY */
+#listadoV,
+#lasVoces{font-family:Arial, Helvetica, sans-serif;}
+
+/* FUENTE: FONT-SIZE */
+#listadoV{font-size:100%; } /*14px*/
+#listadoV label{font-size:68.8%; } /*11px*/
+
+#listadoV .nolink,
+#lasVoces div{font-size:75%; } /*12px*/
+
+/* FUENTE: WEIGHT */
+#listadoV .nolink,
+#lasVoces div{font-weight:bold; }
+
+/* OVERFLOW */
+#listadoV, #lasVoces{overflow:auto; }
+
+/* ALTURA */
+#listadoV{height:490px; }
+
+/*#lasVoces{height:220px; }*/
+
+/* LINKS */
+#listadoV a, #listadoV a:link, #listadoV a:visited, #listadoV a:hover
+{font-size:75%; font-weight:bold; color:#0000FF; cursor:pointer; text-decoration:none; } /*12px*/
+
+#listadoV a.agrega{font-weight:normal; font-size:62.5%;  } /*10px*/
+
+#lasVoces a, #lasVoces a:link, #lasVoces a:visited, #lasVoces a:hover
+{font-weight:normal; color:#0000FF; cursor:pointer; text-decoration:none; font-size:81.3%; }
+
+#lasVoces div a.saca{color:#990000; }
+
+#listadoV a:hover, #lasVoces div a:hover{text-decoration:underline; }
+
+/* LISTADOS */
+
+#listadoV ul, 
+#listadoV ul li, 
+#listadoV ul li.titu
+{list-style-type:none; }
+#listadoV ul li.conestilo{list-style-type:disc; } 

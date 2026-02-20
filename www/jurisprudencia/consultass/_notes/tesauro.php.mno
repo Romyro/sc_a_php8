@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_elegi01" value="name:Termino;datatype:string" />
+	<infoitem key="UD_consulta" value="name:Termino;datatype:string" />
+	<infoitem key="UD_tesauro_consulta" value="name:Termino;datatype:string" />
+</info>

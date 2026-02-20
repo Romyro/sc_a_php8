@@ -1,0 +1,40 @@
+@charset "UTF-8";
+@media all{
+
+#sonDatos{margin:1% 4% 0% 4%; }
+	
+#sonPrestamos{margin:1% 4%; }
+
+#esRespuesta{
+	margin:0% 4% 1% 4%;
+	border: 1px solid #5D8DA6;
+}
+
+#sonDatos, #sonPrestamos{text-align:center; }
+
+#sonDatos{
+	padding:1.5% 0% 0% 0%;
+	background: #3C6172 url(../images/azfondo.gif) repeat-x scroll left top;
+}
+
+#sonPrestamos{
+	background: #86C341 url(../images/vefondo.png) repeat-x scroll left top;	
+}
+
+#esRecibe{text-align:left;}
+
+#divSusBus{text-align:left; }
+
+#listaBus{	
+	padding:0% 0% 0% 0.5%;
+	/*margin:0.5% 10% 0% 0.5%;*/
+	width:98%;
+	overflow:auto; 
+	height:55px;
+	text-align:left;
+}
+
+
+
+
+}

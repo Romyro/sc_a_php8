@@ -1,0 +1,179 @@
+#botonSel {
+	writing-mode: vertical-lr;
+	text-orientation: upright;
+	display:none;
+	position:fixed;
+	width:auto;
+	padding:2em 0.5em;
+	top: 300px;
+	font-size: 12px;
+	background-color:#0C9;
+	background-color:#309596;
+	background-color:#76AFD8;
+	color:#FFF;
+	color:#112B3D;
+	border-radius:10px;
+	text-align:center;
+	box-shadow: 1px 1px 2px #999;
+	border:none;
+	cursor: pointer;
+}
+	
+#botonSel:hover {
+	box-shadow: 2px 2px 3px #999;
+}
+
+
+.esBotonera {
+	margin:5px 0;
+	padding:5px 0;
+}
+
+#lateral .titSeleccion {padding: 5px 0; }
+
+#lateral .titSeleccion,
+#lateral .titSeleccion span,
+#lateral div .sel p,
+#lateral div .sel p span {
+	font-family: 'Lato', sans-serif !important;
+	font-size: 16px;
+}
+
+#lateral div .sel .pag .row div,
+#lateral div .sel .pag .row div span,
+#lateral div .sel .row div i.fas.fa-trash-alt,
+#lateral div .sel .pag .row div i.fas.fa-minus-square {
+	font-size:14px; 
+}
+
+#lateral div .sel{
+	padding:5px 0 10px 0; 
+	margin:5px 0 5px 0;
+	border-bottom:1px solid #666;
+}
+
+
+.trow{
+	display:table;
+	width:100%;
+}
+		
+#lateral{
+	background-color:#F8F9FA;
+	display:none;
+	width:30%;
+	padding:20px 10px 20px 20px;
+}
+
+
+
+
+#temporal, #temporal *{
+	font-family:Arial, Helvetica, sans-serif !important;
+	font-size:16px;
+}
+
+#temporal table  {
+  font-size:14px !important;
+  font-family:Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#temporal table tbody tr.encabezado{
+	background-color:#F4F7FB;
+	color:#306196;
+	font-family:Arial, Helvetica, sans-serif !important;
+	font-size:10px;	
+}
+
+#temporal table tbody tr th,
+#temporal table tbody tr td{	
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+}
+
+
+#esRespuesta input.chkU{
+
+}
+
+
+.esBotonera input[type="button"]{
+	width:90% !important;
+	font-weight:normal !important;
+	
+	
+}
+
+@media print{ 
+	i.fas,
+	.header, 
+	.navegador, 
+	.subtop, 
+	.breadcrumb,
+	.formulario,
+	.esBotonera,
+	#botonTop,
+	#main h3,
+	#botonSel,
+	#esRespuesta,
+	#esPie {
+		display: none !important; 
+	}	
+	
+	html, body{		
+		width: 216mm !important;
+        min-height: 279mm !important;		
+		margin:0 !important; 		
+		padding:0 !important;		
+	}
+	
+	#main{
+  		margin: 0 !important;
+		padding: 0 !important;
+	
+	}
+	
+	#lateral::before{
+		content: "Biblioteca Martín Zapata";
+		font-size:18px; 
+		padding:0 0 5mm 0;
+		margin:0;
+		border-bottom:1px solid #666;
+		margin-bottom:5mm;
+		display:block;		
+	}
+	
+	#lateral{
+		display:block !important;
+		width: 100% !important;	
+		font-size:16px !important;
+		color:#000;
+		
+	}
+	
+	#lateral * {
+		font-size:16px !important;
+		color:#000;
+	}
+	
+	#lateral div .sel{page-break-after: always; }
+	
+	#lateral div .sel .row .c90 {
+		width: 100%;
+		margin-top: 0;
+	}
+			
+	#lateral div .sel .row .c90 p.ust{
+		display: block; 
+	}
+	
+	#lateral div .sel .pag .row div p{
+		display:inline;
+	}
+	
+	#lateral div .sel .pag .row div p.ustt::before{
+		content: "  ";
+	}
+}

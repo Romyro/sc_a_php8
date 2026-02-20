@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_Usuarios" value="name:id;datatype:int,name:nombre;datatype:string,name:usuario;datatype:string,name:clave;datatype:string,name:dni;datatype:string,name:oficina;datatype:int,name:numeracion;datatype:string,name:acceso;datatype:int" />
+</info>

@@ -1,0 +1,18 @@
+/* Clear floats after the columns */<!---->
+
+.row:after{content:""; display:table; clear:both; }
+
+.c05, .c10, .c15, .c20, .c25, .c40, .c75, .c80, .c100{float:left; margin-top:6px; }
+
+.c05{width:5%; }
+.c10{width:10%; }
+.c15{width:15%; }
+.c20{width:20%; }
+.c25{width:25%; }
+.c40{width:40%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c100{width:100%; }
+
+
+

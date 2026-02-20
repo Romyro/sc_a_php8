@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_Recordset1" value="name:id;datatype:integer,name:fecha;datatype:date,name:tribunal;datatype:varchar,name:nro_expte;datatype:varchar,name:foja;datatype:varchar,name:texto;datatype:text" />
+	<infoitem key="UD_busca_textos" value="name:id;datatype:integer,name:fecha;datatype:date,name:tribunal;datatype:varchar,name:nro_expte;datatype:varchar,name:foja;datatype:varchar,name:texto;datatype:text" />
+</info>

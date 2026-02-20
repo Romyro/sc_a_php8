@@ -1,0 +1,91 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
+*{margin:0; padding:0; box-sizing:border-box; font-family: 'Font Awesome 5 Free','Lato', sans-serif; font-size:100%;   }
+
+body{width:100%; margin:0 auto; border-top:5px solid #5480B9; /*border-bottom:5px solid #5480B9;*/ background-color:#FFFFFF; height:100%; }
+
+::before, ::after{box-sizing:inherit;}
+
+.header{padding:5px 0; }
+
+#navbar {
+  overflow: hidden;
+  background-color: #34495E;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#navbar a {
+  float: left;
+  color: #F2F2F2;
+  text-align: center;
+  padding: 10px 16px;
+  text-decoration: none;
+}
+
+#navbar a:hover{background-color:#2D3E50; }
+#navbar a.active{background-color:#1189DD;  }
+
+
+.content{padding:16px 30px; }
+/*
+.sticky{position:fixed; top:0; width:100%;  }
+
+.sticky + .content{padding-top:60px; }  
+*/
+.row::after{content: ""; display: table; clear: both; }
+
+.imagen{height:auto; vertical-align:middle; border:0; }
+
+ul.breadcrumb{background-image:url(../images/arrow_breadcrumb.png); background-color:#F1F1F1;
+background-repeat:no-repeat; background-position: 7px 12px; background-size: 12px 12px; margin:5px 0 10px 0;
+padding: 5px 5px 5px 25px; font-size:15px; line-height:25.2px; font-weight:500; z-index:0; }
+
+ul.breadcrumb li{display: inline-block; font-size: 15px; color:#939eb4; line-height:180%; }
+
+ul.breadcrumb li+li:before{padding: 5px; color: #939eb4; content: "/\00a0"; }
+
+ul.breadcrumb li a{color: #2980b9; line-height:25.2px; font-size:15px; text-decoration:none; }
+ul.breadcrumb li a:hover{color: #01447e; text-decoration: underline; }
+
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+#irArriba{display: none; position: fixed; bottom: 20px; right:5px; z-index: 99; font-size:24px; border: none; outline: none; color:#2980B9; cursor:pointer; 
+line-height:normal; margin:0; padding:0; background-color:transparent; }
+
+#irArriba:hover{color:#555; }
+
+#pie{
+	/*	text-align:right; 
+	margin-top: 50px;
+	padding:10px 15px 5px 15px; 
+	font-size:12px; 
+	line-height:normal; 
+	border-top: 2px solid #f1f1f1;
+position:absolute;
+	bottom:0;
+	right:0;
+	width:100%;
+	background-color:#FFF;
+	border-bottom:5px solid #5480B9;*/
+}
+#pie p, #pie p br{color:#939eb4; }
+#pie p a{font-size:inherit; line-height:inherit; }
+
+
+
+
+@media screen and (max-width: 600px){
+
+*{padding:0; margin:0; /*line-height:normal;*/}
+
+.imagen{height:40px; }
+.header, .breadcrumb, #pie{display:none; }
+#navbar a:not(:first-child){display: none; }
+#content.content{padding:25px 0 !important; }
+
+}
+

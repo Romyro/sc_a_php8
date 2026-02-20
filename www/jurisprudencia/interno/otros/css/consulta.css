@@ -1,0 +1,176 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin:0; padding:0; font-family: Arial, sans-serif; font-size:100%}
+
+body{
+margin:0;
+padding:0;
+background-color:#6699CC;
+}
+
+#cuerpo {
+text-align: left;
+margin: 0px auto;
+border:0;
+height:100%;
+max-width:100%;
+width:770px;
+background-color:#FFF;
+}
+
+#contenedor{
+overflow:auto;
+height:700px;
+max-width:100%;
+border-top:2px solid #e3e6eb;
+border-bottom:1px solid #e3e6eb;
+}
+
+#esMenu{
+padding-bottom:0.5%;
+/*padding-top:0.5%;
+border-top:2px solid #6699CC;*/
+border-bottom:2px solid #185063;
+font-size:85%;
+font-weight:bold;
+}
+
+#esMenu a, #esMenu a:visited, #esMenu a:link {
+padding:6px;
+text-transform:capitalize;
+color:#185063;
+text-decoration:none;
+}
+
+#esMenu a:hover{
+color:#EAEBEC;
+background-color:#6699CC;
+}
+
+#esTribunal{
+text-transform:uppercase;
+font-weight:bold;
+color:#EAEBEC;
+padding:5px;
+margin:0;
+background-color:#6699CC;
+border-bottom:2px solid #185063;
+border-top:2px solid #185063;
+}
+
+#esRespuesta{
+display:none;
+padding-right:2%;
+padding-left:2%;
+text-align:justify;
+font-size:95%;
+}
+
+#procesando{
+text-align:center;
+display:none;
+}
+
+#procesando label{
+font-size:9px;
+font-weight:bold;
+color:#333366;
+}
+
+.fila{
+clear:both;
+}
+
+.leyenda, .col2, .col3{
+float:left;
+margin:0;
+padding:0;
+margin-top:0.5%;
+}
+
+.leyenda{
+color:#185063;
+font-size:75%;
+font-weight:bold;
+width:15%;
+text-align:right;
+padding-right:1%;
+}
+
+.col2{
+width:76%;
+}
+
+.col2 input, .col2 select{
+width:98%;
+margin-left:1%;
+margin-right:1%;
+font-size:90%;
+}
+
+.col3{
+width:4%;
+}
+
+.botonera{
+margin:0;
+padding:0;
+width:100%;
+text-align:center;
+margin-top:0.5%;
+}
+
+.botonera input{
+width:21%;
+margin-top:2%;
+vertical-align:middle;
+font-size:75%;
+font-weight:bold;
+color:#185063;
+}
+
+.borra{
+width:22px;
+height:22px;
+color:#900;
+font-weight:bold;
+vertical-align:middle;
+text-align:center;
+padding:1px;
+font-size:14px;
+line-height:14px;
+}
+
+#esCantidad{
+padding-right:2%;
+text-align:right;
+}
+
+#botNavega input, #linkVolver input{
+width:24%;
+font-size:75%;
+font-weight:bold;
+color:#185063;
+}
+
+#linkVolver input{
+width:98%;
+}
+
+#esRegistro{
+margin:0;
+margin-top:2%;
+border-top-width:0.2%;
+border-top-color:#778899;
+/*border-top-color:#185063;*/
+border-top-style:solid;
+padding-top:2%;
+}
+
+.eti{
+margin:0;
+padding:0;
+color:#185063;
+font-weight:bold;
+font-size:70%;
+}

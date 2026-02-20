@@ -1,0 +1,89 @@
+/* MENUS */
+#menuF,
+#menuS{float:left; width:100%; }
+#menuF ul, #menuS ul{}
+#menuF ul li, #menuS ul li{display:inline; list-style-type:none; }
+#menuF ul li a, #menuS ul li a{float:left; display:block; padding:5px 10px 5px 10px; color:#000000; text-decoration:none; }
+#menuF ul li a:hover, #menuS ul li a:hover{text-decoration:underline; }
+
+#menuF{background-color:#ECE9D8; }
+#menuF li a{; border-right:1px solid #FFF8E4; }
+#menuS{background-color:#CED9DF; }
+#menuS ul li a{border-right:1px solid #ECEEEF; }
+
+/* BACKGROUND-COLOR */
+#datosTop{background-color:#F5F5F5; }
+#esFallo{background-color:#ECE9D8; }
+
+/* BORDER */
+#elFallo{border-bottom:2px solid #FFF8E4; border-top:2px solid #FFF8E4; clear:left; }
+
+/* CLEAR */
+#elFallo{clear:left; }
+
+
+/* COLOR */
+label{color:#999999; }
+.subcr label{color:#336699; }
+
+/* FONT-SIZE */
+label{font-size:75%; }
+#nombreTri{font-size:190%}
+#cuerpo h2{font-size:160%; }
+
+/* FONT-WEIGHT */
+#nombreTri,
+#cuerpo h2,
+.subcr label{font-weight:bold; }
+
+/* HEIGHT */
+textarea{height:155px; }
+
+/* MARGIN */
+#esFallo, 
+#sonDatosF, 
+#sonDatosS{margin:5px 5px 5px 5px; }
+
+
+/* PADDING */
+#nombreTri{padding:10px 20px 10px 10px; }
+#datosTop{padding:2px 5px 2px 0; }
+#cuerpo h2{padding:5px 5px 5px 10px; }
+#elFallo{padding:10px 10px 10px 10px; }
+input, textarea, select#materia{padding:2px 2px 2px 2px; }
+input.x{padding:0; }
+
+/* TEXT-ALIGN */
+#datosTop{text-align:right; }
+
+
+
+/* WIDTH */
+input, textarea{width:545px; }
+select#materia{width:552px; }
+input.x{width:26px; }
+input.boton{width:110px; }
+
+
+/*
+Pixels 	EMs 	Percent 	Points
+6px 	0.375em 	37.5% 	5pt
+7px 	0.438em 	43.8% 	5pt
+8px 	0.5em 	50% 	6pt
+9px 	0.563em 	56.3% 	7pt
+10px 	0.625em 	62.5% 	8pt
+11px 	0.688em 	68.8% 	8pt
+12px 	0.75em 	75% 	9pt
+13px 	0.813em 	81.3% 	10pt
+14px 	0.875em 	87.5% 	11pt
+15px 	0.938em 	93.8% 	11pt
+16px 	1em 	100% 	12pt
+17px 	1.063em 	106.3% 	13pt
+18px 	1.125em 	112.5% 	14pt
+19px 	1.188em 	118.8% 	14pt
+20px 	1.25em 	125% 	15pt
+21px 	1.313em 	131.3% 	16pt
+22px 	1.375em 	137.5% 	17pt
+23px 	1.438em 	143.8% 	17pt
+24px 	1.5em 	150% 	18pt
+*/

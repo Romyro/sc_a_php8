@@ -1,0 +1,45 @@
+/* CSS Document */
+@media screen, projection{
+#izq #menu{margin:0; padding:0px 1px 5px 5px; background-color:#FAFAFA; color: #666666; }
+#izq #menu ul{padding:0; margin:0; list-style-type:none; }
+
+#izq #menu ul li{
+margin:0;
+border-bottom:1px solid #006699;
+display:block;
+}
+
+#izq #menu ul li.titM{
+margin:0;
+padding:5px 1px 5px 5px;
+margin-left:1%;
+margin-right:1%;
+font-weight:bold;
+font-family:Arial, Helvetica, sans-serif;
+font-size:70%;
+border-bottom:2px solid #006699;  
+color:#003366;
+}
+
+#izq #menu ul li.ult{margin-bottom:5px; border-bottom:2px solid #006699; }
+#izq #menu ul li.ini{border-top:2px solid #006699; padding-top:10px; }
+
+#izq #menu ul li a,
+#izq #menu ul li a:link,
+#izq #menu ul li a:visited,
+#izq #menu ul li a:hover{
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+font-weight:normal; 
+font-size:70%; 
+padding:5px 0; 
+text-decoration:none; 
+color:#003366;
+display:block;
+width:95%;
+padding-left:5%; 
+}
+
+#izq #menu ul li:hover, #izq #menu ul li a:hover{color:#FAFAFA; background-color:#6699CC }
+#izq #menu ul li.titM:hover{color:#003366; background-color:#FAFAFA; }
+}

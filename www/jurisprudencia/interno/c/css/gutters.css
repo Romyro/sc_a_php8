@@ -1,0 +1,31 @@
+@charset "iso-8859-1";
+
+body{margin:0; padding:0; }
+
+p, h1, h2, h3, h4, h5, h6{margin:1%;}
+
+#cuerpo{
+margin:0 0.5%; 
+padding:0 0.5%; 
+}
+
+#arriba{
+margin:0 0 0.5% 0;
+padding:0.5%;
+}
+
+#izquierda{
+margin:0 0 0.5% 0;
+padding:0;
+}
+
+#derecha{
+margin:0 0 0.5% 0.5%;
+padding:0.5%;
+}
+
+#pie{margin:5px 0 0 0; }
+
+.vnav{margin:0;}
+
+html>body #pie{padding-bottom: 1.01em;}

@@ -1,0 +1,167 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Lato&family=Lato:wght@700&family=Roboto&display=swap');*/
+/*@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto&display=swap');*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 100%;
+	font-family: 'Lato',  sans-serif;
+	font-size: 18px;
+}
+
+body {
+	width: 100%;
+	margin: 0 auto;
+	padding-bottom: 1px;
+	background-color: #FFFFFF;
+}
+
+::before, ::after {box-sizing:inherit; }
+
+
+.header, .main{
+	width:90%;
+	margin:0 auto;
+}
+
+#datos {    
+	border-collapse: collapse;    
+	width: 100%;
+	margin:20px 0;  
+}    
+   
+#datos td, #datos th {    
+  border: 1px solid #ddd;    
+  padding: 5px 10px 5px 10px; 
+  text-align: left;
+}   
+
+
+#datos tbody tr th .eti  {
+	font-size:smaller !important;	
+}
+
+
+#elTexto {
+	width:90%;
+	margin: 30px auto 30px auto;
+	text-align:justify;
+}
+
+#elTexto * {
+	line-height:1.5;
+	text-align:justify;
+}
+
+#elTexto p {
+	margin: 5px 0 12px 0;	
+}
+
+
+#elTexto #sumarios{padding:30px 0; }
+
+
+#btnTop {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99;
+  font-size: 30px;
+  border: none;
+  outline: none;
+ /* background-color: red;
+  color: white;*/
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 4px;
+  background-color:#F2F2F2; 
+  color: #2cb9ee;
+}
+
+#btnTop:hover {
+  background-color: #0062a9;
+  color:#F2F2F2;
+}
+
+
+#btnTop i.fa-solid.fa-square-caret-up{font-size: inherit; color:inherit; background-color:inherit; }
+
+.btn {
+  background-color: #F2F2F2;
+  border:1px solid #C8C8C8;
+  color:#F00;
+  padding: 12px 16px;
+  font-size: 30px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Darker background on mouse-over */
+.btn:hover {
+  background-color: #0062a9;
+  color:#FFF;
+}
+
+.btn i.fa-regular.fa-file-pdf{background-color:inherit; color:inherit; font-size:inherit  }
+/*https://www.w3schools.com/cssref/playdemo.asp?filename=playcss_white-space*/
+@media screen and (max-width: 600px) {
+	.header,
+	#datos tr th {
+		display: none; 
+	}
+	* {
+		font-size:16px !important;
+		/*text-align:left !important; */
+		word-break: break-word;
+	}
+	
+	table, thead, tbody, th, td, tr { 
+		border: 0 !important;
+		display: block; 
+	}
+	#elTexto {width:100% !important; }
+	
+}
+
+@media print {
+	@page {
+    	size: A4;
+		margin-top:2cm;
+		margin-bottom: 2cm;
+		margin-left: 1cm;
+  		margin-right: 1cm;
+    }
+	
+	/*a[href]:after {display:none !important}*/
+	.header{
+		width:100%;
+		margin-top:0 0 1cm 0 ;
+	}
+	
+	 .main{
+		width:95%;
+		margin:0 auto;
+	}
+	#datos {    		
+		width: 92%;
+		margin:0 auto;
+	}
+	#datos td, #datos th {    
+		border-left:none;
+		border-right:none;
+	}
+	#elTexto {
+		width:90%;
+		margin: 1cm auto 2cm auto;
+		text-align:justify;
+	}
+
+	
+	#btnTop,
+	.botonera{
+		display: none !important;
+	}
+	
+}

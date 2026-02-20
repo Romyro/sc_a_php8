@@ -1,0 +1,12 @@
+'<html>'
+'<head>'
+'<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Resultados de Búsqueda</title></head>'
+'<body background="/images/rock.gif" bgcolor="#FFFFFF" text="#000000" link="#0033FF" vlink="#6600CC" alink="#FF3333"><font face="times new roman, times">'
+'<body>'
+'<b>Autor   :</b>',(v20+| - |),'<br>',
+'<b>Título  :</b>',(v30+| - |),'<br>',
+IF V130<>'' THEN '<b>Tema    :</b>',(v130+| - |),'<br>',FI
+'<b>Página  :</b>',v140,'<br>',
+IF V150<>'' THEN '<b>Observ. :</b>',v150,'<br>',FI,
+REF(L(V10),IF (V120<>'R') and (V120<>'r') THEN @/dat/www/juris/libros.pft else @/dat/www/juris/revistas.pft,FI)

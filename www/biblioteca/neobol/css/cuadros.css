@@ -1,0 +1,42 @@
+/* CSS Document */
+#biblios, #servicios, #historia{
+margin:0; 
+padding:20px 5px 10px 20px;
+/*font-size:16px;
+background-color:#F5F5F5;*/
+}
+
+#historia p{padding:10px 20px 10px 10px; text-align:justify; font-size:14px; line-height:125%; text-indent:10%; letter-spacing:-1px; }
+
+#biblios .titulos, #servicios .titulos, #historia .titulos{
+display:block;
+font-weight:bold;
+font-size:2.5em;
+padding-bottom:0.5em;
+line-height:92%;
+color:#05405E;
+text-shadow:2px 2px 0px #9B9B9B;
+zoom:1;
+filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color=#9B9B9B);
+border-bottom-color: #EDF7FC;
+border-bottom-style: ridge;
+border-bottom-width: 3px;
+}
+
+.circuns{font-weight:bold; font-size:15px; display:block; padding:1em; text-decoration:underline; }
+.nom{font-size:14px; font-weight:bold; }
+#biblios ul li{padding-bottom:0px; padding-top:0px; }
+#biblios ul li ul{margin:5px 0; padding-left: 15px;}
+#biblios ul li ul li a{font-size:12px; font-weight:bold; color:#0000FF; margin-right:1px;}
+#biblios ul li ul li ul li {font-size:12px; }
+
+#biblios ul{margin-left:0px; padding-left:0px; }
+#biblios ul li{list-style-type:none; }
+#biblios ul li ul{margin-left:25px; padding-left:0px;}
+#biblios ul li ul li{list-style-type:square; }
+
+#servicios ul li{font-size:14px; padding:5px; list-style-type:square; }
+
+.der{display:block; text-align:right; padding:5px 5px 5px 0; color:#05405E; }
+
+#historia p:first-letter{font-weight:bold; font-size:x-large; }

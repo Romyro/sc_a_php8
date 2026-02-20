@@ -1,0 +1,61 @@
+@charset "UTF-8";
+@media all{
+
+#bloque{
+   border:3px solid #747883;
+   border-color:#5D8DA6;
+   color:#fff;
+   font-family:Georgia,"Times New Roman",Times,serif;
+   margin:0px;
+   padding:20px;
+}  
+
+#bloque h2{
+    /*background:#ECD078;*/
+	/*background:#E4E5E9;*/
+	background:#DCE5F1;
+    color:#542437;
+    font-size:160%;
+    font-style:normal;
+    font-weight:bold;
+    letter-spacing:-1px;
+    line-height:115%;
+    margin-top:7px;
+	margin-bottom:5px;
+	padding:3px 0px;
+}
+#bloque p.details{
+    /*background:#542437;*/
+   	margin-top:7px;
+	/*background:#747883;*/
+	padding:2px 0px;
+	background-color:#CCCCCC;
+	
+}
+#bloque .fechaTop {
+    background:#FFF;
+    border:1px solid #ECD078;
+	border-color:#FFC973;
+    color:#542437;
+    float:left;
+    font-style:italic;
+    height:62px;
+    margin:0 10px;
+    overflow:hidden;
+    padding:0;
+    width:72px;
+}
+#bloque .dia {
+    font-size:22px;
+    font-weight:normal;
+    padding:7px 0 0;
+    text-align:center;
+}
+#bloque .mes {
+    font-size:11px;
+    padding:2px 0 0;
+    text-align:center;
+    text-transform:uppercase;
+}
+
+}

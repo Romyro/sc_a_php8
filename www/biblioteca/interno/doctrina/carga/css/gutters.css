@@ -1,0 +1,15 @@
+@charset "iso-8859-1";
+
+body{margin: 0; padding: 0.5%;	}
+
+p, h1, h2, h3, h4, h5, h6{margin:1em 0;	}
+
+.inside{padding:0 3%; }
+
+#leftColumn, #centerColumn, #rightColumn, #masthead{padding-top:0; padding-bottom: 0.5em; }
+
+#masthead, #footer{padding:1%;}
+
+.vnav{margin: 1em 0; }
+
+html>body #footer{padding-bottom: 1.01em;}

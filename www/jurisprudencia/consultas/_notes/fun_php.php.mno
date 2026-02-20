@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_texto" value="name:materia;datatype:string,name:voces;datatype:blob,name:texto;datatype:blob,name:fecha;datatype:date,name:expediente;datatype:string,name:magistrados;datatype:string,name:f_completo;datatype:blob" />
+</info>

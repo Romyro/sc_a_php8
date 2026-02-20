@@ -1,0 +1,111 @@
+.acord{
+	background-color: #eee;
+	border: 1px solid #EEEEEE;
+	border-radius: 3px;
+}
+
+.accordion-item {
+	color: #444;
+    borde:none;
+    padding: 18px;
+    display: block;
+}
+
+.accordion-panel {
+    height: 0px;
+    display: block;
+    overflow: hidden;
+    box-sizing: border-box;
+	/*padding:0 18px;*/
+	background: #FFFFFF;
+}
+
+
+.accordion-item:hover {
+	cursor:pointer;
+}
+
+
+
+.accordion-panel .accordion-item{
+	border-top:1px solid #eee;
+}
+
+.accordion-panel a {
+	padding:16px 18px;
+}
+
+/*
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  transition: 0.4s;
+}
+
+.active, .accordion:hover {
+  background-color: #ccc;
+}
+
+.accordion:after {
+  content: '\002B';
+  color: #777;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.active:after {
+  content: "\2212";
+}
+
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+*/
+
+/*
+.accordion-panel {
+    height: 0px;
+    display: block;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.accordion-item {
+    background: #eee;
+    border: 0 solid #868686;
+    border-radius: 3px;
+    padding:18px;
+    display: block;
+}
+
+    .accordion-item:hover {
+        background: #d0d0d0;
+        border-color: #757575;
+    }
+
+.accordion-panel {
+    background: #fff;
+    padding: 0px 5px;
+    margin-bottom: 5px;
+}
+
+    .accordion-panel.active {
+        border: 0.5px solid #535353;
+        border-radius: 3px;
+    }
+
+    .accordion-panel p {
+        margin: 5px 0px;
+    }
+	*/

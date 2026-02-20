@@ -1,0 +1,45 @@
+/* CSS Document */
+@media screen, projection{
+#sonElegidos {
+border-top-color: #7F9DB9;
+border-top-style: solid;
+border-top-width: 2px;
+margin-bottom: 1%;
+margin-left: 0;
+margin-right:0;
+margin-top: 2%;
+padding-bottom: 0.5%;
+padding-left: 2%;
+padding-right: 0.5%;
+padding-top: 0.5%;
+display:none;
+}
+
+#sonElegidos a:link,
+#sonElegidos a:visited, 
+#sonElegidos a:focus, 
+#sonElegidos a:hover{
+font-size:70%;
+color: #003366;
+font-weight: bold;
+text-decoration: none;
+}
+
+#sonElegidos a:hover {
+color: #006699;
+text-decoration: underline;
+}
+
+
+#elige{margin-bottom:1%; margin-left:0; margin-right:0; margin-top:1%; }
+
+.item{font-size:60%; display:block; margin-bottom:3px; }
+
+.item a:link, span.rojo{color:#FF0000; cursor:pointer; }
+span.gris{color:#999999; cursor:default; text-decoration:none; }
+span.rojo:hover{text-decoration:none; }
+#soloTexto div.masimprimir{font-size:0.70em; margin-top:10px; }
+
+#esPrint{display:none; background-color:#FFFFFF; }
+
+}

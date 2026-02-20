@@ -1,0 +1,26 @@
+/* CSS Document */
+
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; }
+body{width:96%; margin:10px auto; }
+#contenido{border:1px solid #000000; margin:40px 45px; padding:0; }
+h1{font-size:160%; margin:10px 40px; }
+p{text-align:justify; margin:10px 40px; }
+.menos{font-size:81.3%; font-weight:normal; }
+.rojo{color:#FF0000; font-size:inherit; }
+#datos{background-color:#565656; padding:7px 40px; color:#FFFFFF; font-weight:bold;  }
+#formulario{padding:10px 40px;  }
+label{font-size:106.3%; font-weight:bold; }
+
+input[type="text"], select{font-size:106.3%; padding:5px; margin:1px 0 30px 0; width:80%; padding-right:10px; }
+input[type="text"], select{border-top:0; border-right:0; border-left:0; border-bottom:2px solid #8CA7DE;}
+select{width:82.2%; 
+border: none;
+    border-radius: 4px;
+    background-color: #f1f1f1;
+	margin:5px 0 30px 0;}
+	
+#resulta{font-weight:bold; }
+
+input[type=text]:focus {
+    border-bottom-width: 3px;
+	}

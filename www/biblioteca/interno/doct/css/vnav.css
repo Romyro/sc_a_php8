@@ -1,0 +1,43 @@
+@charset "iso-8859-1";
+
+/*******************************************************************************
+*  vnav.css : 2004-07-21 : Ruthsarian Layouts
+* ------------------------------------------------------------------------------
+*  responsible for the vertical navigation elements commonly found in the left
+*  and / or right columns.
+*******************************************************************************/
+
+.vnav ul, .vnav ul li{
+margin: 0;
+padding: 0;
+list-style-type: none;
+display: block;
+}
+
+.vnav ul{
+border: solid 1px #000;
+border-bottom-width: 0;
+}
+
+.vnav ul li{border-bottom: solid 1px #000;}
+
+.vnav ul li a{
+display: block;
+text-decoration: none;
+padding: 2px 10px;
+}
+
+* html .vnav ul li a{/* hide from IE5.0/Win & IE5/Mac */
+height: 1%;
+}
+
+* html .vnav ul{
+position: relative;	/* IE needs this to fix a rendering problem */
+}
+
+.vnav h3{font-size:126%;}
+.vnav h4{font-size:100%;}
+.vnav h5{font-size:100%;}
+.vnav h6{font-size:100%;}
+
+.vnav h3, .vnav h4, .vnav h5, .vnav h6{margin-bottom:0; padding-bottom:0; }

@@ -1,0 +1,48 @@
+#esIdem {
+	margin-top: 20px;
+	background-color: #DCE3F1;
+	border-radius: 5px;
+	display: none;
+}
+
+#esIdem #dato_idem {
+	padding: 20px;
+}
+
+#esIdem #mfallo,
+#esIdem #msumario {
+	display:none;
+}
+
+#esMantiene {
+	padding: 30px 0;
+}
+
+#esMantiene .mantieneF {
+	border-top: 1px solid #456AB3;
+	border-bottom: 1px solid #456AB3;
+	padding: 20px 0;
+	margin-bottom: 20px;
+	
+}
+
+#esMantiene .mantieneF .eti { 
+	margin-right: 5px; 
+}
+
+
+#esMantiene .mantieneS { 
+	text-align: justify;
+}
+
+
+#esMantiene .mantieneS .m_voces{
+	padding: 10px 0;
+}
+
+#esMantiene .mantieneS a.m_enlace {
+	display: block;
+	padding: 10px 0 20px 0;
+	margin-bottom: 20px;
+	border-bottom: 1px dotted #456AB3;
+}

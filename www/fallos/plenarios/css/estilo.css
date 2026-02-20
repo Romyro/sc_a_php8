@@ -1,0 +1,31 @@
+#fijo{background-color:#FFFFFF; margin:0 auto 20px auto; padding:0px; width:100%; }
+
+#contenido{width:97%; margin:15px auto 10px auto; padding:10px 30px 10px 20px; color:#000000; }
+
+#datos{width:97%; margin:5px auto; padding:10px 20px; background-color:#fff; color:#023e68; 
+border:1px solid rgba(2, 62, 104, 0.3); border-radius:6px; -moz-border-radius:6px; -webkit-border-radius:6px;
+box-shadow: 5px 5px 5px 0 rgba(2, 62, 104, 0.3), -2px -2px 2px 0 rgba(2, 62, 104, 0.3);
+-webkit-box-shadow:5px 5px 5px rgba(2, 62, 104, 0.3), -2px -2px 2px rgba(2, 62, 104, 0.3);
+-moz-box-shadow:5px 5px 5px rgba(2, 62, 104, 0.3), -2px -2px 2px rgba(2, 62, 104, 0.3);
+}
+#datos p{font-size:14px; font-style:italic; line-height:140%; padding:20px; text-indent:0px; }
+
+.sticky + #datos {margin-top:10px;}
+.sticky + #contenido{padding-top:150px; }
+/*********************************************************************************************************/
+
+/*********************************************************************************************************/
+
+table.firmas{width:100%; margin:1px auto; }
+table.firmas, table.firmas tr, table.firmas td{border:0; }
+table.firmas td{text-align:left; padding:10px; font-size:14px; }
+table.cent td{text-align:center; }
+
+ol, ul{}
+ol li, ul li{margin:0 0 0 7%; padding:0px 0 0px 5px; }  
+ol li p, ul li p{text-indent:0px; } 
+/*ul p{margin:0 0 0 7%; padding:5px 0 5px 5px; text-indent:0px; }  */
+
+#contenido p a{font-size:inherit; }
+
+#contenido p.derecha{text-align:right; font-weight:normal; font-size:14px; }

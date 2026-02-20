@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_sumarios" value="name:tot;datatype:integer" />
+	<infoitem key="UD_fallos" value="name:id;datatype:integer,name:fallo;datatype:varchar,name:relacionados;datatype:varchar,name:fecha;datatype:date,name:expediente;datatype:varchar,name:actor;datatype:varchar,name:demandado;datatype:varchar,name:objeto;datatype:varchar,name:magistrados;datatype:varchar,name:disidentes;datatype:varchar,name:referencias;datatype:varchar,name:publicacion;datatype:varchar,name:instancia;datatype:varchar,name:sala;datatype:char,name:tipo;datatype:varchar,name:libro;datatype:varchar,name:fojas;datatype:char" />
+	<infoitem key="UD_juris_norma" value="name:id;datatype:integer,name:norma;datatype:char,name:tipo;datatype:varchar" />
+	<infoitem key="UD_referencias" value="name:id;datatype:integer,name:norma;datatype:char,name:numero;datatype:integer,name:articulo;datatype:integer,name:dia;datatype:char,name:mes;datatype:char,name:año;datatype:varchar,name:inciso;datatype:varchar,name:provincia;datatype:char,name:sumario;datatype:integer" />
+</info>

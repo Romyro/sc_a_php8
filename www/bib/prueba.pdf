@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+	<meta charset="UTF-8"> 
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="prueba_files/all.min.css">
+    
+    <!--<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.6/jspdf.plugin.autotable.min.js"></script>    
+    
+    <script src="http://www2.jus.mendoza.gov.ar/ejemplos/jsPDF-AutoTable-master/examples/libs/faker.min.js"></script>
+    
+    <script src="funciones/logo.js"></script>-->
+    <link href="prueba_files/base.css" rel="stylesheet">
+    <link href="prueba_files/visualizar.css" rel="stylesheet">
+    <link href="prueba_files/grilla.css" rel="stylesheet">
+    <link href="prueba_files/interface.css" rel="stylesheet">
+<script src="prueba_files/paged.min.js"></script>
+
+    
+</head>
+  
+<body id="esbody">
+	<button onclick="topFunction()" id="botonTop" title="Ir a Arriba"><i class="fas fa-angle-up"></i></button>
+    
+
+<div class="header">
+	<a id="logo" href="http://jusmendoza.gob.ar/" title="Poder Judicial de Mendoza"><img src="prueba_files/logo.png" alt="Poder Judicial Mendoza"></a>
+</div>
+
+<div class="navegador">
+ 	<div class="topnav" id="esTopnav"></div>    
+</div>
+
+<div class="subtop"></div>
+
+<ul class="breadcrumb">
+    <li><a href="http://www2.jus.mendoza.gov.ar/bib/index.php">Biblioteca Martín Zapata</a></li>
+    <li>Boletín</li>
+</ul>
+
+
+
+<div class="main" id="main">
+	
+	
+    <table id="datos">
+        <tbody><tr>
+            <th scope="row"><span class="eti">Titulo</span></th>
+            <td>La mirada de la legislación argentina en materia de eutanasia y cuidados paliativos</td>
+        </tr>
+        <tr>
+            <th scope="row"><span class="eti">Autor</span></th>
+            <td>Bernasconi, Julieta.</td>
+        </tr>
+        <tr>
+            <th scope="row"><span class="eti">Origen</span></th>
+            <td>Lejister ~ Cita on line: 	IJ-MMMCCCXC-568</td>                
+        </tr>
+        <tr class="botonera">
+        	<td colspan="2" style="text-align:right;">
+            	<button class="btn" onclick="window.print()"><i class="fa-regular fa-file-pdf"></i> .Pdf</button>
+            </td>
+        </tr>
+        <!--
+        <tr>
+        <th scope="row">&nbsp;</th>
+        <td>&nbsp;</td>
+        <tr>
+        <tr id="tab_texto"><td colspan="2"><br><p style="text-align:center"><strong><u>La mirada de la legislación argentina en materia de eutanasia y cuidados paliativos</u></strong></p>
+<p>Por Julieta Bernasconi*</p>
+<p style="text-align:justify">La República Argentina, a partir de la Ley
+ N° 27.678, publicada en el Boletín Oficial el 21 de Julio de 2022, 
+regula los cuidados paliativos. A través de esta norma, procura 
+garantizar prestaciones integrales a los pacientes que sufren 
+enfermedades amenazantes o limitantes para su vida.&nbsp;</p>
+<p style="text-align:justify">En primer lugar, encuadra a los cuidados paliativos en su art. 3 como:</p>
+<p style="text-align:justify">"un modelo de atención que mejora la 
+calidad de vida de pacientes y familias que se enfrentan a los problemas
+ asociados con enfermedades que amenazan o limitan la vida, a través de 
+la prevención y alivio del sufrimiento por medio de la identificación 
+temprana, evaluación y tratamiento del dolor y otros problemas, físicos,
+ psicológicos, sociales y espirituales".</p>
+<p style="text-align:justify">Asimismo, la norma establece el alcance del término "enfermedades amenazantes y/o limitantes para la vida" como</p>
+<p style="text-align:justify">"aquellas en las que existe riesgo de 
+muerte. En general se trata de enfermedades graves, y/o crónicas 
+complejas, progresivas y/o avanzadas que afecten significativamente la 
+calidad de vida de quien las padece y la de su familia".</p>
+<p style="text-align:justify">Esta norma procura asegurar el acceso de 
+los pacientes a prestaciones integrales sobre cuidados paliativos en los
+ ámbitos públicos, privados y de la seguridad social; como así también 
+el acompañamiento a sus familiares.</p>
+<p style="text-align:justify">Asimismo, la reciente ley de cuidados 
+paliativos fomenta el desarrollo de estrategias centradas en la persona,
+ interdisciplinarias, que atienda las necesidades físicas, psíquicas, 
+sociales y espirituales de los pacientes que padecen enfermedades 
+amenazantes o limitantes para la vida.</p>
+<p style="text-align:justify">Específicamente, entre sus objetivos, 
+establece la promoción al acceso a terapias farmacológicas y no 
+farmacológicas basadas en evidencia científica y aprobadas en el país 
+para la atención paliativa.</p>
+<p style="text-align:justify">También la ley impulsa la formación profesional de grado, posgrado, educación continua e investigación en cuidados paliativos.</p>
+<p style="text-align:justify">Entre los principios de la Ley N° 27.678 
+enumerados en su art. 4, encontramos el respeto por la vida y el 
+bienestar de las personas; la equidad en el acceso a las prestaciones 
+sobre cuidados paliativos; intervenciones que respondan a la mejor 
+evidencia científica disponible; respeto a la dignidad humana y respeto 
+del paciente e interculturalidad.</p>
+<p style="text-align:justify">La norma refiere que la autoridad de 
+aplicación será definida por el Poder Ejecutivo y que será la encargada 
+de desarrollar un modelo integral de atención de cuidados paliativos de 
+acceso oportuno y continuo a lo largo de las diferentes etapas de la 
+vida, desde el inicio y hasta su fin; incluyendo los diversos niveles y 
+modalidades de atención (hospitalaria, domiciliaria, etc.).</p>
+<p style="text-align:justify">Además, esta ley coloca como sujetos 
+receptores no sólo a los pacientes sino también a sus familias, 
+abarcando todos los períodos de acompañamiento desde el inicio de las 
+dolencias y hasta el duelo, en caso de fallecimiento.</p>
+<p style="text-align:justify">Por otra parte, la norma propicia la 
+formación de equipos de trabajo interdisciplinarios, y favorece la 
+participación del voluntariado.</p>
+<p style="text-align:justify">De igual modo, fomenta la formación, capacitación e investigación en cuidados paliativos.</p>
+<p style="text-align:justify">También la ley busca brindar a la sociedad
+ herramientas esenciales para el cuidado del paciente en el ámbito 
+familiar y comunitario; elaborar y difundir materiales accesibles 
+orientados a la sensibilización acerca de los derechos de las personas a
+ recibir cuidados paliativos; y el enfoque integral de los mismos.</p>
+<p style="text-align:justify">Esta nueva norma, se suma a los ya 
+regulados derechos de los pacientes en el tramo final de la vida, y 
+especialmente a la denominada "ley de muerte digna".</p>
+<p style="text-align:justify">Conforme la legislación vigente en 
+Argentina, las prácticas eutanásicas y el suicidio asistido no se 
+encuentran amparados. Nuestro país regula la ortotanasia, por la cual el
+ paciente puede, ante determinadas circunstancias, rechazar tratamientos
+ y evitar la prolongación innecesaria de la agonía, evitando el 
+encarnizamiento terapéutico; y también se permite prever directivas 
+anticipadas.</p>
+<p style="text-align:justify">El Código Civil y Comercial de la Nación, en su art. 60, establece en relación a las directivas anticipadas:</p>
+<p style="text-align:justify">"La persona plenamente capaz puede 
+anticipar directivas y conferir mandato respecto de su salud y en 
+previsión de su propia incapacidad. Puede también designar a la persona o
+ personas que han de expresar el consentimiento para los actos médicos y
+ para ejercer su curatela. Las directivas que impliquen desarrollar 
+prácticas eutanásicas se tienen por no escritas".</p>
+<p style="text-align:justify">Complementariamente, la denominada "ley de
+ muerte digna", N° 26.742, contempla la posibilidad de que, en caso de 
+padecer una enfermedad irreversible, incurable, o cuando se encuentre en
+ estado terminal, o haya sufrido lesiones que lo coloquen en igual 
+situación, el derecho a rechazar procedimientos quirúrgicos, de 
+hidratación, alimentación, de reanimación artificial o al retiro de 
+medidas de soporte vital, cuando sean extraordinarios o 
+desproporcionados en relación a las perspectivas de mejoría, o produzcan
+ sufrimiento desmesurado, o tengan por único efecto la prolongación en 
+el tiempo de ese estadio terminal, irreversible e incurable; de este 
+modo el art. 1 de la Ley N° 26.742, modificatoria de la norma N° 26.529 
+llamada "Ley de derechos del paciente en su relación con los 
+profesionales e instituciones de salud" refiere:</p>
+<p style="text-align:justify">"El paciente tiene derecho a aceptar o 
+rechazar determinadas terapias o procedimientos médicos o biológicos, 
+con o sin expresión de causa, como así también a revocar posteriormente 
+su manifestación de la voluntad".</p>
+<p style="text-align:justify">El mismo artículo en su cuarto párrafo establece:</p>
+<p style="text-align:justify">"el paciente que presente una enfermedad 
+irreversible, incurable o se encuentre en estadio terminal, o haya 
+sufrido lesiones que lo coloquen en igual situación, informado en forma 
+fehaciente, tiene el derecho a manifestar su voluntad en cuanto al 
+rechazo de procedimientos quirúrgicos, de reanimación artificial o al 
+retiro de medidas de soporte vital cuando sean extraordinarias o 
+desproporcionadas en relación con la perspectiva de mejoría, o produzcan
+ un sufrimiento desmesurado. También podrá rechazar procedimientos de 
+hidratación o alimentación cuando los mismos produzcan como único efecto
+ la prolongación en el tiempo de este estadio terminal irreversible o 
+incurable".</p>
+<p style="text-align:justify">Por otro lado, el art. 59 inciso g) del 
+Código Civil y Comercial de la Nación refiere, en relación al 
+consentimiento informado, como declaración de voluntad expresada por el 
+paciente, luego de recibir información clara, precisa y adecuada tiene 
+la potestad de</p>
+<p style="text-align:justify">"en caso de padecer una enfermedad 
+irreversible, incurable, o cuando se encuentre en estado terminal, o 
+haya sufrido lesiones que lo coloquen en igual situación, el derecho a 
+rechazar procedimientos quirúrgicos, de hidratación, alimentación, de 
+reanimación artificial o al retiro de medidas de soporte vital, cuando 
+sean extraordinarios o desproporcionados en relación a las perspectivas 
+de mejoría, o produzcan un sufrimiento desmesurado, o tengan por único 
+efecto la prolongación en el tiempo de ese estadio terminal irreversible
+ e incurable".</p>
+<p style="text-align:justify">Las enfermedades potencialmente 
+terminales, si bien pueden ser diagnosticadas en cualquier edad de la 
+persona, mayoritariamente aparecen en el grupo etario de adultos 
+mayores. Conforme datos de la Organización Mundial de la Salud, la 
+necesidad mundial de cuidados paliativos irá aumentando como 
+consecuencia del incremento de enfermedades no transmisibles y del 
+proceso de envejecimiento de la población; por lo cual reviste suma 
+importancia poner en marcha la reciente ley de cuidados paliativos de 
+nuestro país.</p>
+<p style="text-align:justify">&nbsp;</p>
+<p style="text-align:justify">&nbsp;</p>
+<p style="text-align:justify"><em>* Julieta Bernasconi es Directora de 
+la Carrera de Abogacía de la Facultad de Derecho y Ciencias Sociales de 
+la Universidad de Belgrano.</em></p></td></tr>
+        -->
+    </tbody></table>
+    
+       
+    <div id="elTexto"><p style="text-align:center"><strong><u>La mirada de la legislación argentina en materia de eutanasia y cuidados paliativos</u></strong></p>
+<p>Por Julieta Bernasconi*</p>
+<p style="text-align:justify">La República Argentina, a partir de la Ley
+ N° 27.678, publicada en el Boletín Oficial el 21 de Julio de 2022, 
+regula los cuidados paliativos. A través de esta norma, procura 
+garantizar prestaciones integrales a los pacientes que sufren 
+enfermedades amenazantes o limitantes para su vida.&nbsp;</p>
+<p style="text-align:justify">En primer lugar, encuadra a los cuidados paliativos en su art. 3 como:</p>
+<p style="text-align:justify">"un modelo de atención que mejora la 
+calidad de vida de pacientes y familias que se enfrentan a los problemas
+ asociados con enfermedades que amenazan o limitan la vida, a través de 
+la prevención y alivio del sufrimiento por medio de la identificación 
+temprana, evaluación y tratamiento del dolor y otros problemas, físicos,
+ psicológicos, sociales y espirituales".</p>
+<p style="text-align:justify">Asimismo, la norma establece el alcance del término "enfermedades amenazantes y/o limitantes para la vida" como</p>
+<p style="text-align:justify">"aquellas en las que existe riesgo de 
+muerte. En general se trata de enfermedades graves, y/o crónicas 
+complejas, progresivas y/o avanzadas que afecten significativamente la 
+calidad de vida de quien las padece y la de su familia".</p>
+<p style="text-align:justify">Esta norma procura asegurar el acceso de 
+los pacientes a prestaciones integrales sobre cuidados paliativos en los
+ ámbitos públicos, privados y de la seguridad social; como así también 
+el acompañamiento a sus familiares.</p>
+<p style="text-align:justify">Asimismo, la reciente ley de cuidados 
+paliativos fomenta el desarrollo de estrategias centradas en la persona,
+ interdisciplinarias, que atienda las necesidades físicas, psíquicas, 
+sociales y espirituales de los pacientes que padecen enfermedades 
+amenazantes o limitantes para la vida.</p>
+<p style="text-align:justify">Específicamente, entre sus objetivos, 
+establece la promoción al acceso a terapias farmacológicas y no 
+farmacológicas basadas en evidencia científica y aprobadas en el país 
+para la atención paliativa.</p>
+<p style="text-align:justify">También la ley impulsa la formación profesional de grado, posgrado, educación continua e investigación en cuidados paliativos.</p>
+<p style="text-align:justify">Entre los principios de la Ley N° 27.678 
+enumerados en su art. 4, encontramos el respeto por la vida y el 
+bienestar de las personas; la equidad en el acceso a las prestaciones 
+sobre cuidados paliativos; intervenciones que respondan a la mejor 
+evidencia científica disponible; respeto a la dignidad humana y respeto 
+del paciente e interculturalidad.</p>
+<p style="text-align:justify">La norma refiere que la autoridad de 
+aplicación será definida por el Poder Ejecutivo y que será la encargada 
+de desarrollar un modelo integral de atención de cuidados paliativos de 
+acceso oportuno y continuo a lo largo de las diferentes etapas de la 
+vida, desde el inicio y hasta su fin; incluyendo los diversos niveles y 
+modalidades de atención (hospitalaria, domiciliaria, etc.).</p>
+<p style="text-align:justify">Además, esta ley coloca como sujetos 
+receptores no sólo a los pacientes sino también a sus familias, 
+abarcando todos los períodos de acompañamiento desde el inicio de las 
+dolencias y hasta el duelo, en caso de fallecimiento.</p>
+<p style="text-align:justify">Por otra parte, la norma propicia la 
+formación de equipos de trabajo interdisciplinarios, y favorece la 
+participación del voluntariado.</p>
+<p style="text-align:justify">De igual modo, fomenta la formación, capacitación e investigación en cuidados paliativos.</p>
+<p style="text-align:justify">También la ley busca brindar a la sociedad
+ herramientas esenciales para el cuidado del paciente en el ámbito 
+familiar y comunitario; elaborar y difundir materiales accesibles 
+orientados a la sensibilización acerca de los derechos de las personas a
+ recibir cuidados paliativos; y el enfoque integral de los mismos.</p>
+<p style="text-align:justify">Esta nueva norma, se suma a los ya 
+regulados derechos de los pacientes en el tramo final de la vida, y 
+especialmente a la denominada "ley de muerte digna".</p>
+<p style="text-align:justify">Conforme la legislación vigente en 
+Argentina, las prácticas eutanásicas y el suicidio asistido no se 
+encuentran amparados. Nuestro país regula la ortotanasia, por la cual el
+ paciente puede, ante determinadas circunstancias, rechazar tratamientos
+ y evitar la prolongación innecesaria de la agonía, evitando el 
+encarnizamiento terapéutico; y también se permite prever directivas 
+anticipadas.</p>
+<p style="text-align:justify">El Código Civil y Comercial de la Nación, en su art. 60, establece en relación a las directivas anticipadas:</p>
+<p style="text-align:justify">"La persona plenamente capaz puede 
+anticipar directivas y conferir mandato respecto de su salud y en 
+previsión de su propia incapacidad. Puede también designar a la persona o
+ personas que han de expresar el consentimiento para los actos médicos y
+ para ejercer su curatela. Las directivas que impliquen desarrollar 
+prácticas eutanásicas se tienen por no escritas".</p>
+<p style="text-align:justify">Complementariamente, la denominada "ley de
+ muerte digna", N° 26.742, contempla la posibilidad de que, en caso de 
+padecer una enfermedad irreversible, incurable, o cuando se encuentre en
+ estado terminal, o haya sufrido lesiones que lo coloquen en igual 
+situación, el derecho a rechazar procedimientos quirúrgicos, de 
+hidratación, alimentación, de reanimación artificial o al retiro de 
+medidas de soporte vital, cuando sean extraordinarios o 
+desproporcionados en relación a las perspectivas de mejoría, o produzcan
+ sufrimiento desmesurado, o tengan por único efecto la prolongación en 
+el tiempo de ese estadio terminal, irreversible e incurable; de este 
+modo el art. 1 de la Ley N° 26.742, modificatoria de la norma N° 26.529 
+llamada "Ley de derechos del paciente en su relación con los 
+profesionales e instituciones de salud" refiere:</p>
+<p style="text-align:justify">"El paciente tiene derecho a aceptar o 
+rechazar determinadas terapias o procedimientos médicos o biológicos, 
+con o sin expresión de causa, como así también a revocar posteriormente 
+su manifestación de la voluntad".</p>
+<p style="text-align:justify">El mismo artículo en su cuarto párrafo establece:</p>
+<p style="text-align:justify">"el paciente que presente una enfermedad 
+irreversible, incurable o se encuentre en estadio terminal, o haya 
+sufrido lesiones que lo coloquen en igual situación, informado en forma 
+fehaciente, tiene el derecho a manifestar su voluntad en cuanto al 
+rechazo de procedimientos quirúrgicos, de reanimación artificial o al 
+retiro de medidas de soporte vital cuando sean extraordinarias o 
+desproporcionadas en relación con la perspectiva de mejoría, o produzcan
+ un sufrimiento desmesurado. También podrá rechazar procedimientos de 
+hidratación o alimentación cuando los mismos produzcan como único efecto
+ la prolongación en el tiempo de este estadio terminal irreversible o 
+incurable".</p>
+<p style="text-align:justify">Por otro lado, el art. 59 inciso g) del 
+Código Civil y Comercial de la Nación refiere, en relación al 
+consentimiento informado, como declaración de voluntad expresada por el 
+paciente, luego de recibir información clara, precisa y adecuada tiene 
+la potestad de</p>
+<p style="text-align:justify">"en caso de padecer una enfermedad 
+irreversible, incurable, o cuando se encuentre en estado terminal, o 
+haya sufrido lesiones que lo coloquen en igual situación, el derecho a 
+rechazar procedimientos quirúrgicos, de hidratación, alimentación, de 
+reanimación artificial o al retiro de medidas de soporte vital, cuando 
+sean extraordinarios o desproporcionados en relación a las perspectivas 
+de mejoría, o produzcan un sufrimiento desmesurado, o tengan por único 
+efecto la prolongación en el tiempo de ese estadio terminal irreversible
+ e incurable".</p>
+<p style="text-align:justify">Las enfermedades potencialmente 
+terminales, si bien pueden ser diagnosticadas en cualquier edad de la 
+persona, mayoritariamente aparecen en el grupo etario de adultos 
+mayores. Conforme datos de la Organización Mundial de la Salud, la 
+necesidad mundial de cuidados paliativos irá aumentando como 
+consecuencia del incremento de enfermedades no transmisibles y del 
+proceso de envejecimiento de la población; por lo cual reviste suma 
+importancia poner en marcha la reciente ley de cuidados paliativos de 
+nuestro país.</p>
+<p style="text-align:justify">&nbsp;</p>
+<p style="text-align:justify">&nbsp;</p>
+<p style="text-align:justify"><em>* Julieta Bernasconi es Directora de 
+la Carrera de Abogacía de la Facultad de Derecho y Ciencias Sociales de 
+la Universidad de Belgrano.</em></p></div>
+        
+       
+</div>  
+    
+
+<script type="text/javascript"> 
+
+
+
+function armarPdf(){
+	
+	
+	$('#tab_texto').css("display","table-row");
+	var doc = new jsPDF('p', 'pt', 'a4')	
+	doc.text('Biblioteca "Martín Zapata"\r', 20 , 40)
+	
+	
+	var finalY = 50
+	doc.autoTable({
+			startY: finalY + 10,
+			html: '.datos',		
+        	theme: 'striped',
+		})
+	finalY = doc.lastAutoTable.finalY + 30
+	
+	//var texto = fromhtml("#elTexto);
+	
+	/*// Libros
+	if(li > 0){		
+		doc.text('Mesa de Entradas: ' + li, 40, finalY)		
+		doc.autoTable({
+			startY: finalY + 10,
+			html: '.tablaLibros',		
+        	theme: 'striped',
+		})
+		finalY = doc.lastAutoTable.finalY + 30
+	} // li
+	
+	// Sala
+	if(sa > 0){	
+		doc.text('Sala de Lectura: ' + sa, 40, finalY)		
+		doc.autoTable({
+			startY: finalY + 10,
+			html: '.tablaSala',		
+        	theme: 'striped',
+		})
+	} // li*/
+	var origen =  document.getElementById("elTexto");
+	doc.fromHTML(origen,20,finalY);	
+	var d = Date.now();
+	doc.save(d);
+}
+/*
+
+
+$("#btnDownload").click(function(){    
+	
+	var doc = new jsPDF();   
+	
+		var elementHandler = {
+			'#ignorePDF': function(element, renderer) {return true; }    
+    	}; 
+		
+		var margins = { top: 20, right: 20, bottom: 20, left: 20 }
+		
+		doc.addImage(logo, 'JPEG', 20, 5);
+		
+		var source = document.getElementById("contenido");
+	 	
+		doc.fromHTML(source, 20, 30, {    
+            'width': 180,    
+            'elementHandlers': elementHandler    
+        });       
+    	doc.save('HTML-To-PDF-Dvlpby-Bhavdip.pdf');    
+      
+       
+});    
+*/ 
+	
+</script>
+
+  
+
+</body></html>

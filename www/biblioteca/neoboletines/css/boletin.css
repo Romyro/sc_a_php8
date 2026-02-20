@@ -1,0 +1,56 @@
+/* CSS Document h6 105 h5 110 h4 115 h3 120 h2 125 h1 200 */
+#derecha #esDia h1,
+#derecha #esDia h2,
+#derecha #esDia h3,
+#derecha #esDia h4,
+#derecha #esDia h5,
+#derecha #esDia h6{font-weight:bold; }
+
+#derecha #esDia h3{font-size:220%; margin:10px 0 10px 0; }
+
+#derecha #sonDoctrinas h4,
+#derecha #sonFallos h4{font-size:180%; margin:10px 0 20px 0;}
+
+#derecha #sonFallos h5{font-size:140%; margin:10px 0 20px 0; }
+
+#derecha #sonFallos h5 .mendoza a{color:#0000FF; }
+
+#derecha #sonDoctrinas .titulo,
+#derecha #sonFallos .voces{margin:10px 0px 0px 0; padding:0; font-size:105%; }
+
+#derecha #sonFallos .voces{text-align:justify; }
+
+#derecha #sonDoctrinas ul,
+#derecha #sonFallos ul{margin:0px 20px 20px; padding:0 10px; list-style-type:circle;}
+
+#derecha #sonDoctrinas ul li,
+#derecha #sonFallos ul li{font-size:95%; }
+
+#derecha #sonDoctrinas ul li a,
+#derecha #sonDoctrinas ul li a:link,
+#derecha #sonDoctrinas ul li a:hover,
+#derecha #sonDoctrinas ul li a:visited
+#derecha #sonFallos ul li a,
+#derecha #sonFallos ul li a:link,
+#derecha #sonFallos ul li a:hover,
+#derecha #sonFallos ul li a:visited{color:#0000FF; font-size:90%; font-weight:normal; }
+
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes{margin:5px 0px; padding:0; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul{margin:0; padding:0; color:#BFEBFF; list-style-type:square; padding-left:10px; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul li{margin:0px; padding:3px 0 3px 0px; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul li a,
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul li a:link,
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul li a:visited
+{margin:0; padding:0; color:#BFEBFF; font-weight:normal; font-size:100%; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #bolAntes ul li a:hover{font-size:115%; color:#FFFF00; text-decoration:none; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #nested.acc li .acc-section .acc-content ul li a{color:#BFEBFF; font-size:95%; font-weight:normal; line-height:98%; }
+
+#izquierda #menuV #acc.acc li .acc-section .acc-content #nested.acc li .acc-section .acc-content ul li a:hover{text-decoration:none; color:#FFFF00; }
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div#a2010.acc-content{height:70px;overflow:auto;}

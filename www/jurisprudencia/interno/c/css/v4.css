@@ -1,0 +1,278 @@
+@charset "iso-8859-1";
+
+.botonera_S{
+background-color:#ACC8E3;
+border-bottom:4px solid #ECE9D8;
+text-align:left;
+padding:1%;
+}
+
+.botonera{margin:-1% -2% 1% -2%; padding:1%; background-color:#FFF8E4; 
+border-bottom:4px solid #ECE9D8; text-align:left;
+}
+
+.botonera ul,
+.botonera_S ul{margin:0; padding:0; }
+
+.botonera ul li,
+.botonera_S ul li{list-style-type:none; display:inline; border-right: 4px solid #ECE9D8; padding:5px;}
+
+.botonera ul li a, .botonera a, 
+.botonera ul li a:link, .botonera a:link
+.botonera ul li a:visited, .botonera a:visited,
+.botonera ul li a:active, .botonera a:active, 
+.botonera ul li a:hover, .botonera a:hover, 
+.botonera_S ul li a, .botonera_S a,
+.botonera_S ul li a:link, .botonera_S a:link, 
+.botonera_S ul li a:visited, .botonera_S a:visited,
+.botonera_S ul li a:active, .botonera_S a:active, 
+.botonera_S ul li a:hover, .botonera_S a:hover,
+.linksComun a, 
+.linksComun a:link, 
+.linksComun a:visited,
+.linksComun a:active,
+.linksComun a:hover,
+#eliminaRef a,
+#eliminaRef a:link,
+#eliminaRef a:visited,
+#eliminaRef a:active,
+#eliminaRef a:hover{
+text-decoration:underline;
+color:#003399;
+padding:1%;
+font-size:90%;
+}
+.botonera ul li a:hover, .botonera a:hover,
+.botonera_S ul li a:hover, .botonera_S a:hover,
+.linksComun a:hover
+{
+text-decoration:none;
+background-color:#ECE9D8;
+}
+
+#eliminaRef a:hover{
+font-weight:bold;
+font-size:100%;
+}
+
+.linksComun{
+background-color:#FFFFFF;
+padding:1% 1% 2% 0;
+border-bottom:4px solid #ECE9D8;
+margin:1% 0;
+}
+.esSumario{
+padding:5px;
+background-color:#FFFFFF;
+}
+
+.materiaS{
+display:block;
+text-align:right;
+font-weight:bold;
+text-decoration:underline;
+padding:7px 0;
+}
+
+.vocesS{
+display:block;
+text-align:left;
+font-weight:bold;
+padding:5px 0;
+}
+
+.textoS{
+display:block;
+text-align:left;
+font-weight:normal;
+padding:5px 0;
+}
+
+.sumarioS{
+display:block;
+text-align:left;
+font-weight:normal;
+font-size:90%;
+padding:0;
+}
+
+.normas{
+display:block;
+text-align:left;
+font-weight:normal;
+font-size:95%;
+padding:7px 0;
+}
+
+
+#esFallo{
+background-color:#ECE9D8; 
+border-bottom:3px solid #FFF8E4;
+border-top:3px solid #FFF8E4;
+padding:1% 2%;
+line-height:140%;
+}
+
+.eti{
+color:#666666;
+font-size:85%;
+font-weight:bold;
+}
+
+.rojobold{color:#FF0000; font-weight:bold; text-decoration:underline; }
+
+
+#sTe{
+z-index:3; 
+position:absolute; 
+padding:5px;
+left:5px;
+background-color:#FFF8E4;
+height:310px; 
+display:none;
+margin-right:0pt;
+}
+
+#arribaT{
+text-align:right;
+font-size:90%;
+padding:5px;
+border-bottom:2px solid #ECE9D8;
+margin-bottom:5px;
+}
+
+#cajaT{
+overflow:auto;
+height:250px;
+z-index:3;
+padding:10px 0;
+margin:0;
+}
+
+#cajaT ul{margin:0; padding:0; list-style-type:none; }
+
+#cajaT ul li{margin:3px 1px 3px 1px; display:block; }
+
+#cajaT ul li a,
+#cajaT ul li a:link,
+#cajaT ul li a:visited,
+#cajaT ul li a:active{
+text-decoration:none;
+color:#0000FF;
+font-size:85%;
+}
+
+#cajaT ul li a:hover{
+text-decoration:underline;
+font-weight:bold;
+font-size:100%;
+color:#0000FF;
+}
+
+/*#botoneraF_inf ul li a{border-right:3px solid #ECE9D8; }*/
+
+/*#botoneraS ul li a{border-right:3px solid #ECEEEF;}
+#botoneraS ul{border-bottom:5px solid #ECEEEF; }
+
+
+/*#botoneraF_inf ul li a:hover{background-color:#FFF8E4; color:#0000FF; }
+#botoneraS ul li a:hover{background-color:#ECEEEF; color:#0000FF; }*/
+
+body{
+	/*/*//*/ width: 130%;			/* nn4 fix */
+}
+.hide{
+	display: none;
+}
+.clear, #nspieClear{clear: both;}
+
+#derecha{
+
+/*/*/ /*margin: 0 12em;			/* ie4 fix */
+}
+
+#izquierda{
+
+}
+
+#arriba, .hnav, #derecha, #pie
+{
+	/*/*//*/ border: none;			/* nn4 fix */
+	/*/*//*/ margin: 0;			/* nn4 fix */
+}
+#nspieClear
+{
+	/*/*//*/ display: block;		/* nn4 fix */
+}
+#pie{
+clear:both;
+text-align:center;
+}
+
+
+/*-*-*- hnav.css -*-*-*/
+
+/*/*//*/
+	.hnav
+	{
+		text-align: center;
+		padding: none;
+	}
+	.hnav ul, .hnav ul li
+	{
+		list-style-type: none;
+		display: inline;
+	}
+/*--> IE4 does not do inline lists, so this CSS is shown only to NN4. <--*/
+
+
+/*-*-*- borders.css -*-*-
+
+#arriba, #pie, .hnav, #derecha{border: solid 1px #000;}*/
+
+#arriba
+{
+	/*/*//*/ border-width: 0 0 1px 0;	/* hide from ie4 */
+}
+#pie
+{
+	/*/*//*/ border-width: 1px 0 0 0;	/* hide from ie4 */
+}
+.hnav
+{
+	/*/*/ border-top-width: 0;		/* hide from nn4 */
+	/*/*//*/ border-width: 1px 0;		/* hide from ie4 */
+}
+#derecha{margin-top: -1px; }
+
+/*-*-*- colors.css -*-*-*/
+
+body{
+	background-color: #fff;
+	/*/*//*/ background-color: #ccc;	/* nn4 coloring */
+	color: #000;
+}
+
+
+#derecha					/* selector case hack */
+{
+	color: #000;
+	background-color: #eee;
+}
+
+
+/*-*-*- gutters.css (or what's left) -*-*-*/
+
+#arriba
+{
+	/*/*//*/ padding-bottom: 0;		/* nn4 fix */
+}
+#arriba h1
+{
+	/*/*/ margin: 0;			/* ie4 fix */
+}
+.hnav ul
+{
+	/*/*/ margin-top: 0;			/* ie4 fix */
+	/*/*//*/ padding: 0.1em 0 0.4em ;	/* nn4 fix */
+}

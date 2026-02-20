@@ -1,0 +1,85 @@
+/* CSS Document h6 105 h5 110 h4 115 h3 120 h2 125 h1 200 */
+#esBoletin{margin:0; padding:0.5em 0.5em; }
+
+#esBoletin #esDia{
+background-color:#F9F9F9;
+padding:15px 1px 10px 10px;
+border:1px solid #CCCCCC;
+}
+
+#esBoletin #esListadoD{
+padding:15px 1px 10px 5px;
+}
+
+#esBoletin #esListadoD div.docfal{
+text-align:right;
+padding-right:1px;
+}
+
+#esBoletin #esListadoD h4{
+margin:0 0 20px -3px; 
+padding:0 0 5px 10px;
+border-bottom:3px double #F7A04B;
+}
+
+#esBoletin #esListadoD h6{margin:0; padding:5px 0 20px 0; }
+
+#esBoletin #esListadoD ul{margin:0 0 0 2px; padding:0; }
+
+#esBoletin #esListadoD ul li{
+margin:0 0 5px 0; 
+padding:0 5px 0 15px; 
+line-height:100%; 
+list-style-type:none;
+}
+
+#esBoletin #esListadoD div.subir{
+margin:0 0 20px 0; 
+padding:0 2px 2px 0; 
+text-align:right; 
+border-bottom:1px dotted #084C8D; 
+}
+
+/* FUENTES: tamaño, color, ancho, etc */
+#esBoletin{color:#084C8D;}
+#esBoletin #esDia #esDiaLeyenda,
+#esBoletin #esDia #esDiaNumero{color:#F37A1F; font-size:200%; font-weight:bold; }
+#esBoletin #esListadoD h4{font-size:150%; color:#F7A04B;}
+#esBoletin #esListadoD h6{font-size:112.5%; color:#F7A04B; text-decoration:underline;}
+#esBoletin #esListadoD div.docfal{font-size:75%; font-weight:bold; }
+#esBoletin #esListadoD ul li.titvoces{font-size:100%; font-weight:bold; text-align:justify; }
+#esBoletin #esListadoD ul li.titvoces b{font-size:112.5%; font-weight:bold;  }
+#esBoletin #esListadoD ul li{font-size:87.5%; }
+#esBoletin #esListadoD ul li label{font-size:75%; font-weight:bold; color:#999999; }
+
+#esBoletin #esListadoD ul li a,
+#esBoletin #esListadoD ul li a:link,
+#esBoletin #esListadoD ul li a:visited,
+#esBoletin #esListadoD ul li a:hover,
+#esBoletin #esListadoD ul li a:active{font-size:87.5%; font-weight:bold; color:#0000FF; }
+
+
+#esBoletin #esListadoD ul li.link01 a,
+#esBoletin #esListadoD ul li.link01 a:link,
+#esBoletin #esListadoD ul li.link01 a:visited,
+#esBoletin #esListadoD ul li.link01 a:hover,
+#esBoletin #esListadoD ul li.link01 a:active{font-size:87.5%; font-weight:bold; color:#0000FF; }
+
+#esBoletin #esListadoD div.subir a,
+#esBoletin #esListadoD div.subir a:link,
+#esBoletin #esListadoD div.subir a:visited,
+#esBoletin #esListadoD div.subir a:hover,
+#esBoletin #esListadoD div.subir a:active{font-size:81.3%; font-weight:bold; color:#0000FF;}
+
+#esBoletin #esListadoD ul li.titvoces a,
+#esBoletin #esListadoD ul li.titvoces a:link,
+#esBoletin #esListadoD ul li.titvoces a:visited,
+#esBoletin #esListadoD ul li.titvoces a:hover,
+#esBoletin #esListadoD ul li.titvoces a:active{font-size:75%; font-weight:bold; color:#0000FF; }
+
+#esBoletin #esListadoD ul li a:hover,
+#esBoletin #esListadoD ul li.link01 a:hover,
+#esBoletin #esListadoD ul li.titvoces a:hover,
+#esBoletin #esListadoD div.subir a:hover{color:#0099FF; }
+
+ul li span.ori{color:#7e7220; font-size:11px; font-weight:bold; }

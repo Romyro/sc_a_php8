@@ -1,0 +1,84 @@
+#elFallo, #losSumarios {
+	width:98%;
+	margin:10px auto;
+}
+#elFallo .caja{ 
+	/*border: 1px solid #45A1B3;
+	border-top: 0;
+	border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 10px; 
+    border-bottom-left-radius: 10px;*/
+	background-image: linear-gradient(to bottom, #61b2c2, #83c1cd, #a1d0d9, #bfdfe5, #dceef1);
+	background-image: linear-gradient(to bottom, #9ed0da, #b5dbe1, #cce7ea, #e3f2f3, #fafdfd);
+	border-radius: 5px;
+}
+
+
+
+
+#elFallo #esMenuF.topnav {
+	background-color: #45A1B3 !important;
+	border: 1px solid #45A1B3;
+	border-radius: 5px;
+}
+
+#elFallo table {
+	border-collapse: collapse;
+  	width: 100%;
+	margin: -2px auto 0 auto; 
+	/*border: 1px solid #45A1B3;	
+	border-radius: 5px;*/
+}
+
+#elFallo table td {
+	padding: 10px 20px 10px 32px;
+	text-align: left;
+	border-bottom: 1px dotted #CEB380;
+	line-height: 1.5;
+	font-weight: bold;
+}
+
+#elFallo .td_expte {
+	white-space:nowrap;
+}
+
+#elFallo .td_expte,
+#elFallo .td_car {
+	padding-top: 20px;	
+	vertical-align: top;
+}
+
+#elFallo .td_car {
+	text-align: justify !important;
+}
+
+#elFallo td a.td_enlace {
+	/*display: block;
+	text-align: right;*/
+	text-decoration: none;
+	transition: 0.5s;
+	color: #0068CC;
+	margin-left:50%;
+}
+
+#elFallo td a.td_enlace:hover {
+	color: #4DA8FF;
+}
+
+
+
+elFallo .fallo_cont .linea div { }
+a.subido {
+	/*background-color:#FFF !important;
+	color:#f68a6f !important;*/
+	font-weight: bold;
+	cursor:inherit;
+}
+
+
+#elFallo #bNeoS.topnav{
+	margin-top: 20px;
+	margin-bottom: 20px;
+	border-radius: 5px;
+}

@@ -1,0 +1,194 @@
+@charset "utf-8";
+/* CSS Document */
+*{margin:0; padding:0; font-family: Arial, sans-serif; font-size:100%}
+
+#procesando{
+text-align:center;
+}
+
+#procesando label{
+font-size:9px;
+font-weight:bold;
+color:#333366;
+}
+
+#procesando, #esRespuesta{
+display:none;
+}
+
+body{
+margin:0;
+padding:0;
+background-color:#6699CC;
+}
+
+#cuerpo {
+text-align: left;
+margin: 0px auto;
+border:0;
+height:100%;
+max-width:100%;
+width:770px;
+background-color:#FFF;
+}
+
+#contenedor{
+overflow:auto;
+height:100%;
+min-height:500px;
+max-width:100%;
+border-top:2px solid #e3e6eb;
+border-bottom:1px solid #e3e6eb;
+}
+
+
+#esMenu a, #esMenu a:visited, #esMenu a:link {
+padding:2px 6px 2px 6px;
+text-transform:capitalize;
+color:#3366CC;
+font-weight:bold;
+text-decoration:none;
+}
+
+#esMenu a:hover{
+background-color:#CCCCFF;
+text-decoration:underline;
+}
+
+#esTribunal{
+text-transform:uppercase;
+font-weight:bold;
+padding:5px;
+background-color:#ECF5FF;
+}
+
+.boton_nav{
+font-size:11px;
+width:23%;
+color:#185063;
+}
+#linkVolver{
+text-align:right;
+}
+.nvaConsulta{
+font-size:11px;
+width:97%;
+margin-right:2%;
+color:#185063;
+}
+
+/**** DIVS ****/
+#esCantidad{
+font-size:75%;
+font-weight:bold;
+text-align:center;
+}
+
+
+
+.leyenda, .col75, .col29i, .col47d, .col6{
+float:left;
+margin:0;
+padding:0;
+margin-top:0.5%;
+}
+
+.leyenda{
+clear:both;
+float:left;
+width:16%;
+padding-right:1%;
+text-align:right;
+font-weight:bold;
+font-size:80%;
+color:#185063;
+}
+
+.col75{
+width:76%;
+}
+
+.col29i{
+width:29%;
+}
+
+.col47d{
+width:47%;
+}
+
+.col6{
+width:3%;
+}
+
+select, textarea, input, label{
+margin:0;
+padding:0;
+}
+
+select{
+width:38%;
+}
+
+textarea{
+width:98%;
+}
+
+input{
+width:98%;
+}
+
+label{
+color:#000000;
+}
+
+#sonMaterias select, #sonJuzgados select, #esNormativa select{
+margin:0;
+padding:0;
+width:99.5%;
+}
+
+.col47d input{
+/*width:34.8%;*/
+width:36.2%;
+margin:0;
+padding:0;
+}
+
+#filafecha input{
+width:54%;
+margin:0;
+padding:0;
+}
+
+#filafecha .botoncalendar{
+padding:0;
+margin:0;
+background-image:url(../images/calendar.gif);
+background-repeat:no-repeat;
+height:22px;
+width:22px;
+background-position:center;
+}
+
+#filaubica input{
+margin:0;
+padding:0;
+width:22.3%;
+/*width:21.5%;*/
+}
+
+.botonera{
+clear:both;
+margin:0;
+padding:0;
+width:100%;
+text-align:center;
+margin-top:0.5%;
+}
+
+.botonera input{
+width:21%;
+margin-top:2%;
+font-size:65%;
+vertical-align:middle;
+}

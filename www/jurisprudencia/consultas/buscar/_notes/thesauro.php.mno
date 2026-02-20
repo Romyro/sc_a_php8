@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_thes" value="name:thesauro;datatype:varchar,name:voces;datatype:text" />
+	<infoitem key="UD_solothes" value="name:thesauro;datatype:char,name:tot;datatype:bigint" />
+</info>

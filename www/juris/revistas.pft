@@ -1,0 +1,15 @@
+'<html>'
+'<head>'
+'<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Resultados de Búsqueda</title></head>'
+'<body bgcolor="#FFFFFF" text="#000000" link="#0033FF" vlink="#6600CC" alink="#FF3333"><font face="times new roman, times">'
+'<body>'
+'<center><b><u>DATOS DE LA REVISTA</b></u><br></center>',
+IF V30 <>'' THEN '<b>Revista&nbsp;&nbsp;:&nbsp</b>',(v30 + | - |),'<br>',FI,
+IF V40 <>'' THEN '<b>Editorial&nbsp;:&nbsp;</b>',v40,'<br>',FI,
+IF V50 <>'' THEN '<b>Fecha&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;</b>',v50,'<br>',FI,
+IF V60 <>'' THEN '<b>Tomo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp</b>',v60,'<br>',FI,
+IF V190<>'' THEN '<b>Rev.Nº&nbsp&nbsp&nbsp:</b>',v190,'<br>',FI,
+'<center><TABLE BORDER="1" WIDTH="70%" CELLPADDING="1" CELLSPACING="2">'
+'<tr><td>','<center><b>Inventario Nº</center></b>','</td><td>', '<center>',v10,'</center>','</td><td>', '<center><b>Ubicación</b></center>','</td><td>',if (v120='r') or (v120='R') then '<center>SALA DE LECTURA</center>',FI,'</td></tr></table></center>',
+'<hr>'

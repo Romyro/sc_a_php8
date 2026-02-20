@@ -1,0 +1,32 @@
+/* CSS Document */
+#esFSasociado{
+z-index:2; 
+position:absolute;
+padding:5px;
+right:5%;
+left:36px;
+top:633px;
+/*width:70%;
+/*visibility:hidden;*/
+/*width:40%;*/
+background-color:#595959;
+background-color:#F2FFF2;
+height:353px;
+max-height:352px;
+/*display:none; */
+/*margin-right:5px;*/
+}
+
+
+#esFSasociado .esCierra{text-align:right; padding:5px 10px; color:#000000; border-bottom:1px solid #cccccc;}
+
+#esFSasociado .esCierra a, #esFSasociado .esCierra a:link,
+#esFSasociado .esCierra a:visited, #esFSasociado .esCierra a:hover{color:#ECE9D8; text-decoration:none;
+font-size:85%; font-weight:bold; }
+
+#esAsociado{margin:8px 2px; padding:2px 5px; /*background-color:#99CCCC;*/ overflow:auto; z-index:3;}
+
+html body div#contenedor div#cuerpo div#esFSasociado.box div#esFSCierra.esCierra{color:#FFFFFF; }
+html body div#contenedor div#cuerpo div#esFSasociado.box div#esFSCierra.esCierra a{color:#FF0000; text-decoration:none; }
+html body div#contenedor div#esFSasociado div#esAsociado div.lineaF{margin:10px 10px 20px 10px; }
+html body div#contenedor div#esFSasociado div#esAsociado div.lineaF a{color:#0000FF; }

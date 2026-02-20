@@ -1,0 +1,7 @@
+w:\juris\archivos\*.cnt
+w:\juris\archivos\*.ifp
+w:\juris\archivos\*.l0?
+w:\juris\archivos\*.mst
+w:\juris\archivos\*.n0?
+w:\juris\archivos\*.xrf
+

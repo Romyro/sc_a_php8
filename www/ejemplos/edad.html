@@ -1,0 +1,40 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Documento sin t&iacute;tulo</title>
+</head>
+
+<body>
+
+<script language="javascript" type="text/javascript">
+var minutes=1000*60;
+var hours=minutes*60;
+var days=hours*24;
+var years=days*365;
+var d=new Date();
+var t=d.getTime();
+
+var y=Math.round(t/years);
+alert(y);
+
+
+var dt = new Date();
+
+// Display the month, day, and year. getMonth() returns a 0-based number.
+var month = dt.getMonth()+1;
+var day = dt.getDate();
+var year = dt.getFullYear();
+document.write(month + '-' + day + '-' + year);
+// Output: current month, day, year
+
+var d1=new Date(1972,3,17);
+var d2=new Date();
+var milli=d2-d1;
+var milliPerYear=1000*60*60*24*365.26;
+var years_old=milli/milliPerYear; 
+document.write(years_old);
+</script>
+</body>
+</html>

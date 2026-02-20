@@ -1,0 +1,173 @@
+/* ######### CSS for Shade Tabs. Remove if not using ######### */
+
+.shadetabs{
+padding: 3px 0;
+margin-left: 0;
+margin-top: 1px;
+margin-bottom: 0;
+font: bold 12px Verdana;
+list-style-type: none;
+text-align: left; /*set to left, center, or right to align the menu as desired*/
+display:none;
+}
+
+.shadetabs li{
+display: inline;
+margin: 0;
+display:none;
+}
+
+.shadetabs li a{
+text-decoration: none;
+position: relative;
+z-index: 1;
+padding: 3px 7px;
+margin-right: 3px;
+border: 1px solid #778;
+color: #2d2b2b;
+background: white url(shade.gif) top left repeat-x;
+display:none;
+}
+
+.shadetabs li a:visited{
+color: #2d2b2b;
+display:none;
+}
+
+.shadetabs li a:hover{
+text-decoration: underline;
+color: #2d2b2b;
+display:none;
+}
+
+.shadetabs li a.selected{ /*selected main tab style */
+position: relative;
+top: 1px;
+display:none;
+}
+
+.shadetabs li a.selected{ /*selected main tab style */
+background-image: url(shadeactive.gif);
+border-bottom-color: white;
+display:none;
+}
+
+.shadetabs li a.selected:hover{ /*selected main tab style */
+text-decoration: none;
+display:none;
+}
+
+
+/* ######### CSS for Inverted Modern Bricks II Tabs. Remove if not using ######### */
+
+.modernbricksmenu2{
+padding: 0;
+width: 362px;
+border-top: 5px solid #D25A0B; /*Brown color theme*/ 
+background: transparent;
+voice-family: "\"}\"";
+voice-family: inherit;
+display:none;
+}
+
+.modernbricksmenu2 ul{
+margin:0;
+margin-left: 10px; /*margin between first menu item and left browser edge*/
+padding: 0;
+list-style: none;
+display:none;
+}
+
+.modernbricksmenu2 li{
+display: inline;
+margin: 0 2px 0 0;
+padding: 0;
+text-transform:uppercase;
+display:none;
+}
+
+.modernbricksmenu2 a{
+float: left;
+display: block;
+font: bold 11px Arial;
+color: white;
+text-decoration: none;
+margin: 0 1px 0 0; /*Margin between each menu item*/
+padding: 5px 10px;
+background-color: black; /*Brown color theme*/ 
+border-top: 1px solid white;
+display:none;
+}
+
+.modernbricksmenu2 a:hover{
+background-color: #D25A0B; /*Brown color theme*/ 
+color: white;
+display:none;
+}
+
+.modernbricksmenu2 a.selected{ /*currently selected tab*/
+background-color: #D25A0B; /*Brown color theme*/ 
+color: white;
+border-color: #D25A0B; /*Brown color theme*/ 
+display:none;
+}
+
+/* ######### CSS for Indented CSS Tabs. Remove if not using ######### */
+
+
+.indentmenu{
+color:#999999;
+font: bold 13px Arial;
+width: 100%; /*leave this value as is in most cases*/
+display:none;
+}
+
+.indentmenu ul{
+color:#999999;
+margin: 0;
+padding: 0;
+float: left;
+/*width: 100%; /* width of menu*/
+border-top: 1px solid darkred; /*darkred border*/
+background: black url(indentbg.gif) center center repeat-x;
+display:none;
+}
+
+.indentmenu ul li{
+display: inline;
+color:#999999;
+display:none;
+}
+
+.indentmenu ul li a{
+float: left;
+color: black; /*text color*/
+padding: 3px 11px;
+text-decoration: none;
+width:100px;
+border-right: 1px solid darkred; /*darkred divider between menu items*/
+color:#999999;
+display:none;
+}
+
+.indentmenu ul li a:visited{
+/*color: black;*/
+color:#999999;
+display:none;
+}
+
+.indentmenu ul li a.selected{
+color: black !important;
+/*color:#00FFFF !important;*/
+padding-top: 4px; /*shift text down 1px*/
+padding-bottom: 2px;
+background: black url(indentbg2.gif) center center repeat-x;
+display:none;
+}
+
+#pie{
+width:100%;
+text-align:right;
+font-size:70%;
+margin-bottom:5px;
+}

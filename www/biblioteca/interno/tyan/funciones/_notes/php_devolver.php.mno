@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_bEjePre" value="name:id_ejemplar;datatype:int,name:inventario;datatype:int,name:tipo;datatype:blob,name:tomo;datatype:int,name:titulo;datatype:string,name:autor;datatype:string,name:editorial;datatype:string,name:ano;datatype:year,name:paginas;datatype:int,name:ubicacion;datatype:string,name:unidades;datatype:int,name:isbn;datatype:string,name:direccion;datatype:string,name:coordinacion;datatype:string,name:ej_observaciones;datatype:string,name:ej_fealta;datatype:datetime,name:id_prestamos;datatype:int,name:id_ejemplar;datatype:int,name:inventario;datatype:int,name:nombre;datatype:string,name:domicilio;datatype:string,name:cargo;datatype:string,name:telefono;datatype:int,name:f_prestamo;datatype:date,name:f_devolucion;datatype:date" />
+</info>

@@ -1,0 +1,83 @@
+:root{background: #e1e1e1; }
+
+*{box-sizing:border-box; margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; }
+
+body{width:95%; margin:0px auto; background-color:#FFFFFF;}
+
+.top{}
+
+/* Style the top navigation bar */
+.navbar{width:100%; background-color:#34495E; overflow:auto; }
+.navbar a{color:#F0F3F7; padding:10px 10px; text-decoration:none; text-align:center; font-size:15px; font-weight:bold; float:left; width:12.5%; border-right:1px solid silver; }
+
+.navbar a:hover{}
+
+/* Column container */
+.row{width:100%; overflow:hidden; text-align:left; padding:0; margin:0;}
+.contenedor{background-color:white; padding:20px; height:auto;  }
+.footer{padding:5px; text-align:center;/* background:#ddd;*/ }
+
+/* Formulario */
+input[type=text], input[type=password], select, textarea{width:100%; padding:9px; border:1px solid #ccc; border-radius:4px; resize:vertical; font-size:14px; }
+
+label{padding:12px 12px 12px 0; display:inline-block; font-size:13px }
+
+input[type=button]{background-color:#4CAF50; color:white; padding:12px 40px; border:none; border-radius:4px;cursor:pointer; }
+
+input[type=button]:hover{background-color:#45a049; }
+
+input[type=image]{padding:5px; width:33px; height:33px; border:1px solid #ccc; border-radius:4px; resize:vertical; cursor:pointer; margin:0 0 0 7px; }
+input[type=image]:hover{background-color:#FFFFFF; width:34px; height:34px; }
+
+.container{border-radius:5px; background-color:#F2F2F2; padding:20px 20px; width:98%; margin:auto; border:1px solid #C8C8C8; }
+
+.c05, .c10, .c15, .c18, .c20, .c22, .c23, .c25, .c30, .c33, .c34, .c35, .c40, .c45, .c50, .c55,
+.c60, .c65, .c70, .c75, .c80, .c85, .c90, .c95 {float:left; margin-top:3px;}
+ 
+.c05{width:5%; } 
+.c10{width:10%; } 
+.c15{width:15%; }
+.c18{width:18%; }
+.c20{width:20%; }
+.c22{width:22%; }
+.c23{width:23%; }
+.c25{width:25%; }
+.c30{width:30%; }
+.c33{width:33%; }
+.c34{width:34%; }
+.c35{width:35%; }
+.c40{width:40%; }
+.c45{width:45%; }
+.c50{width:50%; }
+.c55{width:55%; }
+.c60{width:60%; }
+.c65{width:65%; }
+.c70{width:70%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c85{width:85%; }
+.c90{width:90%; }
+.c95{width:95%; }
+
+
+/* Clear floats after the columns */
+.row:after {
+ content: "";
+ display: table;
+ clear: both;
+}
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+@media screen and (max-width: 700px){
+	.row, .navbar {flex-direction: column; }
+}
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 700px) {
+ .col25, .col75, input[type=submit] {
+ width: 100%;
+ margin-top: 0;
+ }
+}

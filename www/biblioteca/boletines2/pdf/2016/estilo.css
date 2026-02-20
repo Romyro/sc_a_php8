@@ -1,0 +1,29 @@
+/* CSS Document */
+
+*{font-family:Arial, Helvetica, sans-serif; font-size:16px; margin:0; padding:0; text-align:justify; }
+#main{width:740px; margin:10px auto; padding:0 10px; }
+
+
+h1{color:#ED7C0A; font-size:180%; font-weight:bold; margin:12px 0 15px 0; }
+h2{color:#243D55; font-size:150%; font-weight:bold; }
+h2.tit{background-color:#f9f9f9; border-bottom:1px solid #f3f3f3; display:block; margin-top:20px;
+padding:3px 0 5px 5px; text-decoration:underline; }
+
+.cuadro{padding:20px 10px 20px 10px; border-bottom:1px dotted #315273;}
+
+p.voces{color:#243D55; font-weight:bold; font-size:15px; padding-bottom:15px; }
+p.datos{font-size:15px; }
+p.datos label{font-size:12px; font-weight:bold; color:#243D55; }
+.rojo{color:#FF0000; font-size:14px;  }
+
+p.datos a{font-size:13px; color:#3D6891; text-decoration:underline; font-weight:bold; }
+p.datos a:hover{color:#0000FF; }
+
+
+#sonDatos{margin:5px 0 5px 0; padding:2% 1.5% 2% 1.5%; background-color:#F5F5F5; }
+
+#esTexto{padding:2% 1.5% 2% 1.5%; margin:5px 0 5px 0; height:400px; background-color:#F8F5EF; overflow:scroll; }
+
+#esTexto p{font-size:15px; margin:5px 0 15px 0; text-indent:60px; }
+u{text-decoration:underline; font-size:inherit; }
+

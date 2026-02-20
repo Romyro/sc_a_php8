@@ -1,0 +1,113 @@
+/*http://d2o0t5hpnwv4c1.cloudfront.net/004_Moo/tutorial/demo/demo.html*/
+#menuV{margin:0; padding:0 0.5% 0 0.1%; }
+
+#menuV ul#menu, 
+#menuV ul#menu li.submenu ul#diario{
+margin:1px 0 0 0; 
+padding:0 0.1%; 
+list-style-type:none;
+}
+
+#menuV ul#menu li.submenu,
+#menuV ul#menu li.submenu ul#diario li.submenu{
+padding:0; 
+margin:0 0 1px 0;
+width:100%;
+}
+
+#menuV ul#menu li.submenu a,
+#menuV ul#menu li.submenu a:link,
+#menuV ul#menu li.submenu a:visited,
+#menuV ul#menu li.submenu a:hover{
+display:block;
+width:89%;
+margin:0; 
+padding:1% 0; 
+background-color:#303C43;
+color:#BFEBFF;
+color:#B5C9E8;
+font-weight:bold; 
+font-size:75%; 
+text-decoration:none;
+border-left:20px solid #B5C9E8; 
+padding-left:10%;
+}
+
+#menuV ul#menu li.submenu ul#diario li.submenu a{
+display:block;
+width:69%;
+margin:0; 
+padding:1% 0; 
+background-color:#303C43;
+color:#F2FBFF;
+font-weight:bold; 
+font-size:75%; 
+text-decoration:none;
+border-left:20px solid #FFFFFF; 
+padding-left:30%;
+}
+
+
+#menuV ul#menu li.submenu a:hover,
+#menuV ul#menu li.submenu ul#diario li.submenu a:hover{
+color:#FFFFFF; 
+border-left:20px solid #F7A04B; 
+}
+/*
+#menuV ul#menu, #menuV ul#diario{list-style: none; font-size: .75em; margin:2px 0; padding: 0; }
+
+#menuV ul#menu li.submenu, #menuV ul#diario li.submenu {margin-left:0; }
+
+#menuV ul#menu li.submenu h3, #menuV ul#diario li.submenu h3,
+#menuV ul#menu li.submenu a, #menuV ul#diario li.submenu a{
+display: block;
+width: 155px;
+padding:5px 1px 5px 5px;
+margin: 0;
+margin-bottom: 2px;
+}
+
+#menuV ul#diario li.submenu h3,
+#menuV ul#diario li.submenu a{
+display: block;
+width: 130px;
+padding:2px 5px 2px 10px;
+margin: 0;
+margin-left:20px;
+margin-bottom: 1px;
+}
+
+#menuV ul#menu li.submenu a, #menuV ul#diario li.submenu a{
+color:#BFEBFF; 
+background-color:#303C43;
+border: 1px solid #1a1a1a;
+text-decoration: none;
+padding-left:10px;
+font-size:95%;
+}
+
+#menuV ul#menu li.submenu a:hover, #menuV ul#diario li.submenu a:hover
+{color: #ffff66; color:#FFFFFF; }
+
+#menuV #menu .submenu .tituloM, #menuV #diario .submenu .tituloM{
+display:block; 
+text-align:center; 
+font-size: 14px;
+line-height: 16px;
+font-weight: bold;
+margin-top: 0;
+margin-bottom:15px;
+color:#222;
+}
+
+
+html body div#izquierda div#menuV ul#menu li.submenu ul#diario li.submenu a{
+border-left:20px solid;
+border-left-color:#BFEBFF;
+margin-left:1px;}
+
+html body div#izquierda div#menuV ul#menu li.submenu ul#diario li.submenu a:hover{
+border-left:20px solid;
+border-left-color:#B5C9E8;
+margin-left:1px; }
+*/

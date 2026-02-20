@@ -1,0 +1,187 @@
+@charset "UTF-8";
+
+@media all
+{	
+	*{font-family:Arial, Helvetica, sans-serif; }
+	
+	#datosIni{font-size:95%; margin-bottom:2px; padding:1px; background-color:#F7F7F7;}
+	
+	#datosIni label{color:#999;}
+	
+	#esTitulo{	
+	font-weight:bold; 
+	font-size:140%; 
+	padding: 10px 4px 4px 4px; 
+	text-decoration:underline; 
+	/*margin:10px;*/	
+	color:#003399;
+	/*border-bottom:1px solid #000;
+	border-top:1px solid #000;*/
+	}
+	
+	#esInventario, #sonDatos, #esTitulo, #esTemario, #esDuplicado,
+	#esConocido{background-color:#CAD8E9; }
+	
+	#esTemario, #esDuplicado{padding:0; margin:4px 0 10px 0; border:2px solid #006890;}
+	
+	#esInventario, #sonDatos, #esConocido{
+		padding:0;
+		margin:0;		
+		padding-bottom:10px;
+	}
+	
+	#esEjemplar, #sonBajas, #losTemas {background-color:#FFFFFF; border:2px solid #006890; }
+	
+	/*#esEjemplar{margin-top:15px;}*/
+	
+	#esEjemplar .centro {
+		padding:0;
+		margin:0;
+		text-align:center; 
+		padding:5px 0 5px 0;
+		border-bottom:2px solid #CAD8E9;		
+		font-weight:bold;
+		background-color:#006890;
+		color:#FFFFFF;
+	}
+		
+	.elLink{text-align:right; font-weight:bold; padding:5px 10px 4px 10px;}
+	
+	#esEjemplar > div.dato > a, div.elLink > a,
+	#esEjemplar > div.dato > a:link, div.elLink > a:link,
+	#esEjemplar > div.dato > a:visited, div.elLink > a:visited,
+	#esEjemplar > div.dato > a:active, div.elLink > a:active,
+	#esEjemplar > div.dato > a:hover, div.elLink > a:hover{
+	color:#0000FF; text-decoration:none; padding:5px;
+	}
+		
+	#esEjemplar > div.dato > a:hover, div.elLink > a:hover {
+	text-decoration:underline; color:#FF66FF; padding:5px; font-weight:bold;
+	}
+	.dato{
+		margin:0; padding:5px 8px; text-align:justify; border-bottom: 1px solid #CAD8E9;
+		border-left:2px solid #CAD8E9; border-right:2px solid #CAD8E9;
+	}
+		
+	.dato label{font-size:105%; font-weight:bold; color:#333366; }
+	
+	.dato .eti, .datos .eti {color:#999999; font-size:95%; font-weight:bold; }	
+	
+	.datodoble{padding:1px; margin:0; background-color:#CAD8E9; font-size:1%; }
+	
+	.tituloU, .autorU, .temaU, .datoU, .tituloT, .datoT {
+		font-weight:bold; color:#333366;
+	}
+
+	.tituloU{font-size:150%; }
+	.autorU{font-size:130%; }
+	.temaU, .tituloT {font-size:110%; }
+	.tituloT{padding:7px 0;}
+	.datoU {font-size:105%; }
+	.datoT {font-size:100%; }
+	
+	.datos{margin:10px; padding:5px; border: 1px solid #CAD8E9;
+		text-align:center;
+	}
+	
+	.datos label{color:#000000; font-weight:bold;  }
+	
+	.registroB{margin-bottom:0; border-bottom:2px solid #006890; }	
+	
+	.baja{color:#FF0000; font-weight:bold; }
+	.rojo{color:#FF0000;}
+			
+	.subcr{font-weight:bold; font-size:90%;	}
+	
+	.subcc{padding-bottom:7px; text-align:center; }
+	
+	.menor{font-size:80%; font-weight:normal;}
+	.mayor{font-size:145%; font-weight:normal; padding:10px 0 10px 0;}
+	.mayor a, .mayor a:link, .mayor a:visited, .mayor a:active, .mayor a:hover{
+		font-weight:bold; text-decoration:none;
+	}
+	.mayor a:hover{background-color:#FFFFFF;}
+			
+	.subcl input{padding:1px; margin:0.5px; width:97%; font-size:110%; font-weight:bold; }
+	
+	.c40r > .subcl{padding-left:0px; margin-left:0px; text-align:left; }
+	
+	#valeDona{padding:1px; margin:0; width:94%; font-weight:bold; }
+	
+	.subcl textarea{padding:2px; margin:0px; width:96.5%; height:50px;
+		overflow:auto; font-size:110%; font-weight:bold;
+	}	
+	
+	.subcl select{padding:1px; margin:0.5px; width:95%; font-size:110%; }
+	
+	#bBuscaInv, .dBotones{padding:5px 0px 1px 0px; text-align:center; }
+	
+	.boton{width:25%; padding:1px; }
+	
+	#sTipoC{width:98.5%; }
+	
+	.buscando, .espere, .procesando { color:#3333FF; font-size:14px; 
+		font-weight:bold; text-decoration:none; 
+	}
+	
+	.noexiste { color:#FF0000; font-size:14px; font-weight:bold; }
+		
+	#autor, #director, #coordinador, #autorT
+	{font-size:110%; font-weight:bold; padding-bottom:5px; color:#333366; }
+	
+	
+		
+	#pie{
+		clear:both; margin:30px 0 0 0; padding:3px; text-align:right; font-size:10px;
+		border-bottom:1px solid #888; border-top:1px solid #888; background-color:#FFFFFF;
+	}
+/*	
+	#sonDatos, #esInventario, #esMensaje, #esEjemplar, #esTemario, #esAutor, #esEditorial, #losTemas, #esDuplicado{
+		
+	}
+	
+	
+	
+	
+	
+	
+	
+			
+	.mayu{text-transform:uppercase;}
+	.capi{text-transform:capitalize;}
+	
+	
+	
+	
+
+	
+	
+		
+	
+	
+	
+	
+	#datosIni{font-size:95%; margin-bottom:2px;}		
+	
+	
+	
+	.azul{color:#333366; font-weight:bold; font-size:105%; }
+	
+
+
+	
+	
+	#sonDatos #dOri.subcolumns .c40r .subcl input{padding:0; margin:0; width:95%;}
+	
+	
+	
+	
+	#col3{
+	border-left-width:2px;
+	border-left-style:dotted;
+	border-left-color:#CAD8E9;
+	}
+	
+	#col3_content{padding-bottom:2px; }
+	*/
+}

@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+#camino{display:inline-block; width:100%; }
+
+#breadcrumbs{width:100%; float:left; margin-bottom:0; }
+
+#breadcrumbs .breadcrumb{background-color:#F1F1F1; background-image:url(../images/arrow_breadcrumb.png); background-position:8px 11px; 
+background-repeat:no-repeat; background-size:auto; background-size:12px 12px; font-size:14px; line-height:120%; margin:10px 0;
+padding:5px 5px 5px 25px; border-radius:3px; }
+
+.breadcrumb > li {display:inline-block; line-height:180%; }
+
+.breadcrumb > li a{font-size:14px; color:#2980b9; text-decoration:none; font-family:Arial, Helvetica, sans-serif; }
+.breadcrumb > li a:hover{color:#b83e22; }
+.breadcrumb li span.divider, .breadcrumb > li > .divider{color:#939eb4; font-weight:normal; }
+.breadcrumb li span.divider{color:#999; font-weight:bold; }
+.breadcrumb > li > .divider{padding:0 5px; color:#ccc; }
+
+.breadcrumb li.last a, .breadcrumb li.active.only a, .breadcrumb li.active.last.breadcrumb-truncate{
+color:#939eb4; cursor:default; text-decoration:none; pointer-events:none; }
+
+.fa-caret-up::before{font-family:"Font Awesome 5 Free Solid"; content:"\f0d8"; }	
+.fa-caret-down::before{font-family:"Font Awesome 5 Free Solid"; content:"\f0d7"; }
+/*.icon-caret-down::before{font-family:"fontawesome-alloy"; content:"\f0d7"; }	
+ .icon-caret-down::before{font-family:"fontawesome-alloy"; content:"\f0d7"; }  
+*[class^="icon-"]::before, *[class*=" icon-"]::before{
+font-family:"fontawesome-alloy"; text-decoration:inherit; display:inline-block; }*/
+*[class^="fa-"]::before, *[class*=" fa-"]::before{
+font-family:"Font Awesome 5 Free Solid"; text-decoration:inherit; display:inline-block;  }
+
+@media screen and (max-width:600px) {
+	#breadcrumbs .breadcrumb{font-size:12px; background-color:#FFFFFF; margin:0 0 5px 0; background-size:10px 10px; }	
+	.breadcrumb > li{line-height:normal !important; }
+	.breadcrumb > li a{font-size:13px !important; } 
+}
+
+   

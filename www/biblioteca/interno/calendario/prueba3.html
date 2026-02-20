@@ -1,0 +1,76 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+<head>
+	<title>Calendario de pruebas</title>
+	
+  <!-Hoja de estilos del calendario -->
+  <link rel="stylesheet" type="text/css" media="all" href="calendar-green.css" title="win2k-cold-1" />
+
+  <!-- librería principal del calendario -->
+  <script type="text/javascript" src="calendar.js"></script>
+
+  <!-- librería para cargar el lenguaje deseado -->
+  <script type="text/javascript" src="calendar-es.js"></script>
+
+  <!-- librería que declara la función Calendar.setup, que ayuda a generar un calendario en unas pocas líneas de código -->
+  <script type="text/javascript" src="calendar-setup.js"></script>
+	
+</head>
+
+<body>
+
+<!-- formulario con el campo de texto y el botón para lanzar el calendario-->
+<form action="#" method="post">
+<input type="text" name="date" id="campo_fecha" />
+<input type="button" id="lanzador" value="..." />
+</form>
+<a id="trigger" href="#">[open calendar...]</a>
+<div id="output"></div>
+<script type="text/javascript">//<![CDATA[
+    // the default multiple dates selected,
+    // first time the calendar is displayed
+    var MA = [];
+
+    function closed(cal) {
+
+      // here we'll write the output; this is only for example.  You
+      // will normally fill an input field or something with the dates.
+      var el = document.getElementById("output");
+
+      // reset initial content.
+      el.innerHTML = "";
+
+      // Reset the "MA", in case one triggers the calendar again.
+      // CAREFUL!  You don't want to do "MA = [];".  We need to modify
+      // the value of the current array, instead of creating a new one.
+      // Calendar.setup is called only once! :-)  So be careful.
+      MA.length = 0;
+
+      // walk the calendar's multiple dates selection hash
+      for (var i in cal.multiple) {
+        var d = cal.multiple[i];
+        // sometimes the date is not actually selected,
+        // so let's check
+        if (d) {
+          // OK, selected.  Fill an input field or something.
+          el.innerHTML += d.print("%A, %Y %B %d") + "<br />";
+		  el.innerHTML += d.print("%d %m %Y") + "<br />";
+          // and push it in the "MA", in case one triggers the calendar again.
+          MA[MA.length] = d;
+        }
+      }
+      cal.hide();
+      return true;
+    };
+
+    Calendar.setup({
+      align      : "BR",
+      showOthers : true,
+      multiple   : MA, // pass the initial or computed array of multiple dates
+      onClose    : closed,
+      button     : "trigger"
+    });
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* CSS Document */
+
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; font-size:15px;}
+body{width:96%; margin:5px auto; }
+#contenido{}
+#encabeza{/*display:block; background-image:url(/jurisprudencia/digital/images/escudo2.gif);
+background-position:center; background-repeat:no-repeat; height:250px; background-color:transparent; */}
+#escudo{border:0; width:15%; margin:10px auto; display:block; /* margin:auto; width:15%;*/}
+#encabeza p{text-indent:0; text-align:center; font-size:75%; font-weight:bold; }
+.datos{text-indent:0; text-align:right; font-size:75%; position:absolute; width:96%; top:5px; }
+#texto{margin-top:30px; }
+
+#texto p{text-indent:45px; margin:10px 5px; text-align:justify; }
+#texto li{list-style-type:disc; margin-left:75px; padding-left:0px; }
+#texto li p{text-indent:0; margin:10px 5px;  }
+
+table{width:100%; margin-bottom:30px; }
+td{text-align:center; }

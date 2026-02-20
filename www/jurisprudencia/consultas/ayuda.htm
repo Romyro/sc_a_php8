@@ -1,0 +1,278 @@
+<html>
+
+
+
+<head>
+
+<meta http-equiv="Content-Language" content="es-mx">
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+
+<meta name="ProgId" content="FrontPage.Editor.Document">
+
+<title>SISTEMA DE CONSULTA DE JURISPRUDENCIA</title>
+
+<script language="javascript">
+
+function fin() {
+
+window.close();
+
+}
+
+</script>
+
+</head>
+
+
+
+<body>
+
+
+
+<p align="center"><b><u><font color="#800000">SISTEMA DE CONSULTA DE
+
+JURISPRUDENCIA</font></u></b></p>
+
+<p align="left">&nbsp;&nbsp;&nbsp; Nuestras Bases de datos recuperan
+
+información mediante <u><b>Canales de Búsquedas</b></u>, lo que implica que no
+
+es un rastreador de TEXTO LIBRE; por ende necesito indicar junto con las voces
+
+jurídicas operadores lógicos para el recupero de los registros de
+
+jurisprudencia.-</p>
+
+<p align="left"><u><b>Utilización del <font size="5">(*)</font></b></u><font size="5">
+
+</font><font size="2">(y lógico)</font></p>
+
+<div align="center">
+
+  <center>
+
+  <table border="1" cellpadding="2" cellspacing="0" width="71%">
+
+    <tr>
+
+      <td width="100%" colspan="2">
+
+        <p align="center">Encontrar fallos sobre <b>HONORARIOS DE LOS ABOGADOS:</b></td>
+
+      </tr>
+
+      <tr>
+
+        <td width="50%">
+
+          <p align="center">TIPEO:<b>&nbsp; honorarios*abogados</b></td>
+
+          <td width="50%"><font size="2">(nos trae todos los fallos que hablen de
+
+        los honorarios de los abogados) Si uno de los términos no se encuentra
+
+        el resultado final será CERO</font></td>
+
+        </tr>
+
+      </table>
+
+    </center>
+
+  </div>
+
+  <p align="left">&nbsp;&nbsp;&nbsp; Como se puede apreciar no se colocan
+
+preposiciones ni artículos.En el caso anterior buscamos por dos palabras o más
+
+y la condición es que todas estén en los registros que se recuperen. </p>
+
+  <p align="left"><u><b>Utilización del <font size="5">(+)</font></b></u><font size="5">
+
+  </font><font size="2">(o lógico)</font></p>
+
+  <div align="center">
+
+    <center>
+
+    <table border="1" cellpadding="2" cellspacing="0" width="71%">
+
+      <tr>
+
+        <td width="100%" colspan="2">
+
+          <p align="center">Encontrar fallos sobre <b>DIVORCIO Y ADEMAS sobre ROBO
+
+          <font size="2">(no necesariamente relacionadas entre si)</font></b></td>
+
+        </tr>
+
+        <tr>
+
+          <td width="50%">
+
+            <p align="center">TIPEO:<b>&nbsp; divorcio + robo</b></td>
+
+            <td width="50%"><font size="2">(nos trae todos los fallos que encuentre
+
+        sobre divorcio y además, si encuentra, los de robo). Si uno de los
+
+        términos no se encuentra el resultado final será igual al del término
+
+        encontrado: DIVORCIO=5, ROBO=0, resultado final=5.- </font></td>
+
+          </tr>
+
+        </table>
+
+      </center>
+
+    </div>
+
+    <p align="left"><u><b>Utilización del <font size="5">($)</font></b></u><font size="5">
+
+    </font><font size="2">(busca a partir de la RAIZ)</font></p>
+
+    <div align="center">
+
+      <center>
+
+      <table border="1" cellpadding="2" cellspacing="0" width="71%">
+
+        <tr>
+
+          <td width="100%" colspan="2">
+
+            <p align="center">Encontrar fallos sobre <b>ABOGADOS, o ABOGADO</b></td>
+
+          </tr>
+
+          <tr>
+
+            <td width="50%">
+
+              <p align="center">TIPEO:<b>&nbsp; abogado$</b></td>
+
+              <td width="50%"><font size="2">(nos trae todos los fallos que contengan
+
+        las palabras ABOGADO, ABOGADOS, etc.) Toma como raíz la palabra que se
+
+        encuentra antes del signo PESOS ($)</font></td>
+
+            </tr>
+
+          </table>
+
+        </center>
+
+      </div>
+
+      <p align="left"><u><b>Utilización del <font size="5">(^)</font></b></u><font size="5">
+
+      </font><font size="2">(signo menos, quita elementos del resultado final)</font></p>
+
+      <div align="center">
+
+        <center>
+
+        <table border="1" cellpadding="2" cellspacing="0" width="71%">
+
+          <tr>
+
+            <td width="100%" colspan="2">
+
+              <p align="center">Encontrar fallos sobre <b>HONORARIOS DE LOS ABOGADOS
+
+        pero que no sean de honorarios en Quiebras</b></td>
+
+            </tr>
+
+            <tr>
+
+              <td width="50%">
+
+                <p align="center">TIPEO:<b>&nbsp; honorarios*abogado^quiebra</b></td>
+
+                <td width="50%"><font size="2">(nos trae todos los fallos que contengan
+
+        las palabras HONORARIOS, ABOGADOS</font><font size="2"> y que no
+
+        pertenezcan a QUIEBRAS)</font></td>
+
+              </tr>
+
+            </table>
+
+          </center>
+
+        </div>
+
+        <p align="left"><b><u>COMBINACION DE LOS TERMINOS DE BUSQUEDA</u></b></p>
+
+        <p align="left">&nbsp;&nbsp;&nbsp; Si de la información recuperada necesito que
+
+no nos muestre los HONORARIOS DE ABOGADOS relacionados con <b>QUIEBRAS Y
+
+CONCURSOS</b></p>
+
+        <div align="center">
+
+          <center>
+
+          <table border="1" cellpadding="2" cellspacing="0" width="71%">
+
+            <tr>
+
+              <td width="100%" colspan="2">
+
+                <p align="center">Encontrar fallos sobre <b>HONORARIOS DE LOS ABOGADOS:
+
+        pero no de Quiebras y Concursos</b></td>
+
+              </tr>
+
+              <tr>
+
+                <td width="50%">
+
+                  <p align="center">TIPEO:<b>&nbsp; honorarios*abogado$^(quiebra+concurso)</b></td>
+
+                  <td width="50%"><font size="2">(nos trae todos los fallos que hablen de
+
+        los honorarios de los abogados pero que no estén relacionados con
+
+        quiebras ni con&nbsp; concursos). Por otro lado escribí ABOGADO con
+
+        signo $ para rastrearlo en singular y en plural.</font></td>
+
+                </tr>
+
+              </table>
+
+            </center>
+
+          </div>
+
+          <hr>
+
+          <form method="POST" action="../_vti_bin/shtml.dll/consultas/ayuda.htm" webbot-action="--WEBBOT-SELF--">
+
+            <!--webbot bot="SaveResults" U-File="../_private/form_results.txt" S-Format="TEXT/CSV" S-Label-Fields="TRUE" startspan --><input TYPE="hidden" NAME="VTI-GROUP" VALUE="0"><!--webbot bot="SaveResults" endspan i-checksum="43374" -->
+
+            <p align="center"><input type="button" value="Cerrar Ayuda" name="B3" onclick="fin()"></p>
+
+          </form>
+
+          <p align="center">&nbsp;</p>
+
+
+
+          </body>
+
+
+
+        </html>
+

@@ -1,0 +1,320 @@
+/* Lato y Roboto - normales - bold e italic */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-size: 101%;
+	font-family: 'Lato',  sans-serif;
+	/*font-size: 18px;*/
+}
+html, body {
+	height: 100%;
+}
+
+body {
+	width: 100%;
+	margin: 0 auto;
+	background-color: #FFFFFF;
+}
+
+::before, ::after {box-sizing:inherit; }
+
+
+h1{
+	font-size: 2em; 		/* 32 px */
+} 		
+
+h2{
+	font-size: 1.5em;		/* 24 px */ 
+	margin-top: 0.83em;
+}
+
+h3{
+	font-size: 1.17em !important; 		/* 18.72 px */
+	margin-top: 0.83em !important;
+}		
+
+h4{
+	font-size: 1em;			/* 16 px */	
+	margin-top: 0.83em;
+}
+
+h5{
+	font-size: .83em; 		/* 13.28 px */
+/*	margin-top: 1.67em; */
+}
+
+h6{
+	font-size: .67em; 		/* 10.72 px */
+	margin-top: 2.33em;
+}	
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 46px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "latobold" !important;
+}
+
+.row::after {content: ""; display: table; clear: both; }
+
+.izq {text-align:left; }
+.cen {text-align:center; }
+.der {text-align:right; }
+
+.linea {
+	padding: 2px 0;
+	border-bottom: 3px solid #2cb9ee;
+}
+
+/* botones para pasar a pdf */
+
+a.ss-btn-topdf {
+	/*background-color: #e62c31;*/
+}
+
+a.ss-btn-topdf,
+a.ss-btn.ss-btn-fallo-topdf {
+	text-decoration:none;
+	background-color: #F2F2F2;
+}
+
+a.ss-btn-topdf span,
+a.ss-btn.ss-btn-fallo-topdf span{
+	font-size: 15px; 
+	color:#007BDB;
+}
+
+a.ss-btn-topdf i,
+a.ss-btn.ss-btn-fallo-topdf i {
+	color:#e62c31;
+}
+
+i.fa-regular.fa-file-pdf {
+	font-weight: 900;
+}
+
+#contenedor {
+	width:98%;
+	margin:35px auto 10px auto;
+}
+
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+	width: 100%;
+	border: 0;
+	margin: 10px auto 10px auto;
+}
+
+table#laCausa {
+	border: 1px solid #ddd;
+}
+
+#laCausa td:first-child {
+  width: 180px; /* Ajusta el ancho según tus necesidades */
+}
+
+table#laCausa tr td {
+	padding: 8px 8px 8px 20px;
+	border: 1px solid #ddd;
+}
+
+table#laCausa tr td.td_qr {
+	width:18%;
+	padding: 8px 10px;
+	text-align: center;
+}
+
+table#laCausa tr td #qrcode {
+	width:120px;
+	margin:auto; 
+	text-align: center;
+}
+
+table#laCausa tr td.citados a {
+	background-color:#F2F2F2;
+	display: inline-block;
+    white-space: nowrap;
+    width: auto;
+	padding:5px 10px;
+	margin: 2px 5px 3px 0px;
+	border-radius: 4px;color: #0066cc;
+	text-decoration:none;
+	font-size: 14px;
+}
+
+table#laCausa tr td.citados a:hover {
+	background-color: #DDDDDD;
+}
+
+table#laCausa tr td.citados .mas_sucesores {
+	display: none;
+}
+
+
+#losSumarios {
+	padding: 10px 10px;
+	text-align:justify;
+}
+
+#losSumarios h2{ 
+	margin-bottom: 30px;
+}
+
+#losSumarios p a {
+	font-size: 98%;
+	color: #007CD5;
+	text-decoration: none;
+	font-style:italic;
+}
+
+a.para_pdf {
+	display:none;
+}
+/*
+#elFallo {
+	width: 95%;
+	margin: auto; 
+	border-top: 1px solid #ddd;
+	margin-top: 20px;
+	padding: 40px 20px 30px 20px;
+	text-align:justify;
+}
+
+#elTexto p {
+	margin-bottom: 18px;
+}
+
+#elTexto li {
+	margin-left:10px;
+}
+
+*/
+#paraCelular { 
+	display: none;	
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+
+/* The Close Button */
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+
+
+.cont_ifrm {
+width: 98%;
+height: 90vh;
+overflow: hidden;
+margin: 10px auto 30px auto;
+/*border: 1px solid #ddd;*/
+}
+
+.cont_ifrm iframe {
+width: 100%;
+height: 100%;
+border: none;
+}
+
+
+
+@media only screen and (max-width: 600px) {
+	
+	* { 
+		font-size: 14px !important; 
+	}
+	
+	a.ss-btn-topdf,
+	a.ss-btn-topdf i{
+		background-color: #e62c31;
+		color: #FFF;
+	}
+	#laCausa,
+	.ss-btn-share, 
+	a.ss-btn-topdf span{ 
+		display: none !important;
+	}
+	
+	#paraCelular, 
+	#losSumarios,
+	/*#elFallo */{
+		display: block;
+		width:98%;
+		margin: 0 auto !important;
+		padding: 0 !important;
+	}
+	
+	#paraCelular #qrcode2 {
+		width:122px;
+		margin: 10px auto;
+	}
+	
+	#paraCelular #qrcode2 img{
+		margin:auto;
+	}
+	
+	#paraCelular #laCausaCelular {
+		margin-top:10px; 
+	}
+	
+	#paraCelular #laCausaCelular p,
+	#paraCelular #laCausaCelular .mas_sucesores {
+		padding: 1px 5px 5px 5px;
+	}
+	
+	#paraCelular #laCausaCelular p a,
+	#paraCelular #laCausaCelular .mas_sucesores a {
+		padding: 5px 5px;
+		display: inline-block;
+    	white-space: nowrap;
+	}
+	
+	#losSumarios h2{ 
+		margin-bottom: 15px;
+	}
+
+	
+}

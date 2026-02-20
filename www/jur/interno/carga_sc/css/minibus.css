@@ -1,0 +1,71 @@
+#miniBuscador{
+	width:100%;
+	margin: 0 auto 10px auto;
+    padding: 20px 20px 5px 20px;
+	font-size: 15px;
+	background-color:#FFF;
+	/*padding: 0;
+	background-image: linear-gradient(to bottom, #809ace, #8fa6d4, #9eb2da, #adbfdf, #bdcbe5);
+	border-radius: 5px;
+	padding: 10px 2px 2px 2px;
+	background-color: #f0f0f0;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+    border-top: 2px solid #C0C0C0;
+	*/
+	transition:0.5s;
+	position: relative;
+	display:none; 
+    border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+/*
+#miniBuscador .cerrarIcono {
+	top: 15px;
+	right: 20px;
+	font-size: 24px;   
+}
+*/
+#miniBuscador h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+	padding-bottom: 10px;
+}
+
+#miniBuscador .datos_minibus{
+	padding: 20px 10px;
+}
+
+#miniBuscador #canBus{
+	padding: 10px 10px;
+	font-size: 20px;
+}
+
+
+#miniBuscador button {
+	width: 100px; /* Todos los botones tienen el mismo ancho */
+	padding: 10px; /* Espaciado interno uniforme */
+	border: none; /* Sin bordes visibles */
+	border-radius: 5px; /* Esquinas ligeramente redondeadas */
+	background-color: #4071ba; /* Color de fondo */
+	color: white; /* Color del texto */
+	font-size: 15px; /* TamaÑo de la fuente */
+	cursor: pointer; /* Cambia el cursor al pasar por encima */
+	transition: background-color 0.3s ease, transform 0.2s ease; /* Efectos de transición */
+	margin-top: 20px;
+}
+
+
+#miniBuscador button:hover {
+	background-color: #305a94; /* Un tono más oscuro al pasar el mouse */
+	transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+}
+
+
+#miniBuscador input[type=text],
+#miniBuscador input[type=date]{
+	width: 98%;
+	font-size: 15px;
+}
+
+

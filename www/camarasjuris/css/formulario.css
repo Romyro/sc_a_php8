@@ -1,0 +1,48 @@
+/* CSS Document */
+
+input, textarea{
+margin:0;
+padding:0.5%;
+font-size:87.5%; /* 14px */
+width:97%;
+}
+
+textarea{height:150px; overflow:auto; }
+
+select{
+margin:0;
+padding:0.5%;
+font-size:87.5%; /* 14px */
+width:99%;
+}
+
+input.x{
+margin:0; 
+padding:2px;
+font-size:62.5%; /* 10px */
+color:#FF0000;
+font-weight:bold;
+width:auto;
+}
+
+input.xx{
+margin:0; 
+padding:1px 2px;
+font-size:75%; /* 12px */
+color:#000000;
+font-weight:bold;
+width:auto;
+}
+
+input#chkSrcrte1{
+margin:5px; width:auto;
+}
+
+.boton{
+width:20%; 
+font-weight:normal; 
+font-size:75%; /* 12px */
+padding:2px 5px;
+}
+
+.schico, #bBuscaJ.boton, #bLimpiaJ.boton{width:35%; }

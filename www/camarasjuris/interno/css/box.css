@@ -1,0 +1,18 @@
+/* CSS Document */
+/*
+#box1, #box2, #box3, #box4 {display:block; position:relative; margin:0; padding:0;width:auto; height:auto; }
+#box1{background:#ccc; border:2px solid #eee; }
+#box2 {background:#999; border:2px solid #aaa; margin:3px 3px 3px 3px; }
+#box3 {background:#777; border:2px solid #888; margin:3px 3px 3px 3px;  }
+#box4 {background:#fc6; background-color:#FFFFFF; border-bottom:1px solid #444;  border-right:1px solid #444; border-top:1px solid #ff8; border-left:1px solid #ff8; border:1px solid #cccccc; margin:-23px 2px 0px -20px;  }
+#box4 div.subcolumns div div{font-size:83%; font-weight:bold; border:1px dotted #CCCCCC;padding:5px; border-right-width:0;  }
+#box4 div.subcolumns div div label{font-size:85%; font-weight:normal; }
+#box4{border-top:3px solid #336699; border-right:1px solid #336699; border-bottom:3px solid #336699; border-left:3px solid #336699;   }
+#box4 div div.c100l div{border-bottom:3px solid #336699; }
+*/
+
+.box1, .box2, .box3, .box4 {display:block; position:relative; margin:0; padding:0;width:auto; height:auto; }
+.box1{background:#ccc; border:2px solid #eee; }
+.box2 {background:#999; border:2px solid #aaa; margin:3px 3px 3px 3px; }
+.box3 {background:#777; border:2px solid #888; margin:3px 3px 3px 3px;  }
+.box4 {background:#fc6; background-color:#FFFFFF; border-bottom:1px solid #444;  border-right:1px solid #444; border-top:1px solid #ff8; border-left:1px solid #ff8; border:1px solid #cccccc; margin:-23px 2px 0px -20px;  }

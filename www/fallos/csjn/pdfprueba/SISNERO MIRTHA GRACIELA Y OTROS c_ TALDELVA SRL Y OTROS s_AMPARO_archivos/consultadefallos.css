@@ -1,0 +1,321 @@
+@charset "utf-8";
+/* CSS Document */
+@font-face {
+    font-family: Raleway;
+    src: url(../fonts/Raleway-Medium.ttf);
+}
+@font-face {
+    font-family: Raleway;
+    src: url(../fonts/Raleway-Bold.ttf);
+    font-weight: bold;
+}
+html, body {
+height: 100%;
+}
+/* * { */
+/*   -webkit-border-radius: 0 !important; */
+/*      -moz-border-radius: 0 !important; */
+/*           border-radius: 0 !important; */
+/* } */
+.tabla_formulario{	
+	margin-left:auto; 
+    margin-right:auto;
+}
+
+.tabla_formulario tr { 
+	line-height: 25px; 
+}
+.tabla_formulario input {
+    margin-right: 10px;
+}
+.tabla_formulario select {
+    margin-right: 10px;
+}
+ 
+h1 {
+	font-family: 'Raleway';
+	font-size: 22px;	
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.divApilado{
+	/* position is static by default */
+}
+.divApilado label{
+	margin-left: 5px;	
+}
+.divCelda{
+	display: table-cell;
+}
+
+#footerLine{
+	height: 4px;
+	background-color: #E5E5E5;
+	width: 1280px;
+	margin-left: auto;
+    margin-right: auto;
+}
+#footerContent{
+	height: 100px;
+	background-color: #A4A4A4;
+	width: 1280px;
+	margin-left: auto;
+    margin-right: auto;
+}
+#wrapper {
+	min-height: 100%;
+	height: auto !important;
+	height: 100%;
+	margin: 0 auto -115px;
+}
+#footer, #push {
+	height: 115px;
+}
+.lineaNegra{
+	background-color:#999999;
+	border: none; 
+	padding: 0;
+	height: 1px !important;
+}
+.error{
+	color:red;	
+}
+.inputForm{
+	line-height: 24px;
+	vertical-align: middle;	
+}
+.inputFormTop{
+	line-height: 24px;
+	vertical-align: top;	
+}
+.analisisDocumentalTable{
+    table-layout: fixed;
+}
+.analisisDocumentalTable td{
+	word-wrap:break-word;
+	height: 30px;
+	
+}
+.spinner {
+    position: fixed;
+    top: 35%;
+    left: 50%;
+    margin-left: -50px; /* half width of the spinner gif */
+    margin-top: -50px; /* half height of the spinner gif */
+    text-align:center;
+    z-index:1234;
+    overflow: auto;
+    width: 100px; /* width of the spinner gif */
+    height: 102px; /*hight of the spinner gif +2px to fix IE8 issue */
+}
+.headerLine{
+	height: 2px;
+/* 	background-color:  #115279; */
+	background-color:  #2C8BC5;
+	width: 100%;
+	margin-left: auto;
+    margin-right: auto;
+}
+.footerLine{
+	height: 4px;
+	background-color: #E5E5E5;	
+	margin-left: auto;
+    margin-right: auto;
+    max-width: 1170px;
+}
+.footerContent{
+	height: 70px;
+	background-color: #D9D9D9;
+	color: #000;
+	wordspacing: 55pt;	
+	margin-left: auto;
+    margin-right: auto;
+    max-width: 1170px;
+    font-family: 'Raleway';
+	font-size: 10.5px;
+	font-style: normal;
+	text-decoration: none;
+}
+
+
+
+#myModal {
+	top:5%;
+	right:50%;
+	outline: none;
+}
+
+
+#linksHeader{
+	font-family: "Raleway";
+	font-size: 10px;
+	color: #999;
+}
+#linksBreadCrums{
+	font-family: 'RobotRalewayfont-size: 11px;
+	color: #333333;	
+	border-bottom: dotted 1px;
+}
+#subtitulo{
+	font-family: 'Raleway';
+	font-size: 18px;
+/* 	background-color:#115279;	 */
+	background-color:#2C8BC5;	
+	color: #FFF;
+	margin: 10px 15px 10px 15px;
+	padding: 7px 11px 7px 11px;
+}
+
+.miniSubtitulo{
+	font-family: 'Raleway';
+	font-size: 18px;
+/* 	background-color:#115279;	 */
+	background-color:#2C8BC5;	
+	color: #FFF;
+	margin: 5px 7px 5px 7px;
+	padding: 5px 7px 5px 7px;
+}
+
+.azul{
+	color: #FFF;
+	/*background-color: #2C8BC5;  #11547B; NO ES MAS AZUL AHORA ES GRIS*/
+	background-color: #AAA;
+}
+.azul:hover{
+	background-color: #F2F2F2;
+	border: 1px solid;
+	border-color: #ADADAD;
+}
+.panel-selected{
+	/*background-color: #A9E2F3;*/
+	background-color: #ADD5ED;
+}
+.badge-blanco{
+	background-color: #FFF !important;
+	/* color: #115279 !important; */
+	color: #2C8BC5 !important;
+}
+.cuerpoSumario{
+	border-bottom: dotted 1px;
+	text-align: justify;
+	padding-bottom: 14px;
+}
+.datosSumario{
+	font-family:'Raleway';
+	font-size: 13px;
+	color: #2C8BC5;	
+/* 	color: #115279; */
+	padding-top: 6px;
+}
+#botonera{
+	/*background-color: #00A5DE;
+ 	background-color: #3A9EDA;*/
+ 	background-color: #DDD;
+	color: #000;
+}
+
+.ui-autocomplete {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    float: left;
+    display: none;
+    min-width: 160px;   
+    padding: 4px 0;
+    margin: 0 0 10px 25px;
+    list-style: none;
+    background-color: #ffffff;
+    border-color: #ccc;
+    border-color: rgba(0, 0, 0, 0.2);
+    border-style: solid;
+    border-width: 1px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    -webkit-box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    -moz-box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    -webkit-background-clip: padding-box;
+    -moz-background-clip: padding;
+    background-clip: padding-box;
+    *border-right-width: 2px;
+    *border-bottom-width: 2px;
+}
+
+.ui-menu-item {
+    display: block;
+    padding: 3px 15px !important;
+    clear: both;
+    font-weight: normal;
+    line-height: 18px;
+    color: #555555 !important;
+    font-size: small !important;
+    font-family: 'Raleway' !important;
+    white-space: nowrap;
+    text-decoration: none;
+}
+
+.ui-state-hover, .ui-state-active, .ui-state-focus {
+    color: #5BC0DE !important;
+    text-decoration: none !important;
+    background-color: #FAFAFA !important;
+    border-bottom: 0px  !important;
+    border-top: 0px !important;
+    border-radius: 0px;
+    -webkit-border-radius: 0px;
+    -moz-border-radius: 0px;
+    background-image: none !important;
+    font-size: small !important;
+}
+
+
+.blackLine{
+	height: 1px;
+	background-color: #999;
+	width: 100%;
+	margin-left: auto;
+    margin-right: auto;
+    margin-top: 8px;
+    margin-bottom: 3px;
+}
+
+.materia {
+	font-variant: small-caps;
+	font-size: 13px;
+	color: #555;
+}
+
+.inadmisible {
+	font-size: 12px;
+	color: #777;
+}
+
+.autos {
+	color: #000;
+}
+
+.expediente {
+	font-family: Roboto;
+	color: #666;
+}
+
+.fecha {
+	font-family: Roboto;
+	color: #333;
+}
+.tomo {
+	font-family: Roboto;
+	font-size: 13px;
+	color: #666;
+}
+.numero{
+	font-family: Roboto;
+}
+.gris{
+	color: #CCC;
+}
+.gris-selected{
+	color: #999;
+}

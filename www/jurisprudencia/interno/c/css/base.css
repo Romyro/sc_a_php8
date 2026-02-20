@@ -1,0 +1,32 @@
+@charset "iso-8859-1";
+/* CSS Document */
+
+#cuerpo{
+width:auto;
+min-width:500px;
+border:0; 
+}
+
+#arriba{
+text-align:left;
+font-weight:bold;
+}
+
+#izquierda{
+float:left;
+width:23%;
+height:400px;
+}
+
+#derecha{
+float:left;
+width:74%;
+border-right-width:5px;
+border-right-style:solid;
+height: 1% /* Holly hack for Peekaboo Bug */
+}
+
+#pie{
+font-size:90%;
+font-weight:bold;
+}

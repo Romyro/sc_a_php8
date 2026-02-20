@@ -1,0 +1,101 @@
+*{margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; font-size:12px;}
+
+label{
+font-weight:bold;
+margin-left:10px;
+}
+/*-----FORMULARIO-----*/
+.texto {
+width:400px;
+margin:1px;
+}
+.seleccion{
+width:404px;
+margin:1px;
+}
+
+.fojas{
+width:40px;
+margin:1px;
+}
+#sSala, #sFallo{
+width:100px;
+margin:1px 0 1px 1px;
+}
+.boton{
+width:120px;
+}
+.fec{
+width:100px;
+margin:1px;
+}
+
+.lanzador{width:25px;}
+
+/*-----TABLAS-----*/
+.izq{
+font-weight:bold;
+text-align:right;
+font-size:11px;
+padding-right:5px;
+}
+
+td{height:25px;}
+/*------*/
+
+body{
+margin:0;
+padding:0;
+line-height: 1.5em;
+}
+
+
+
+
+em{color: red;}
+
+#maincontainer{
+width:100%;/*Width of main container*/
+margin: 0 auto; /*Center container on page*/
+}
+
+#topsection{
+background: #EAEAEA;
+background-image:url(../imagenes/headerImg.jpg);
+background-repeat:no-repeat;
+background-position:center;
+padding:10px;
+height: 90px; /*Height of top section*/
+}
+
+#topsection h1{
+margin: 0;
+padding-top: 15px;
+}
+
+#contentwrapper{
+width: 100%;
+}
+
+#contentcolumn{
+margin:20px;
+}
+
+#footer{
+/*clear: left;*/
+width: 100%;
+background: black;
+color: #FFF;
+text-align: center;
+padding: 4px 0;
+}
+
+#footer a{
+color: #FFFF80;
+}
+
+.innertube{
+margin: 10px; /*Margins for inner DIV inside each column (to provide padding)*/
+margin-top: 0;
+}
+

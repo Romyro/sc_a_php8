@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_normas" value="name:id;datatype:integer,name:norma;datatype:char,name:tipo;datatype:varchar,name:numero;datatype:varchar,name:provincia;datatype:char" />
+</info>

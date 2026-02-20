@@ -1,0 +1,88 @@
+.controls-bar {
+	display: flex;
+	align-items: center;
+	margin-bottom: 15px;
+	padding: 10px 20px;
+	background-color: #1E7265;
+	background-color: #3F6964;
+    justify-content: space-between;
+}
+
+
+/* Limpiar el float para que los elementos posteriores no se vean afectados */
+.controls-bar::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.controls-bar .primary-actions,
+.controls-bar .year-selector {
+	display: flex;
+	gap: 5px;
+	align-items: center;
+	padding: 8px;
+}
+
+.controls-bar .primary-actions {
+	/*flex-grow: 1;  Permite que ocupe el espacio restante */
+}
+
+.controls-bar .year-selector {
+	float: right; /* Hace que el elemento flote a la derecha */
+	margin-left: auto; /* Opcional: ayuda a separarlo de los elementos a la izquierda si no hay float */
+}
+
+.controls-bar button {	
+	background-color: #3498db;
+	background-color: #5AC8C8;
+	border: none;
+	color: #FFFFFF;
+	padding: 10px 10px;;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: background-color 0.3s;
+	font-size: 15px;
+	height: 40px;
+}
+.controls-bar .primary-actions button {
+	width: 140px;
+}
+.controls-bar .primary-actions button i{	
+	margin-right: 8px;
+}
+
+.controls-bar button:hover {
+	background-color: #287879;
+}
+
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 768px) {
+    .controls-bar {
+        flex-direction: column; /* Coloca los elementos en columna */
+        align-items: center; /* Centra los botones */
+		padding: 5px;
+		font-size: 14px;
+    }
+
+    #yearMenu {
+        order: 2; /* Hace que aparezca debajo de menu_ppal */	
+	    display: flex;
+        flex-wrap: wrap; /* Permite que los botones se ajusten bien */
+        justify-content: center; /* Centra horizontalmente */
+        text-align: center; /* Asegura que el texto dentro de los botones esté alineado */
+        width: 100%;
+    }
+
+    #menu_ppal {
+        order: 1; /* Mantiene el orden */
+    }
+	
+	.controls-bar button {	
+		padding: 5px 5px;
+		font-size: 13px;
+		height: 30px;
+}
+	
+}

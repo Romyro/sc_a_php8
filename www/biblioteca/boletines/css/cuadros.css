@@ -1,0 +1,29 @@
+/* CSS Document */
+#biblios, #servicios, #historia{
+margin:0; 
+padding:5px 5px 0 20px;
+font-size:16px;
+}
+
+#historia p{text-align:justify; font-size:14px; line-height:125%;}
+
+#biblios .titulos, #servicios .titulos, #historia .titulos{
+font-size:20px;
+font-weight:bold;
+}
+
+.circuns{font-weight:bold; font-size:15px; }
+.nom{font-size:14px; font-weight:bold; }
+#biblios ul li{padding-bottom:0px; padding-top:0px; }
+#biblios ul li ul{margin:5px 0; padding-left: 15px;}
+#biblios ul li ul li a{font-size:12px; font-weight:bold; color:#0000FF; margin-right:1px;}
+#biblios ul li ul li ul li {font-size:12px; }
+
+#biblios ul{margin-left:20px; padding-left:0px; }
+#biblios ul li{list-style-type:none; }
+#biblios ul li ul{margin-left:25px; padding-left:0px;}
+#biblios ul li ul li{list-style-type:square; }
+
+#servicios ul li{font-size:14px; padding:5px; list-style-type:square; }
+
+.der{display:block; text-align:right; padding:5px 5px 5px 0; }

@@ -1,0 +1,36 @@
+/*http://d2o0t5hpnwv4c1.cloudfront.net/004_Moo/tutorial/demo/demo.html*/
+
+ul#menu{list-style: none; font-size: .75em; margin:5px 0; padding: 0; }
+ul#menu li.submenu{margin-left:0; }
+ul#menu li.submenu h3,
+ul#menu li.submenu a{
+display: block;
+width: 160px;
+padding:5px;
+margin:0;
+margin-bottom:5px;
+}
+
+
+ul#menu li.submenu a{
+color: #999;
+background-color:#222;
+border: 1px solid #1a1a1a;
+text-decoration: none;
+padding-left:15px;
+font-size:95%;
+}
+
+ul#menu li.submenu a:hover {color: #ffff66; }
+
+#menu .submenu .tituloM{
+display:block; 
+text-align:center; 
+font-size: 14px;
+line-height: 16px;
+font-weight: bold;
+margin-top: 0;
+margin-bottom:15px;
+color:#222;
+}
+

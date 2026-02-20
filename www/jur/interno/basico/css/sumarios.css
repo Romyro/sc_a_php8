@@ -1,0 +1,143 @@
+#datosS #abrecierra {
+	background-color: #BBD2E1;
+	padding: 7px 5px 7px 5px;
+	margin-top: -12px;
+	
+}
+
+
+#datosS #abrecierra #abrir {
+	display: none;
+}
+
+#datosS .eti {
+	padding-top:5px;
+	padding-bottom:5px;
+}
+
+
+
+#datosS.caja_sum {
+	border : 1px solid #666666;
+	border-radius: 5px;
+	padding: 30px 5px;
+	width: 98%;
+	margin: 20px auto;
+}
+
+#datosS select {
+	background-color: #F6F9FB;
+/*	border-color: #D9E6EE; */
+}
+
+#datosS #lasVoces{
+	padding:10px 15px 20px 20px;
+	
+}
+
+#datosS #lasVoces .container{
+	margin-top: 8px;
+	margin-bottom: 4px;
+	margin: 8px 10px 4px 10px;
+}
+
+#datosS #lasVoces .container a  i {
+	font-size:20px;
+}
+
+
+#datosS #lasVoces .container a.saca i { 
+	color: #F00; 
+}
+
+#datosS #lasVoces .container a.sube{
+	margin-left: 32px;
+	margin-right: 8px;
+}
+
+#datosS #lasVoces .container a.saca{
+	margin-left: 8px;
+	margin-right: 8px;
+}
+
+#datosS .cont_acordion .panel #eliigeVotante {
+	display: none; 
+}
+
+
+#datosS .cont_acordion .panel #eliigeVotante #sAdherente {
+  /* padding: 12px 12px;
+ 
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  */
+}
+
+#datosS .cont_acordion .panel #eliigeVotante #sAdherente .adh {
+	width: 100%;
+  	padding: 12px 12px 12px 30px;
+	border-bottom: 1px solid #BBD2E1;
+	display:block;
+	margin-left: 15px;	
+}
+
+#datosS .cont_acordion .panel #eliigeVotante #sAdherente input {	
+	height: 16px;
+	width: 16px;
+	margin: 0 16px 0 60px;
+
+}
+
+
+
+#losSumarios .can_sumarios {
+	padding: 10px 20px 20px 10px;
+	font-size: 18px;
+}
+
+#losSumarios .caja {	
+	border: 1px solid #456AB3;	
+	border-radius:10px;
+	padding: 0 32px;	
+}
+
+
+#losSumarios .caja .fichaS {
+	border-bottom: 1px dotted #47889C;
+	padding:32px 16px 16px 32px;
+	margin-bottom:16px;
+	line-height:1.5;
+}
+
+#losSumarios .caja .fichaS .row .linea{
+	padding: 0.5em 0.5em 0.2em 0.5em;
+	text-align:justify;
+}
+
+#losSumarios .caja .fichaS .row .linea a{
+	color: #06F;
+	text-decoration: none;
+	cursor:pointer;
+	
+}
+
+#losSumarios .caja .fichaS .row .linea a:hover {
+	text-decoration: underline;
+}
+
+#losSumarios .caja .fichaS .row .linea a#menlace::before {
+   
+}
+
+#losSumarios .caja .fichaS .row .materia{
+	text-align:right !important;
+}
+
+
+#losSumarios .fichaS  .topnav {
+	background-color: #FFF !important;
+	
+}
+
+#losSumarios .fichaS  .topnav  a{color:#06F; }
+

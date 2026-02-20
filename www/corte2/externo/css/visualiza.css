@@ -1,0 +1,110 @@
+/* CSS Document */
+
+body{z-index:1; }
+#flotaT{z-index:3; }
+select{z-index:1; }
+
+/* FONT-SIZE */
+#top div div div h1{font-size:220%; }
+#top div div div h2{font-size:200%; }
+#top div div div h3{font-size:130%; }
+label{font-size:68.8%; }
+
+/* FONT-WEIGHT */
+label, #top div div div h1,
+#top div div div h2,
+#top div div div h3{font-weight:bold; }
+
+/* UNDERLINE */
+
+
+/* FONT COLOR */
+*{color:#032E5D; }
+#datosTop,
+#top div div div h1, #top div div div h2,
+#top div div div h3{color:#FFFFFF; }
+
+label{color:#999999; }
+
+
+/* DISPLAY */
+#flotaTe {display:none; }
+#top div div div h1,
+#top div div div h2,
+#top div div div h3{display:block; }
+
+/* MARGENES */
+#datosTop{margin-bottom:1px; }
+#sonDatosF{margin:60px 5px 5px 5px; }
+#flotaTe{top:200px; left:55%; }
+#top div div div h1, #top div div div h2, #top div div div h3{margin:0; }
+
+/* PADDING */
+#datosTop{padding:2px; }
+#sonDatosF, #flotaTe, #top div div div h1 {padding:0; }
+#cierraTe{padding:5px 10px; }
+#listaTe{padding:5px 0px; }
+#top div div div h1, #top div div div h2, #top div div div h3{padding:1px 20px 0 0; }
+
+
+/* BORDES */
+#cierraTe{border-bottom:1px dotted #7F9DB9; }
+#flotaTe{border:1px solid #B8B825; }
+
+/* BACKGROUND-COLOR */
+#contenedor{background-color:#FFFFFF; }
+#flotaTe{background-color:#FFFFFF; }
+#cierraTe{background-color:#B2B394; }
+#listaTe{background-color:#FAFAFA; }
+#menuh ul li a#focus{background-color:#99C7FF; color: #023920; }
+/* CLEAR */
+
+/* ALINEACION: TEXT-ALIGN */
+#cierraTe, #top div div div h1, 
+#top div div div h2, #top div div div h3
+{text-align:right; }
+
+/* LINKS 
+#elFallo .lineaF a, #elFallo .lineaF a:link,
+#elFallo .lineaF a:visited, #elFallo .lineaF a:hover{
+font-size:12px; font-weight:bold; padding:5px; text-decoration:none; color:#0000FF; }
+
+#elFallo .lineaF a:hover{background-color:#0000FF; color:#FFFFFF; background-color:#F6D3A8; }
+*/
+
+/* POSITION */
+#flotaTe{position:absolute; }
+
+/* OVERFLOW */
+#listaTe{overflow-y:auto; }
+
+/* HEIGHT */
+#listaTe{height:270px; }
+
+/* WIDTH */
+#flotaTe{width:315px; }
+
+/* LINKS */
+a, a:link, a:visited, a:hover{cursor:pointer; font-weight:bold; color:#0770DE; }
+
+#listaTe a, #listaTe a:link, #listaTe a:visited, #listaTe a:hover{
+font-size:75%; font-size:68.8%; text-decoration:none; line-height:100%; display:block; padding:3px 10px 3px 10px; margin:1px 0; color:#0000CC;
+}
+#listaTe a:hover{color:#003399; background-color:#00FFCC; }
+
+#cierraTe a, #cierraTe a:link, #cierraTe a:visited, #cierraTe a:hover
+{text-decoration:none; color:#990000;}
+#cierraTe a:hover{color:#FF0000; }
+
+/* CURSOR */
+
+#cierraTe{cursor:move; }
+
+/* MENUS HORIZONTALES */
+#menuh{float:left; width:100%; }
+#menuh ul li{list-style-type:none; display:inline; }
+
+#menuh{background-color:#244D6D; background-color:#455E69; background-color:#033263; border-top:2px solid #FFCB13; border-bottom:2px solid #FFCB13;  }
+#menuh li a, #menuh li a:link, #menuh li a:visited, #menuh li a:hover{padding:8px 10px; text-decoration:none; float:left; color:#FFFFFF; border-right:1px solid #EBEBEB; font-weight:bold; font-size:14px;  }
+#menuh li a:hover{background:#F7A04B; }
+

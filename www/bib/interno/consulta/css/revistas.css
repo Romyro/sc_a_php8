@@ -1,0 +1,90 @@
+
+/* FORMULARIOS */
+.containerF{border-radius: 5px;  background-color: #f4f4f4;  padding: 20px 25px;  border: 1px solid #f1f1f1; }
+
+input[type=text], select, textarea{width:100%; padding:8px 10px; border:1px solid #ccc; border-radius:4px; resize:vertical; font-size:14px; }
+
+label, .eti{display:inline-block; color:#2980b9; font-weight:normal; font-size:14px; padding:0 5px 0 0; }
+
+.boton{width:20%; }
+
+input[type=submit], input[type=button]{background-color:#4CAF50; color:white; padding:10px 20px; border:none; border-radius:4px; cursor:pointer; }
+
+input[type=submit]:hover, input[type=button]:hover{ background-color:#45a049; }
+
+
+#esRespuesta{padding:20px 5px; }
+#esRespuesta .cuadro{border:1px solid #666; }
+#esRespuesta div div div.linea{padding:10px 20px; border-bottom:1px dotted #000; }
+#esRespuesta div div div.encabeza{font-weight:bold; }
+#esRespuesta #porAa tr td a{text-decoration:none; /*margin-left:5px; margin-right:5px;*/ padding:10px; color:#2980b9; display:block; }
+#esRespuesta #porAa tr td a:hover{color:#FFF; background-color:#2980b9; }
+
+table {
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+th i{
+ cursor: pointer;
+}
+
+th, td {
+   /*text-align: left;
+ padding: 16px 0px;*/
+  border:1px solid #ddd;
+}
+
+tr td a{display:block; padding:10px; }
+
+
+tr.encabezado th{padding:20px; }
+
+th.aaa{width:10%; text-align:center; }
+
+#esRevista{padding:20px 0px 20px 0px; font-size:15px !important; 
+	border-top: 5px solid #5480B9;
+}
+
+#esRevista.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  right:0;
+  background-color:#F1F1F1;
+  background-color:#E8F3FA;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 40px; 
+}
+
+
+
+#esRevista.sidenav .encabeza{margin-top:5px; }
+#esRevista.sidenav .encabeza, #esRevista.sidenav .temario{padding:20px; }
+#esRevista.sidenav .temario{border-bottom:1px dotted #000000; }
+
+
+.sidenav a {
+  padding: 0;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  left:15px;
+  font-size: 36px;
+  color:#F00 !important; 
+}

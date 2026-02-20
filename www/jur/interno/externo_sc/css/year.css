@@ -1,0 +1,186 @@
+/*.year-selector {
+	float: right; 
+	display: flex;
+	align-items: center;
+	gap: 1px;
+	padding: 8px;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+	margin-left: auto; 
+}
+
+.year-selector a {
+	background: none;
+	border: 1px solid #ced4da; 
+	color: #495057;
+	font-size: 0.9em;
+	padding: 6px 10px;
+	border-radius: 5px;
+	cursor: pointer;
+	text-decoration: none; 
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.year-selector a:hover {
+	background-color: #ddd;
+}
+
+.year-selector a.active {
+	background-color: #007bff;
+	color: white;
+	border-color: #007bff;
+}
+
+*/
+.year-selector button{
+	
+    /*  background-color: #3498db;
+      border: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      margin: 0.3rem 0.1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+	  font-size: 15px;*/
+}
+
+
+
+/*
+#listadoYear {
+	display: none;
+	overflow:auto;
+	background-color: #DFDFDF;
+	border-top-left-radius: 5px;
+	border-top-right-radius: 5px;
+}
+
+#listadoYear .close {
+}
+
+#listadoYear h3{
+	padding: 20px 10px 10px 20px;
+	font-weight: bold;
+	color: #244360;
+}
+
+#listadoYear h3 span, #listadoYear h3 i  {
+	font-weight: bold;
+		
+	
+}
+#listadoYear h3#cierraYear.close  {
+	color:#2A0000;
+	transition:0.5s;
+}
+
+#listadoYear h3#cierraYear.close:hover,
+#listadoYear h3#cierraYear.close:focus {
+	color:#FF0000;
+	text-decoration: none;
+	cursor: pointer;
+}
+*/
+
+/* Estilos para la tabla */
+table#yearLista {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 14px !important;
+    text-align: left;
+	table-layout: auto; /* Permite que las celdas se ajusten automáticamente */	
+    /* table-layout: fixed; Fija el ancho de las celdas según su contenido */
+}
+
+/* Encabezados de la tabla */
+table#yearLista th, table#yearLista td {
+    padding: 12px 2px;
+    border: 1px solid #ddd;
+}
+
+/* Ancho fijo para ciertas celdas */
+.fixed-width {
+    width: 150px; /* Ajusta este valor según tus necesidades */
+}
+
+table#yearLista td {
+    padding: 12px 5px 12px 5px;
+}
+
+/* Fila de encabezado */
+table#yearLista thead th {
+    background-color: transparent;
+    /*color: white;*/
+	white-space: nowrap; /* Evita que el contenido se desborde */
+}
+
+
+
+/* Enlaces de los encabezados */
+table#yearLista th .accion-btn {
+    color: white;
+    text-decoration: none;
+    margin: 0 2px;
+	/*font-size: 12px;*/
+}
+
+/* Iconos en los encabezados */
+table#yearLista th i {
+    margin: 0 2px;
+	color:#000;
+}
+
+table#yearLista tbody  {
+	background-color: #F1F1F1;
+}
+
+table#yearLista tbody tr {
+	transition:0.5s;
+}
+
+table#yearLista tbody tr:hover{
+	cursor:pointer;
+	background-color: #DCE3F1;
+}
+
+
+table#yearLista thead tr#yearFiltros td {
+	padding:1px;
+}
+
+
+table#yearLista thead tr#yearFiltros td select, 
+table#yearLista thead tr#yearFiltros td select option,
+table#yearLista thead tr#yearFiltros td input,
+table#yearLista thead tr#yearFiltros td button {
+	background-color:#FFFFFF;
+	padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+	width: 100%;
+}
+
+
+table#yearLista thead tr#yearFiltros td button{ 
+	background-color: #E7E9EB;
+
+}
+
+table#yearLista thead tr#yearFiltros td select.filtro_seleccionado {
+	color: #B34569;
+}
+
+table#yearLista thead tr#yearFiltros td button{	
+	transition: 0.5s;
+}
+
+table#yearLista thead tr#yearFiltros td button.habilitado{
+	color: #B34569;
+}
+
+table#yearLista thead tr#yearFiltros td button.habilitado:hover {
+	background-color: #DCE3F1;
+}
+

@@ -1,0 +1,181 @@
+.caja_year {
+	margin: 10px auto;
+	padding: 0;
+	/*
+	width:98%;
+	border: 1px solid #456AB3;
+	border-top: 0;
+	border-radius: 5px;	*/
+}
+
+#yearMenu.topnav {
+	background-color: #3A6F7F;
+  	border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px; 
+    border-bottom-left-radius: 5px;
+}
+
+#yearMenu.topnav a, #yearMenu.topnav a.nolink:hover {
+	color: #FFFFFF !important;
+}
+
+#yearMenu.topnav a:hover {
+	border-radius:5px;
+	background-color: #DCE3F1;
+	color:#000000 !important;
+}
+
+#yearMenu.topnav a.nolink:hover {
+  	background-color: #3A6F7F !important;
+}
+
+#yearMenu.topnav a.mas { 
+	cursor:pointer;
+}
+
+
+#listadoYear {
+	display: none;
+	overflow:auto;
+	border: 1px solid #3A6F7F;
+	border-top: 0;
+  	border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 5px; 
+    border-bottom-left-radius: 5px;
+	margin-top:-5px;
+}
+
+#listadoYear .close {
+	/*color: #aaaaaa;
+	float: right;
+	font-size: 28px;
+	font-weight: bold;
+	margin-right:30px;*/
+}
+
+#listadoYear h3{
+	padding: 20px 10px 20px 20px;
+}
+
+#listadoYear h3, #listadoYear h3 span, #listadoYear h3 i  {
+	font-size: 1.17em;
+	font-weight: bold;
+		
+	
+}
+#listadoYear h3#cierraYear.close  {
+	color:#2A0000;
+	transition:0.5s;
+}
+
+#listadoYear h3#cierraYear.close:hover,
+#listadoYear h3#cierraYear.close:focus {
+	color:#FF0000;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+#listadoYear .degrada_uno {
+	background-image: linear-gradient(to bottom, #3a6f7f, #497f8f, #588f9f, #689fb0, #77b0c1);
+	color: #FFFFFF !important;
+}
+
+#listadoYear table#yearLista thead{
+	background-image: linear-gradient(to bottom, #77b0c1, #95c1ce, #b2d2db, #cfe3e8, #ecf4f6);
+}
+
+table#yearLista {
+	border-collapse: collapse;
+  	width: 100%;
+	margin: 0 auto;
+	
+}
+
+table#yearLista thead tr th,
+table#yearLista thead tr td, 
+table#yearLista tr th span, 
+table#yearLista tr td span,
+table#yearLista thead tr th a i,
+table#yearLista thead tr td select,
+table#yearLista thead tr td select option,
+table#yearLista thead tr td input,
+table#yearLista thead tr td button i,
+table#yearLista tbody tr td {
+	font-size: 14px !important;	
+}
+
+table#yearLista thead tr#yearFiltros td {
+	padding:4px 0 16px 1px;
+}
+
+table#yearLista thead tr th,
+table#yearLista thead tr td {
+	padding: 16px 0; 
+	text-align: center;
+  	border-top: 1px solid #ddd;	
+}
+
+table#yearLista thead tr td button {
+	padding: 12px 16px;
+	margin-right:2px;
+	transition: 0.5s;
+}
+
+table#yearLista thead tr td button:hover {
+	background-color: #DCE3F1;
+}
+
+table#yearLista thead tr td select,
+table#yearLista thead tr td select option,
+table#yearLista thead tr td input,
+table#yearLista thead tr td button {
+	background-color:#FFF;
+}
+
+table#yearLista thead tr td button i.fa-solid.fa-filter {
+	color: #456AB3;
+}
+
+table#yearLista thead tr td button i.fa-solid.fa-filter-circle-xmark {
+	color: #AA0000;
+}
+
+table#yearLista tbody tr {
+	transition:0.5s;
+}
+
+table#yearLista tbody tr:hover {
+	background-color: #DCE3F1;
+	cursor:pointer;
+}
+
+table#yearLista tbody tr td {
+	padding: 12px 0;
+  	border-bottom: 1px solid #ddd;
+}
+
+table#yearLista tr .t_fecha, 
+table#yearLista tr .t_expte,
+table#yearLista tr .t_num { 
+	text-align: center;
+}
+
+
+table#yearLista tr .t_fecha {
+	width: 10%;
+}
+
+table#yearLista tr .t_expte {
+	width: 12%;
+}
+
+table#yearLista tr .t_car {
+	width: 68%;
+	text-align: left;
+}
+
+table#yearLista tr .t_num {
+	width: 10%; 
+}

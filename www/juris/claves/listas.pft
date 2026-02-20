@@ -1,0 +1,14 @@
+'<font face="Times New Roman" size="2"><TR>', '<td><center>'v1001, '</center></td>','<td>','<b>'v03,'</b> ',v04, '</td><td>',
+if v05<>'' then '<a href=/LISTAS3/CIRCUN1/'
+	if v01:'JC' THEN 'JUZGADOS%20CIVILES/',V01*2,'/',FI,
+	if v01:'JP' THEN 'JUZGADOS%20DE%20PAZ/',V01*2,'/',FI,
+	if v01:'JQ' THEN 'JUZGADOS%20DE%20QUIEBRAS/',V01*2,'/',FI
+	if v01:'JT' THEN 'JUZGADOS%20TRIBUTARIOS/',V01*2,'/',FI,
+	if v01:'CC' THEN 'CAMARAS%20CIVILES/',V01*2,'/',FI,
+	if v01:'CT' THEN 'CAMARAS%20LABORALES/',V01*2,'/',FI,
+	if v01:'SC' THEN 'CORTE/',
+		IF V08='1' THEN 'SALA_1',ELSE 'SALA_2',FI,'/',FI,
+
+
+,v05,'>',v09,'</a>',else v09,fi
+'</td></tr></font>',

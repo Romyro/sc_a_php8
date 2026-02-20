@@ -1,0 +1,45 @@
+/* CSS Document */
+.asociados{
+margin:0.5% 10% 0.5% 10%;
+padding:0;
+border:1px solid #cccccc;
+background-color:#FFFFFF;
+display:none;
+}
+
+div.asociados div.esasociado{padding:1% 2%; overflow:auto; background-color:#F2FFF2; font-size:75%; text-align:justify;}
+
+
+
+#esFSasociado{
+background-image:url(/camarasjuris/images/trans.gif);
+background-position:0 0 ;
+background-repeat:repeat;
+z-index:3; 
+position:absolute;
+padding:0px;
+left:1.5%;
+top:700px;
+width:99%;
+/*visibility:hidden;*/
+/*width:40%;*/
+background-color:transparent;
+/*height:404px;
+max-height:405px;
+height:999px;
+max-height:1000px;
+/*display:none; */
+/*margin-right:5px;*/
+}
+
+.esCierra{text-align:right; margin-top:0; padding:5px; font-size:85%; color:#FFFFFF; background-color:#666666;}
+
+.esCierra a, .esCierra a:link,
+.esCierra a:visited, .esCierra a:hover{color:#FF0000; text-decoration:none;
+font-size:85%; font-weight:bold; }
+
+#esAsociado{margin:0; padding:10px 15px; background-color:#FAF9E9; overflow:auto; z-index:3; height:400px; max-height:399px; }
+/*
+html body div#contenedor div#cuerpo div#esFSasociado.box div#esFSCierra.esCierra{color:#FFFFFF; }
+html body div#contenedor div#cuerpo div#esFSasociado.box div#esFSCierra.esCierra a{color:#FF0000; text-decoration:none; }
+*/

@@ -1,0 +1,24 @@
+@charset "iso-8859-1";
+
+table{width:96%; border-spacing:0; margin:0 auto; border:1px solid #DDDDDD; }
+
+#esTabla tbody tr td, .encabeza tbody tr td {text-align:justify; font-size:14px; padding:8px; }
+#esTabla tbody tr td{border-bottom:1px solid #DDDDDD; vertical-align:top; padding:16px 10px;  }
+
+
+
+.ordena{width:11px; height:11px; }
+.encabeza tbody tr td{font-weight:bold; background-color:#f2f2f2; }
+/*.encabeza tbody tr td.uno{background-color:#FFCC99; }
+.encabeza tbody tr td.dos{background-color:#99FFFF; }
+.encabeza tbody tr td.tres{background-color:#FFCC99; }
+.encabeza tbody tr td.cuatro{background-color:#99FFFF;  }*/
+
+tbody tr td.uno{width:10%; }
+tbody tr td.dos{width:30%; }
+tbody tr td.tres{width:55%; line-height:150%; }
+tbody tr td.cuatro{width:5%;}
+#esTabla tbody tr td.cuatro{padding:0; vertical-align:middle; }
+
+
+#esTabla tbody tr td.cuatro a{width:100%; height:100%; display:block; font-size:12px; text-align:center;  }

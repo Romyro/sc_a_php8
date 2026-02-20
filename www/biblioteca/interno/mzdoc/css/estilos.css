@@ -1,0 +1,27 @@
+/* CSS Document */
+#datosIni{background-color:#f7f7f7; font-size:75%; margin-bottom:2px; padding:1px; }
+
+#titula, #sonDatos, #esInventario, #esTemario{margin:1em 0 1em 0; border:0px solid #666666;  }
+#titula{padding:0.5em; font-weight:bold; font-size:150%; display:block;  }
+
+
+.subcolumns .c20l div label{font-size:75%; font-weight:bold; }
+
+#sonDatos input[type="text"], #sonDatos textarea, 
+#esInventario input[type="text"],
+#esTemario input[type="text"], #esTemario textarea{width:98%; }
+
+#sonDatos div .subcolumns div div input{width:99%; }
+#sonDatos select{width:97%; }
+#sonDatos input#valeDona{width:96%;  }
+
+#sonDatos .menor, #esTemario .menor{font-size:68.8%; }
+
+#sonDatos .mayor a, #esTemario .mayor a
+{font-weight:bold; color:#0000FF; text-decoration:none; background-color:transparent; }
+
+#sonDatos .mayor a:hover, #esTemario .mayor a:hover{background-color:#0099FF; color:#FFFFFF; }
+
+#sonDatos input[type="button"],
+#esInventario input[type="button"],
+#esTemario input[type="button"]{width:20%; }

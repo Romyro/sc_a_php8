@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>jQCloud Basic Example</title>
+    <link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" type="text/css" href="../jqcloud/jqcloud.css" />
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script type="text/javascript" src="../jqcloud/jqcloud-1.0.4.js"></script>
+    <script type="text/javascript">
+      var word_list = [
+        {text:"Derecho Penal y Procesal Penal. Abeledo Perrot",weight:105},
+		{text:"Derecho de Familia. Abeledo Perrot",weight:95},
+		{text:"Jurisprudencia Argentina. Abeledo Perrot",weight:47},
+		{text:"Derecho Comercial y de las Obligaciones. Abeledo Perrot",weight:30},
+		{text:"Derecho Laboral y Seguridad Social. Abeledo Perrot",weight:37},
+		{text:"Derecho Ambiental. Abeledo Perrot",weight:25},
+		{text:"Derecho Administrativo. Abeledo Perrot",weight:24},
+		{text:"Legislacion Argentina. Abeledo Perrot",weight:8},
+		{text:"La Revista del Foro. Dike",weight:188},
+		{text:"Colección Compendio Jurídico: Temas de Derecho Administrativo. Erreius",weight:52},
+		{text:"Colección Compendio Jurídico: Temas de Derecho Civil Persona y Patrimonio. Erreius",weight:66},
+		{text:"Colección Compendio Jurídico: Temas de Derecho Comercial Empresarial y del Consumidor. Erreius",weight:74},
+		{text:"Colección Compendio Jurídico: Temas de Derecho de Familia Sucesiones y Bioética. Erreius",weight:44},
+		{text:"Colección Compendio Juridico: Temas de Derecho Laboral y de la Seguridad Social. Erreius",weight:71},
+		{text:"Cuadernos de Doctrina y Jurisprudencia Penal. Ad Hoc",weight:19},
+		{text:"Revista de las Sociedades y Concursos. Ad Hoc",weight:48},
+		{text:"Revista Derecho y Nuevas Tecnologías. Ad Hoc",weight:4},
+		{text:"Ciencias Penales Contemporáneas - Revista de Derecho Penal Procesal Penal y Criminología. Ediciones Jurídicas Cuyo",weight:6},
+		{text:"Revista de Derecho Procesal y Práctica Forense. Ediciones Jurídicas Cuyo",weight:4},
+		{text:"Revista de Derecho Procesal Penal. Rubinzal",weight:36},
+		{text:"Revista de Derecho Penal. Rubinzal",weight:50},
+		{text:"Revista de Derecho Laboral. Rubinzal",weight:49},
+		{text:"Revista de Derecho Laboral Actualidad. Rubinzal",weight:4},
+		{text:"Revista de Derecho de Daños. Rubinzal",weight:72},
+		{text:"Revista de Derecho Privado y Comunitario. Rubinzal",weight:89},
+		{text:"Revista de Derecho Procesal. Rubinzal",weight:48},
+		{text:"Revista de Derecho Público. Rubinzal",weight:34},
+		{text:"Colección Temas de Derecho Laboral. Errepar",weight:17},
+		{text:"Doctrina Societaria y Concursal. Errepar",weight:366},
+		{text:"Compendio de Jurisprudencia, Doctrina y Legislación. Errepar",weight:22},
+		{text:"Compendio Jurídico: Doctrina - Jurisprudencia - Legislación. Errepar",weight:38},
+		{text:"Doctrina Laboral. Errepar",weight:70},
+		{text:"Doctrina Laboral y Previsional. Errepar",weight:99},
+		{text:"Jurisprudencia Argentina. Juriprudencia Argentina",weight:329},
+		{text:"Jurisprudencia Argentina. Lexis Nexis",weight:33},
+		{text:"Código Civil y Comercial de la Nación Comentado. Rubinzal",weight:14},
+		{text:"Corte Suprema de Justicia de la Nación. Secretaría de Jurisprudencia. CSJN",weight:11},
+		{text:"Código Civil de la República Argentina Explicado. (Doctrina - Jurisprudencia - Bibliografía). Rubinzal",weight:8},
+		{text:"Revista de Derecho Laboral y Seguridad Social. Abeledo Perrot",weight:6},
+		{text:"Trabajo y Seguridad Social. El Derecho",weight:5}
+
+      ];
+      $(function() {
+        $("#my_favorite_latin_words").jQCloud(word_list);
+      });
+    </script>
+  </head>
+  <body>
+  <div id="jquery-script-menu">
+<div class="jquery-script-center">
+<ul>
+<li><a href="http://www.jqueryscript.net/text/Dynamic-Word-Tag-Cloud-Plugin-For-jQuery-jQCloud.html">Download This Plugin</a></li>
+<li><a href="http://www.jqueryscript.net/">Back To jQueryScript.Net</a></li>
+</ul>
+<div class="jquery-script-ads"><script type="text/javascript"><!--
+google_ad_client = "ca-pub-2783044520727903";
+/* jQuery_demo */
+google_ad_slot = "2780937993";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script>
+<script type="text/javascript"
+src="http://pagead2.googlesyndication.com/pagead/show_ads.js">
+</script></div>
+<div class="jquery-script-clear"></div>
+</div>
+</div>
+    <h1 style="margin:150px auto 30px auto;">jQCloud Basic Example</h1>
+    <div id="my_favorite_latin_words" style="width: 100%; height: 550px; border: 1px solid #ccc; background-color:#fafafa; font-family:'Roboto';"></div>
+  </body>
+  <script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-36251023-1']);
+  _gaq.push(['_setDomainName', 'jqueryscript.net']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</html>

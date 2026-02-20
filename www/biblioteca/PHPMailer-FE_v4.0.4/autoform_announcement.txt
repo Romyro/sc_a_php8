@@ -1,0 +1,22 @@
+Recently I have been working with the developer of PHP Autoform.
+
+Autoform is quite unique ... it is both a form generator, and validates user input on the server-side.
+
+It works quite well with PHPMailer-FE and has unlimited potential to secure your forms and eliminate, or greatly minize, spam and junk mail from your website forms.
+
+We are likely to include a version of PHP Autoform with PHPMailer-FE in the near future. The license model for Autoform is MIT.
+
+To show the capabilities of Autoform, I have put up several sample forms of my own, plus the example forms from the Autoform package. Please have a look at:
+
+http://www.codeworxtech.com/autoform/
+
+... please note this are very basic sample pages to show Autoform in action. 
+
+I also have several modifications and a client-side validator running with the samples. If you have need of customization to Autoform, I would encourage you to contact the developer through the website http://www.greaterscope.net/projects/Autoform.
+
+As a server-side validator, this product should have your interest. It's the ideal way of dealing with hackers and spammers accessing your forms for their dirty payloads and filling your inbox with garbage. The beauty of this solution is that regardless of the user's Javascript settings in their browser, validation takes place at the server BEFORE the form gets processed.
+
+Have a look at the samples and visit the developer's website.
+
+Enjoy!
+Andy

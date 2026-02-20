@@ -1,0 +1,92 @@
+.caja_minibus {
+	/*width:98%;*/
+	margin: 10px auto;
+	padding: 0;
+	background-image: linear-gradient(to bottom, #809ace, #8fa6d4, #9eb2da, #adbfdf, #bdcbe5);
+	background-image: linear-gradient(to bottom, #77b0c1, #95c1ce, #b2d2db, #cfe3e8, #ecf4f6);
+	border-radius: 5px;
+	padding: 40px 20px;
+	transition:0.5s;
+	display:none; 
+
+}
+
+.cantidad { 
+	margin:10px 0; 
+	padding: 20px 20px;
+}
+
+table#miniBus thead, table#miniBus tbody {
+  /*display:table;
+  width: 100%;*/
+}
+
+table#miniBus * {
+	font-size: 14px;
+}
+
+table#miniBus {
+	border-collapse: collapse;
+  	width: 100%;
+	margin: 0 auto;
+	
+}
+
+
+table#miniBus thead tr th,
+table#miniBus thead tr td,
+table#miniBus tbody tr td{
+	padding: 16px 0; 
+	text-align: center;
+  	border-top: 1px solid #ddd;
+	border-bottom: 1px solid #ddd;	
+}
+
+
+table#miniBus tbody tr {
+	transition:0.5s;
+}
+
+table#miniBus tbody tr:hover {
+	background-color: #DCE3F1; 
+	cursor: pointer;
+}
+
+/*table#miniBus tbody tr td {
+	padding: 16px 0; 
+	text-align: center;
+  	border-bottom: 1px solid #ddd;
+}*/
+
+table#miniBus tr .t_fecha, 
+table#miniBus tr .t_num { 
+	width:10%;
+	text-align: center;
+}
+
+table#miniBus tr .t_expte {
+	width: 10%;
+	text-align: center;
+}
+
+table#miniBus tr .t_car { 
+	width: 70%;
+	text-align:left;
+	padding: 16px 5px 16px 16px;
+}
+
+/*
+table#miniBus tr .t_num { 
+	width:5%;
+	text-align: center;
+}
+
+table#miniBus tbody tr td span.sisubi { 
+	color: #45B357; 
+}
+
+table#miniBus tbody tr td span.nosubi { 
+	color: #B34569; 
+}
+
+*/

@@ -1,0 +1,172 @@
+/* CSS Document */
+
+/* BASE */
+*{font-family:Arial, Helvetica, sans-serif; margin:0; padding:0; list-style-type:none; background-color:transparent; }
+
+html, body{background-color:#DDE0E1; background-color:#032831; }
+
+#contenedor{width:770px; margin:2px auto; border:0.5px solid #244D6D; background-color:#F9F9F9; }
+
+#top{/*background-image:url(/curso/images/bg_verde80x20.png); background-position:0 0; background-repeat:repeat-x;*/ /*margin:0.5% 1% 0 0.5%; background-color:#61AEBA; */
+background-image:url(/curso/images/header.png); background-repeat:no-repeat; height:80px;
+}
+
+
+#titulo{
+float: left;
+width: 300px;
+width:42%;
+text-align: center;
+padding:25px 0 0 0;
+}
+
+#cuerpo{clear:left;}
+
+#pie{text-align:right; padding:10px; height:1%; }
+
+#pie p, #pie p a{font-size:11px; }
+
+/*a, a:link, a:visited, a:focus, a:hover{color:#0000FF; text-decoration:none; font-weight:bold;}
+a:hover{color:#0099CC; }*/
+
+.hr{background-color:transparent; background-image:url(/curso/images/hr_bg.gif); background-position:0 0; background-repeat: repeat-x; clear: both; height: 5px; margin-bottom: 1em; }
+
+/* SOMBRA */
+/* http://www.dynamicdrive.com/style/csslibrary/item/css3_box_shadows_box_shadow_property/ */
+/* http://www.dynamicdrive.com/style/csslibrary/item/css-image-drop-shadows/ */
+.sombra{box-shadow: 5px 5px silver; -webkit-box-shadow: 5px 5px silver; -moz-box-shadow: 5px 5px silver;
+filter: progid:DXImageTransform.Microsoft.dropShadow(color=silver, offX=5, offY=5, positive=true); }
+
+/* menu */
+#menu {
+float: right;
+width:58%;
+/*width: 450px;
+height: 90px;*/
+/*padding: 5px 5px 5px 5px;*/
+/*background: url(../images/templatemo_menu.jpg) no-repeat;*/
+}
+
+#menu ul {
+/*float: right;*/
+list-style: none;
+display: inline-block;
+}
+
+#menu ul li {
+float: left;
+height: 50px;
+padding: 0 10px;
+margin: 0;
+display: inline-block;
+background-image:url(/curso/images/menu_divider.png);
+background-repeat:no-repeat; 
+background-position:bottom right;
+}
+
+#menu ul .last { background: none; }
+
+#menu ul li a {
+	float: left;
+	display: block;
+	height: 40px;
+	font-size: 12px;
+	/*padding: 40px 10px 0;*/
+	padding:10px 5px 1px 5px;
+	color: #fff;	
+	text-decoration:none;
+	font-weight:bold;
+	text-align: center;
+	outline: none;
+	
+}
+
+#menu ul li a:hover, #menu ul .current {
+background-image:url(/curso/images/menu_hover.png);
+background-repeat:no-repeat;
+background-position:center bottom;
+}
+
+/* end of menu */
+
+
+
+/* MENU HORIZONTAL */
+/* http://www.luiscanada.com/manualCSS/css-menu-horizontal-listas.php */
+/* http://developeando.net/menu-horizontal-listas */
+/* http://www.pritigala.com/wp-content/uploads/downloads/cssmenus/css/008/# */
+/*ul#menu{clear:both; list-style:none; overflow:hidden; background-color:#61BA9A; background-color:#61AEBA; margin:40px 1% 0 0.5%; }
+
+ul#menu li{float:left; padding:2px 0; margin:0; list-style-type:none; }
+
+ul#menu li a, ul#menu li a:link, ul#menu li a:focus, ul#menu li a:visited{
+display:block; background-color: #517a7d; background-color:#3BD3CD; background-color:#61BA9A; background-color:#61AEBA;
+color:#F5FAF8;
+margin:0px 1px; 
+padding:5px; 
+font-family: 'Bookman Old Style', serif;
+font-size:81.3%;
+text-align:center;
+font-weight:bold;
+width:100px;
+border-right:1px solid #3BD3CD;
+}
+ 
+ul#menu li a:hover{
+text-decoration:underline;
+background-color:#197981; 
+/*box-shadow:1px 1px 0px #000; 
+
+}*/
+
+/* ALINEACION */
+p{text-align:justify; }
+.titulo{text-align:left; }
+.img{text-align:center; }
+
+
+/* BORDER
+ul#menu{border-top:1px solid #3BD3CD; } */
+
+
+/* COLOR */
+/*#top h1{color:#152D31; }*/
+.res{color:#990000; }
+.val{color:#000066; }
+
+/* DISPLAY */
+/*#top h1{display:block; }*/
+
+/* FLOAT */
+
+/* FONT-SIZE */
+h1{font-size:190%; }
+h2{font-size:170%; }
+h3{font-size:160%; }
+h4{font-size:140%; }
+h5{font-size:120%; }
+h6{font-size:100%; }
+.ayuda{font-size:87.5%; font-size:93.8%; font-style:italic; } /*14px*/ /*15px*/
+h4.titulo a{font-size:68.8%; }
+.res{font-size:112.5%; font-size:118.8%; } /*18px*/ /*19px*/
+.val{font-size:87.5%; } /*14px*/
+
+/* FONT-WEIGHT */
+.titulo, .res, .val{font-weight:bold; }
+
+/* LIST-STYLE-TYPE */
+li{list-style-type:circle; }
+
+/* MARGENES */
+p, ul{margin:5px 10px; }
+li{margin:5px 10px 5px 30px; }
+.tit{margin:20px 10px 5px 10px; }
+
+/* OVERFLOW */
+
+/* PADDING */
+p, .titulo, li{padding:5px 5px 1px 5px; }
+.img{padding:10px 0; }
+
+/* WIDTH */
+

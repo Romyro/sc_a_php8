@@ -1,0 +1,94 @@
+/* -----------------------------------
+general
+----------------------------------- */
+@media screen, projection{
+
+*{font-family:Arial, Helvetica, sans-serif; font-size:101%; /* 16px*/ }
+
+body{
+margin:0;
+padding:0;
+color:#000;
+background-color:#182E7A;
+}
+
+#container{
+margin:0.5%;
+padding:0.5%;
+background-color:#FFF;
+border:1px solid #333;
+}
+
+#top{
+margin-bottom:10px;
+padding-bottom:5px;
+padding-left:0.5em;
+background-color:#FFFFFF;
+color:#0066FF;
+}
+
+#top h1{
+font-family:serif, sans-serif;
+color: #003366;
+font-size: 30px;
+font-weight: bold;
+letter-spacing: -2px;
+line-height:65%;
+margin-top:0.5em;
+margin-right:1em;
+margin-bottom:10px;
+margin-left:0;
+}
+
+#top span {color: #006699; font-size:12px; font-family: sans-serif;}
+
+#topnav{text-align:right; color: #006699; font-size:95%; }
+
+#topnav a{color: #006699; font-weight: normal; text-decoration: none; font-size:75%;}
+
+#izq{
+float:left;
+width:24%;
+margin:0;
+padding:0% 0%;
+background-color:#FAFAFA;
+}
+
+#content{
+margin:0 0 0 24%;
+padding:1% 1%;
+height:100%;
+}
+
+#footer{
+clear: both;
+background-color:#FFFFFF;
+padding:5px;
+text-align:right;
+border-top:1px solid #006699;
+color: #003366;
+font-size:11px;
+padding:5px;
+text-align: right;
+}
+
+#footer a, #footer a:link, #footer a:visited{color:#003366; }
+
+#footer a:hover{color:#0099E6; }
+
+label.version{font-size:80%; display:block; text-align:left; margin:0; padding:0; }
+
+h1, h2, h3, h4, h5, h6{margin: 0 0 1em; line-height: 1.1; padding:0; color:#183E7A; }
+h2{font-size: 218.75%; }
+h3{font-size: 137.5%; }
+h4{font-size: 118.75%; }
+h5{font-size: 112.5%; }
+h6{font-size:100%; }
+p{margin: 0 0 1em; }
+
+
+#aviso{text-align:right; font-size:75%; color:#FF0000; padding-right:10px; font-weight:bold; }
+
+#aviso a, #aviso a:link, #aviso a:visited, #aviso a:hover{color:#0000FF; text-decoration:underline; }
+#aviso a:hover{color:#0099FF; }
+}

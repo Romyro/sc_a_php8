@@ -1,0 +1,50 @@
+/* http://css.flepstudio.org/css-box-model/1_colonna_fluida_centrale.html */
+/**/
+*{font-family:Arial, Helvetica, sans-serif; margin:0; padding:0; list-style-type:none; }
+
+
+h1{font-size:190%; }
+h2{font-size:170%; }
+h3{font-size:160%; }
+h4{font-size:140%; }
+h5{font-size:120%; }
+h6{font-size:100%; }
+
+html, body{ margin:0; padding:0;  background-color:#FFFFFF; }
+
+#contenedor{
+width:98%; width:770px; margin:1px auto; background-color:#DBDBDB; border:1px solid #244D6D; background-color:#F5F5F5; 
+}
+
+#top{margin:0; padding:0; background:#556F7D; background-color:#033263;  background-image:url(/corte2/interno/images/azul20x90.png); background-position:0 0; background-repeat:repeat-x; height:120px;}
+
+#cuerpo{clear:left;}
+
+#pie{background:#CCCCCC; text-align:right; padding:10px; height:1%; background-color:#F5F5F5; }
+
+#pie p, #pie p a{font-size:11px; }
+
+.escudo{float:left; margin:auto 15px auto 20px; height:116px; width:92px; }
+
+/*
+Pixels 	EMs 	Percent 	Points
+6px 	0.375em 	37.5% 	5pt
+7px 	0.438em 	43.8% 	5pt
+8px 	0.5em 	50% 	6pt
+9px 	0.563em 	56.3% 	7pt
+10px 	0.625em 	62.5% 	8pt
+11px 	0.688em 	68.8% 	8pt
+12px 	0.75em 	75% 	9pt
+13px 	0.813em 	81.3% 	10pt
+14px 	0.875em 	87.5% 	11pt
+15px 	0.938em 	93.8% 	11pt
+16px 	1em 	100% 	12pt
+17px 	1.063em 	106.3% 	13pt
+18px 	1.125em 	112.5% 	14pt
+19px 	1.188em 	118.8% 	14pt
+20px 	1.25em 	125% 	15pt
+21px 	1.313em 	131.3% 	16pt
+22px 	1.375em 	137.5% 	17pt
+23px 	1.438em 	143.8% 	17pt
+24px 	1.5em 	150% 	18pt
+*/

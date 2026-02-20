@@ -1,0 +1,165 @@
+.c01, .c02, .c03, .c04, .c05, .c06, .c07, .c08, .c09, .c10, 
+.c11, .c12, .c13, .c14, .c15, .c16, .c17, .c18, .c19, .c20, 
+.c21, .c22, .c23, .c24, .c25, .c26, .c27, .c28, .c29, .c30, 
+.c31, .c32, .c33, .c34, .c35, .c36, .c37, .c38, .c39, .c40, 
+.c41, .c42, .c43, .c44, .c45, .c46, .c47, .c48, .c49, .c50, 
+.c51, .c52, .c53, .c54, .c55, .c56, .c57, .c58, .c59, .c60, 
+.c61, .c62, .c63, .c64, .c65, .c66, .c67, .c68, .c69, .c70, 
+.c71, .c72, .c73, .c74, .c75, .c76, .c77, .c78, .c79, .c80, 
+.c81, .c82, .c83, .c84, .c85, .c86, .c87, .c88, .c89, .c90, 
+.c91, .c92, .c93, .c94, .c95, .c96, .c97, .c98, .c99, .c100 {float:left; margin-top:3px;}
+
+.w01, .w02, .w03, .w04, .w05, .w06, .w07, .w08, .w09, .w10, 
+.w11, .w12, .w13, .w14, .w15, .w16, .w17, .w18, .w19, .w20, 
+.w21, .w22, .w23, .w24, .w25, .w26, .w27, .w28, .w29, .w30, 
+.w31, .w32, .w33, .w34, .w35, .w36, .w37, .w38, .w39, .w40, 
+.w41, .w42, .w43, .w44, .w45, .w46, .w47, .w48, .w49, .w50, 
+.w51, .w52, .w53, .w54, .w55, .w56, .w57, .w58, .w59, .w60, 
+.w61, .w62, .w63, .w64, .w65, .w66, .w67, .w68, .w69, .w70, 
+.w71, .w72, .w73, .w74, .w75, .w76, .w77, .w78, .w79, .w80, 
+.w81, .w82, .w83, .w84, .w85, .w86, .w87, .w88, .w89, .w90, 
+.w91, .w92, .w93, .w94, .w95, .w96, .w97, .w98, .w99, .w100 {display:table-cell; }
+
+
+.wrow{
+  display: table; /* Make the container element behave like a table */
+  width: 100%; /* Set full-width to expand the whole page */
+}
+
+.c01, .w01 {width:1%; }
+.c02, .w02 {width:2%; }
+.c03, .w03 {width:3%; }
+.c04, .w04 {width:4%; }
+.c05, .w05 {width:5%; }
+.c06, .w06 {width:6%; }
+.c07, .w07 {width:7%; }
+.c08, .w08 {width:8%; }
+.c09, .w09 {width:9%; }
+.c10, .w10 {width:10%; }
+.c11, .w11 {width:11%; }
+.c12, .w12 {width:12%; }
+.c13, .w13 {width:13%; }
+.c14, .w14 {width:14%; }
+.c15, .w15 {width:15%; }
+.c16, .w16 {width:16%; }
+.c17, .w17 {width:17%; }
+.c18, .w18 {width:18%; }
+.c19, .w19 {width:19%; }
+.c20, .w20 {width:20%; }
+.c21, .w21 {width:21%; }
+.c22, .w22 {width:22%; }
+.c23, .w23 {width:23%; }
+.c24, .w24 {width:24%; }
+.c25, .w25 {width:25%; }
+.c26, .w26 {width:26%; }
+.c27, .w27 {width:27%; }
+.c28, .w28 {width:28%; }
+.c29, .w29 {width:29%; }
+.c30, .w30 {width:30%; }
+.c31, .w31 {width:31%; }
+.c32, .w32 {width:32%; }
+.c33, .w33 {width:33%; }
+.c34, .w34 {width:34%; }
+.c35, .w35 {width:35%; }
+.c36, .w36 {width:36%; }
+.c37, .w37 {width:37%; }
+.c38, .w38 {width:38%; }
+.c39, .w39 {width:39%; }
+.c40, .w40 {width:40%; }
+.c41, .w41 {width:41%; }
+.c42, .w42 {width:42%; }
+.c43, .w43 {width:43%; }
+.c44, .w44 {width:44%; }
+.c45, .w45 {width:45%; }
+.c46, .w46 {width:46%; }
+.c47, .w47 {width:47%; }
+.c48, .w48 {width:48%; }
+.c49, .w49 {width:49%; }
+.c50, .w50 {width:50%; }
+.c51, .w51 {width:51%; }
+.c52, .w52 {width:52%; }
+.c53, .w53 {width:53%; }
+.c54, .w54 {width:54%; }
+.c55, .w55 {width:55%; }
+.c56, .w56 {width:56%; }
+.c57, .w57 {width:57%; }
+.c58, .w58 {width:58%; }
+.c59, .w59 {width:59%; }
+.c60, .w60 {width:60%; }
+.c61, .w61 {width:61%; }
+.c62, .w62 {width:62%; }
+.c63, .w63 {width:63%; }
+.c64, .w64 {width:64%; }
+.c65, .w65 {width:65%; }
+.c66, .w66 {width:66%; }
+.c67, .w67 {width:67%; }
+.c68, .w68 {width:68%; }
+.c69, .w69 {width:69%; }
+.c70, .w70 {width:70%; }
+.c71, .w71 {width:71%; }
+.c72, .w72 {width:72%; }
+.c73, .w73 {width:73%; }
+.c74, .w74 {width:74%; }
+.c75, .w75 {width:75%; }
+.c76, .w76 {width:76%; }
+.c77, .w77 {width:77%; }
+.c78, .w78 {width:78%; }
+.c79, .w79 {width:79%; }
+.c80, .w80 {width:80%; }
+.c81, .w81 {width:81%; }
+.c82, .w82 {width:82%; }
+.c83, .w83 {width:83%; }
+.c84, .w84 {width:84%; }
+.c85, .w85 {width:85%; }
+.c86, .w86 {width:86%; }
+.c87, .w87 {width:87%; }
+.c88, .w88 {width:88%; }
+.c89, .w89 {width:89%; }
+.c90, .w90 {width:90%; }
+.c91, .w91 {width:91%; }
+.c92, .w92 {width:92%; }
+.c93, .w93 {width:93%; }
+.c94, .w94 {width:94%; }
+.c95, .w95 {width:95%; }
+.c96, .w96 {width:96%; }
+.c97, .w97 {width:97%; }
+.c98, .w98 {width:98%; }
+.c99, .w99 {width:99%; }
+.c100, .w100 {width:100%; }
+
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+.c01, .c02, .c03, .c04, .c05, .c06, .c07, .c08, .c09, .c10, 
+.c11, .c12, .c13, .c14, .c15, .c16, .c17, .c18, .c19, .c20, 
+.c21, .c22, .c23, .c24, .c25, .c26, .c27, .c28, .c29, .c30, 
+.c31, .c32, .c33, .c34, .c35, .c36, .c37, .c38, .c39, .c40, 
+.c41, .c42, .c43, .c44, .c45, .c46, .c47, .c48, .c49, .c50, 
+.c51, .c52, .c53, .c54, .c55, .c56, .c57, .c58, .c59, .c60, 
+.c61, .c62, .c63, .c64, .c65, .c66, .c67, .c68, .c69, .c70, 
+.c71, .c72, .c73, .c74, .c75, .c76, .c77, .c78, .c79, .c80, 
+.c81, .c82, .c83, .c84, .c85, .c86, .c87, .c88, .c89, .c90, 
+.c91, .c92, .c93, .c94, .c95, .c96, .c97, .c98, .c99, .c100{
+    width: 100%;
+    margin-top: 0;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+/*.row::after {content: ""; display: table; clear: both; }*/
+	
+.w01, .w02, .w03, .w04, .w05, .w06, .w07, .w08, .w09, .w10, 
+.w11, .w12, .w13, .w14, .w15, .w16, .w17, .w18, .w19, .w20, 
+.w21, .w22, .w23, .w24, .w25, .w26, .w27, .w28, .w29, .w30, 
+.w31, .w32, .w33, .w34, .w35, .w36, .w37, .w38, .w39, .w40, 
+.w41, .w42, .w43, .w44, .w45, .w46, .w47, .w48, .w49, .w50, 
+.w51, .w52, .w53, .w54, .w55, .w56, .w57, .w58, .w59, .w60, 
+.w61, .w62, .w63, .w64, .w65, .w66, .w67, .w68, .w69, .w70, 
+.w71, .w72, .w73, .w74, .w75, .w76, .w77, .w78, .w79, .w80, 
+.w81, .w82, .w83, .w84, .w85, .w86, .w87, .w88, .w89, .w90, 
+.w91, .w92, .w93, .w94, .w95, .w96, .w97, .w98, .w99, .w100{ 
+    display: block;
+    width: 100%;
+  }
+}

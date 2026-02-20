@@ -1,0 +1,43 @@
+@charset "iso-8859-1";
+
+.subcolumns{width:100%; overflow:hidden; text-align:left; }
+    
+.subcolumns_oldgecko{width:100%; float:left; }
+
+.c05l,
+.c10l, .c15l, 
+.c20l, 
+.c42l, 
+.c75l,
+.c80l, .c85l,
+.c100l {float:left; }
+
+.c05r,
+.c10r, .c15r, 
+.c20r,
+.c42r,
+.c75r,
+.c80r, .c85r,
+.c100r {float:right; margin-left:-5px; }
+
+
+.c05l, .c05r {width:5%;}
+.c10l, .c10r {width:10%;}
+.c15l, .c15r {width:15%;}
+.c20l, .c20r {width:20%;}
+.c42l, .c42r {width:42%;}
+.c75l, .c75r {width:75%;}
+.c80l, .c80r {width:80%;}
+.c85l, .c85r {width:85%;}
+.c100l, .c100r {width:100%}
+
+.subc  {padding:1px 0; border-right:2px solid #efefef; text-align:center; margin-bottom:2px; }
+.subcl {padding:0; padding-left:5px; }
+.subcr {padding:0; padding-left:5px; text-align:right; }
+  
+   
+.subcr label {font-size:95%; margin:4px 0; display:block; }
+.subcl label {font-size:95%; margin:4px 0; padding:0; }
+
+
+.botones {width:100%; overflow:hidden; text-align:center; padding:10px 0; }

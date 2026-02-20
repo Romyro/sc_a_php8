@@ -1,0 +1,225 @@
+/* The Close Button */
+.close {
+  color: white;  
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* The Modal (background) */
+.modal {
+	display: none; /* Hidden by default */
+	position: fixed;  /* Stay in place */	
+	z-index: 1; /* Sit on top */
+	padding: 2vh 0;  /* Location of the box */
+	left: 0;
+	top: 0;
+	width: 100%; /* Full width */
+	height: 100%; /* Full height */
+	overflow: auto; /* Enable scroll if needed */
+	background-color: rgb(0,0,0); /* Fallback color */
+	background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {  
+	position: relative;
+	background-color: #fefefe;
+	margin: auto;
+	padding: 0;
+	border: 1px solid #888;
+	width: 92%;
+	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+	-webkit-animation-name: animatetop;
+	-webkit-animation-duration: 0.4s;
+	animation-name: animatetop;
+	animation-duration: 0.4s;
+}
+
+
+/* Add Animation */
+@-webkit-keyframes animatetop {
+	from {top:-300px; opacity:0} 
+	to {top:0; opacity:1}
+}
+
+@keyframes animatetop {
+	from {top:-300px; opacity:0}
+	to {top:0; opacity:1}
+}
+
+
+.modal-header {
+  padding: 2px 16px;
+  background-color: #2889d7;
+  color: white;
+}
+
+.modal-body {
+	padding: 2px 16px;
+	height:80vh;
+	overflow:auto;
+}
+
+.modal-footer {
+  padding: 2px 16px;
+  background-color: #2889d7;
+  color: white;
+}
+
+/* SELECCIONADOS */
+
+/* Barra Superior */
+#esSeleccion.modal .modal-content .modal-header .icon-bar {
+  width: 100%;
+  overflow: auto;
+}
+
+#esSeleccion.modal .modal-content .modal-header .icon-bar a {
+  float: left;
+  width: 25%;
+  text-align: center;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+#esSeleccion.modal .modal-content .modal-header .icon-bar a i{
+	/*font-size: 24px;*/
+}
+
+#esSeleccion.modal .modal-content .modal-header .icon-bar a:hover i {
+ 	color: #2cb9ee;
+	/*font-size: 26px;*/
+}
+
+/* Elegidos */
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs{
+	position:relative;
+	padding:30px 15px;
+	border-bottom:1px solid #000;
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs a.noelige {
+	position:absolute;
+	right:30px;
+	top:15px;	
+	color: #2889d7;
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs a.noelige:hover { 
+	color:#F00;	
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs .causaS {
+	padding:20px 0;
+	text-align:justify;	
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs .fichaS {
+	position: relative;
+	padding:40px 30px 20px 30px; 
+	border-top:1px dotted #000;
+	text-align:justify;
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs .fichaS a.noelige {
+	position: absolute;
+	right: 50px;
+	top: 20px;
+	color:#999;
+}
+
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs .causaS a, 
+#esSeleccion.modal .modal-content #sonElegidos .fichaS a {
+	color: #306296;
+	text-decoration:none;
+}
+
+
+#esSeleccion.modal .modal-content #sonElegidos .selfs .causaS a:hover {
+}
+
+#esSeleccion.modal .modal-content #sonElegidos .fichaS a:hover {
+	
+	text-decoration:underline;
+}
+
+@media print{
+	
+	* {
+		color:#000 !important;
+		background-color:#FFF !important;
+		float:none;
+		padding: 0 !important; 
+		margin: 0 !important; 
+		overflow: visible !important;
+	}
+	
+	.modal { 
+		display:block !important;
+		position: absolute !important;	
+		padding: 0 !important; 
+		margin: 0 !important; 
+		overflow: visible !important;
+	}
+	
+	.modal-content {  
+		box-shadow: none !important;
+		position: absolute !important;
+		background-color: #ffffff !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		border: 0 !important;
+		width: 100% !important;
+	}
+	
+	.modal-body {
+		padding: 0 !important;
+		height:100% !important;
+		overflow: visible !important;
+	}
+	
+	
+	#esSeleccion.modal{
+		width:100%;
+		position:absolute !important;
+		margin:0 auto;
+		padding: 0 !important; 
+		display:block !important;	
+	}
+	
+	#esSeleccion * {
+		display:block !important;
+	}
+	
+	
+	
+	#esSeleccion .modal-content .modal-header,
+	#esSeleccion .modal-content #sonElegidos .selfs a,
+	#esSeleccion .modal-content #sonElegidos .selfs .fichaS a {
+		display: none !important;
+	}
+	
+	#esSeleccion .modal-content #sonElegidos .selfs {
+		padding: 0 0 10px 0 !important;
+		margin: 0 0 10px 0 !important;
+		border-bottom: 1px solid #999;
+	}
+	
+	#esSeleccion .modal-content #sonElegidos .selfs .fichaS {
+		padding: 5px 0 !important;
+		margin: 5px 0 !important;
+	}
+	
+	
+}
+

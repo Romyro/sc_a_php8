@@ -1,0 +1,16 @@
+
+.rptaR{margin:2%; padding:0; border:1px solid #003366; width:auto; }
+.rptaR div.subcolumns{ padding-bottom:0px; padding-top:0px; }
+.bi{border-left:1px solid #003366; } /*border izquierdo*/
+.rptaR div.subcolumns div{margin-top:0; margin-bottom:0; padding-top:0px; padding-bottom:0px; }
+.rptaR div.subcolumns div div{padding:2px 2px 5px 5px; }
+.rptaR div.subcolumns div div label{font-size:68.8%; }
+.rptaR div.subcolumns div div label.resp{color:#003366; font-weight:bold; font-size:75%; }
+
+.repite{border-bottom:1px dotted #003366; }
+.norepite{border-bottom:1px solid #003366; }
+.arriba{border-top:1px solid #003366; }
+.repiteti{border-bottom:1px solid #003366; background-color:#D4D4D4;  }
+
+.rptaR div.repite div div label.resp{font-weight:normal; font-size:68.8%; }
+.rptaR div.subcolumns div div label.obs{font-size:87.5%; color:#003366; }

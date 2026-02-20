@@ -1,0 +1,142 @@
+@charset "iso-8859-1";
+@media all{
+
+/*body{
+	font-family: Trebuchet MS, Lucida Sans Unicode, Arial, sans-serif;
+	font-size:0.8em;
+}
+
+p{
+	margin-bottom:0px;
+	font-weight:bold;
+}
+	*/
+.tableWidget_headerCell,.tableWigdet_headerCellOver,.tableWigdet_headerCellDown{	/* General rules for both standard column header and mouse on header of sortable columns */
+	cursor:pointer;	
+	border-bottom:3px solid #C5C2B2;
+	border-right:1px solid #ACA899;
+	border-left:1px solid #FFF;	
+	background-color: #ECE9D8;
+}
+	
+.tableWidget_headerCell{	/* Standard column header */
+	/*border-top:2px solid #ECE9D8;*/
+}
+	
+.tableWigdet_headerCellOver{	/* Rollover on sortable column header */
+	/*border-top:2px solid #FFC83C;		*/
+}
+
+.tableWidget tbody .tableWidget_dataRollOver{	/* Rollover style on mouse over (Data) */
+	background-color:#FFF;	/* No mouseover color in this example - specify another color if you want this */
+}
+	
+.tableWigdet_headerCellDown{
+	/*border-top:2px solid #FFC83C;	*/
+	background-color:#DBD8C5;
+	/*border-left:1px solid #ACA899;
+	border-right:1px solid #FFF;			*/
+}
+
+.tableWidget td{
+	margin:0px;
+	padding:3px 5px;
+	border-bottom:1px solid #EAE9E1;	/* Border bottom of table data cells */
+}
+
+.tableWidget tbody{background-color:#FFF; }
+
+.scrollingContent tr {
+
+	margin:0px;
+	padding:1px 1px;
+	border-bottom:1px solid #EAE9E1;	/* Border bottom of table data cells */
+}
+
+.tableWidget{
+	font-family:arial;
+	font-size:10px;	
+	width:400px;
+	border-width:0px;
+}
+		
+/* End layout CSS */
+	
+	
+div.widget_tableDiv {
+	border:2px solid #ACA899;	/* Border around entire widget */
+	height: 200px;
+	overflow:auto;
+	overflow-y:auto;
+	overflow:-moz-scrollbars-vertical;
+	width:400px;
+}
+	
+html>body div.widget_tableDiv {
+	overflow: hidden;
+	width:400px;
+}
+
+.tableWidget thead{position:relative; }
+
+.tableWidget thead tr{
+	position:relative;
+	top:0px;
+	bottom:0px;
+}
+
+.tableWidget .scrollingContent{
+	overflow-y:auto;
+	overflow:-moz-scrollbars-vertical;
+	width:100%;
+}
+
+
+table{
+margin-right:0%;
+padding:0%;
+text-align:left;
+width:100%;
+}
+
+#tablauno{margin:1% 0 0 0;
+padding:0;
+}
+
+#tablados{
+margin:0 0 1% 0;
+padding:0;
+height:300px;
+overflow:auto;
+width:97.5%
+}
+
+table.encabeza{
+padding:1px 0;
+background-color:#ECE9D8;
+font-weight:normal;
+font-size:85%;
+width:100%;
+}
+
+table.encabeza > tbody > tr > td,
+table.cuerpo > tbody > tr > td{
+padding:1px 0;
+text-align:left;
+font-size:85%;
+/*border-left:1px solid #CCCCCC;*/
+}
+
+td{font-size:85%;}
+
+.td a,
+.td a:link, 
+.td a:visited,
+.td a:active, 
+.td a:hover,
+.td a:focus{
+color:#0000FF;
+font-weight:bold;
+text-decoration:underline;
+font-size:85%;
+}

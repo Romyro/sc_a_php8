@@ -1,0 +1,135 @@
+@media all{
+	#esBoleta{
+		background: rgb(204,204,204); 		
+	}
+	
+	
+	
+	#boleta{
+		background-color:#FFF; 
+		width: 21cm;
+		height: 29.7cm;
+		display: block;
+  		margin: 0 auto;
+  		margin-bottom: 0.5cm;
+  		box-shadow: 0 0 0.5cm rgba(0,0,0,0.5);
+	}
+	
+	.boleta-top, .boleta-main, .boleta-pie{
+		padding:20px 30px; 		
+		font-size:14px !important;
+	}
+	
+	.boleta-main .encabeza{
+		padding:5px 0; 
+		border-bottom:1px solid #666; 
+		margin-bottom:5px; 
+	}
+
+	#boletaLib, #boletaRev, #boletaLab{
+		font-size:14px;  
+		page-break-before: always;
+	}
+}
+
+
+@media print{ 
+	#boleta{
+		width: 21cm;
+		height: 29.7cm;
+		display: block;
+  		margin: 0 auto;
+  		margin-bottom: 0.5cm;
+  		box-shadow: 0 0 0.5cm rgba(0,0,0,0.5);
+	}
+
+}
+
+
+/*
+
+#boleta h1{font-size:100%; padding:1px 1px 1px 5px; }
+#boleta .encabezado{margin:10px 0 0 0; padding:5px 5px 5px 5px; }
+
+
+#boleta .encabezado div label{font-size:11px; font-weight:bold; color:#000000; }
+
+#boleta div .sublista div{font-size:14px; font-weight:bold; color:#000000; }
+#boleta div .sublista div .masdatos{font-size: 11px; }
+#boleta div .sublista div .masdatos label{color:#000000; font-weight:normal; }
+
+#boleta .sublista .c100l{font-size:11px; font-weight:bold; }
+#boleta .esUsuario #usuarioE {font-size:14px; padding:5px; }
+
+#usuarioL, #usuarioR{padding:10px 10px 10px 10px; font-size:15px;}
+
+#boleta #esFechaL, #boleta #esFechaR{border-top:3px solid #C0C0C0; margin:10px 0 5px 0; 
+padding:5px 10px 5px 10px; text-align:right;}
+#esFirmaL, #esFirmaR{text-align:center; }
+#esFirmaL label, #esFirmaR label{border-top:2px dotted #000000; display:block; margin:30px auto; width:30%; }
+
+.sublista, .sublistaR {
+    border-bottom: 1px solid #C0C0C0;
+    font-weight: bold;
+    overflow: hidden;
+    padding: 0.5% 1%;
+    text-align: left;
+    width: 98%;
+}
+
+.sublistaR{
+border-bottom:0;
+border-top:1px solid #C0C0C0;
+}
+
+#sonElegidosR div div .sublista{border-bottom:0; }
+
+#boleta .ip{text-align:right; padding:0 5px 0 5px; }
+#boleta .ip label{color:#000000; }
+
+#sonElegidosR div div .sublista .c10r{text-align:right; }
+*/
+
+
+@media screen {
+	
+/*#esVentana{background-color:#CCCCCC; padding:20px 0 20px 0; }
+#topV{padding:0 30px 10px 30px; text-align:right; color:#FF0000; font-weight:bold; }
+
+#boleta{margin:0 20px 0 20px; padding:20px 20px 20px 20px; border:2px solid #000000;}
+
+
+
+#boleta .logo{margin:5px 0 0 0; text-align:center; }
+#boleta .logo p.bib{font-size:20px; font-weight:bold; 
+margin:5px 30px 1px 30px; padding: 1px 0 1px 0; }
+#boleta .logo p.subt{font-size:12px; font-weight:normal; margin:1px 50px 5px 50px; padding:1px 5px; }
+#boleta div .sublista div a{color:#FF0000; cursor:pointer; }
+select#usuario{width:94%; margin:1px 0px 5px 20px; padding-top:5px; background-color:#99FF99; }
+select#usuario option{padding:5px;}
+
+*/
+
+}
+
+
+@media print {
+	
+	/*
+#contenedor{display:none; }
+#topV{display:none;}
+#boleta .logo{margin:5px 0 0 0; text-align:center; }
+#boleta .logo p.bib{font-size:30px; font-weight:bold; 
+margin:30px 30px 5px; padding: 1px 0 10px; }
+#boleta .logo p.subt{font-size:12px; font-weight:normal; margin:5px 30px 10px; padding:1px 5px; }
+
+.sublista {
+border-bottom:1.5px solid #C0C0C0;}
+
+
+#boleta #sonElegidos .sublista div a,
+select#usuario{display:none; }
+#boleta div.ip label{font-size:12px; }
+*/
+}
+

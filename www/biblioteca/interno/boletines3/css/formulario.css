@@ -1,0 +1,110 @@
+/* CSS Document */
+*{box-sizing:border-box; }
+
+
+input[type=button]{width:20%;  background-color: #4CAF50;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+ }
+
+
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+input.x[type=button]{background-color:#E1E1E1; color:#FF0000; width:2em; }
+input[type=button].xx{background-color:#E1E1E1; color:#000000; width:4em; text-align:center; font-size:14px; font-weight:500; }
+input[type=button].xx:hover{background-color:#d3d3d3; }
+
+label {
+  padding: 6px 6px 6px 0;
+  display: inline-block;
+}
+
+
+
+input[type=submit] {
+  background-color: #4CAF50;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+.c10, .c15, .c25, .c75{float: left; margin-top:2px; }
+
+.c10{width:10%; }
+.c15{width:15%; }
+.c25{width:25%; }
+.c75{width:75%; }
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive layout - when the screen is less than 600px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 600px) {
+ .c10, .c15, .c25, .c75, input[type=submit] {
+    width: 100%;
+    margin-top: 0;
+  }
+}
+/*
+input, textarea{
+margin:0;
+padding:0.5%;
+font-size:87.5%; 
+width:97%;
+}
+
+input.x{
+margin:0; 
+padding:2px;
+font-size:62.5%;
+color:#FF0000;
+font-weight:bold;
+width:auto;
+}
+
+input.xx{
+margin:0; 
+padding:1px 2px;
+font-size:75%; 
+color:#000000;
+font-weight:bold;
+width:auto;
+}
+
+input#chkSrcrte1{
+margin:5px; width:auto;
+}
+
+.boton{
+width:20%; 
+font-weight:normal; 
+font-size:75%;
+padding:2px 5px;
+}
+

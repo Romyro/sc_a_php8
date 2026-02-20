@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_fallos" value="name:id;datatype:integer,name:fallo;datatype:varchar,name:relacionados;datatype:varchar,name:fecha;datatype:date,name:expediente;datatype:varchar,name:actor;datatype:varchar,name:demandado;datatype:varchar,name:objeto;datatype:varchar,name:magistrados;datatype:varchar,name:disidentes;datatype:varchar,name:referencias;datatype:varchar,name:publicacion;datatype:varchar,name:instancia;datatype:varchar,name:sala;datatype:char,name:circunscripcion;datatype:char,name:tipo;datatype:varchar,name:libro;datatype:varchar,name:fojas;datatype:char,name:alta;datatype:datetime" />
+	<infoitem key="UD_num_fal" value="name:id;datatype:integer,name:ano;datatype:integer,name:numero;datatype:integer" />
+	<infoitem key="UD_instancia" value="name:id;datatype:integer,name:tribunal;datatype:varchar,name:circunscripcion;datatype:char,name:nombre;datatype:varchar" />
+</info>

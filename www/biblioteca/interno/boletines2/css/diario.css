@@ -1,0 +1,57 @@
+/* CSS Document */
+
+#esDiario{
+float:left;
+width:100%; 
+background-color:#FFFFFF; 
+color:#084C8D; 
+text-align:center;
+}
+
+#esFechaD{margin:15px 0; }
+
+#esBotoneraD{margin:1px 0 15px 0; }
+
+#esDiario #esFechaD label{
+font-size: 87.5%; /* 14px */
+font-size: 100%; 
+font-weight:bold;
+
+}
+#esDiario #esFechaD input#fecha2{
+width:150px;
+padding:2px;
+}
+
+#esDiario #esFechaD input.boton{width:15%; }
+
+#esDiario #contenidoD #esBotoneraD input.boton{width:20%;}
+
+#esListadoD{
+margin:5px 20px 15px 20px;
+background-color:#FFFFFF;
+text-align:left;
+border-bottom:1px solid #CCCCCC;
+}
+
+#esListadoD .docfal{
+margin:0px;
+padding:10px 10px 5px 10px;
+text-align:right;
+font-size:75%;
+font-weight:bold;
+}
+
+/*
+#contenidoD #esListadoD h4{
+display:block;
+margin:0px;
+padding:5px 20px;
+background-color: #F9F9F9;
+border: 1px solid #F3F3F3;
+}
+
+#esListadoD ul{
+padding:15px 10px 10px 25px; 
+border: 1px solid #F3F3F3;
+}*/

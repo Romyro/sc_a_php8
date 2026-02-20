@@ -1,0 +1,21 @@
+
+/* Estilo base del enlace */
+a.editorial {
+    display: inline-block; /* Para que el recuadro abarque la imagen */
+    padding: 1px; /* Espacio interno para el recuadro */
+    background-color: #FFFFFF; /* Color gris para el recuadro */
+    border: 1px solid #CCCCCC; /* Borde gris */
+    transition: background-color 0.3s, border-color 0.3s; /* Transición suave */
+}
+
+/* Estilo al pasar el mouse (hover) */
+a.editorial:hover {
+    border-color: #777; /* Borde  gris oscuro */
+}
+
+/* Estilo de la imagen dentro del enlace */
+a.editorial img {
+    display: block; /* Elimina el espacio inferior de la imagen */
+    max-width: 100%; /* Asegura que la imagen sea responsive */
+    height: auto; /* Mantiene la proporción de la imagen */
+}

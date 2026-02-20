@@ -1,0 +1,91 @@
+/* CSS Document */
+*{font-family:Arial, Helvetica, sans-serif; color:#000000; padding:0; margin:0; }
+
+body{width:770px; margin:5px auto 1px auto; padding:0; background-color:#FFFFFF; }
+
+html{background-color:#6C757A; }
+
+#contenedor{margin:0; padding:0; }
+
+#top{background-color:#EEEEEE; height:80px; border-bottom:1px solid #CCCCCC; margin-bottom:2px; }
+
+#top h1{color:#737373; padding:10px 20px 5px 20px; letter-spacing:-1px; text-align:right; line-height:100%; }
+
+#top h1 span{color:#E0691A;}
+
+#menuh{float:left; width:100%; background:#0E3D4D; background-color:#FF9148;  }
+
+#menuh ul{margin:0; padding:0; }
+
+#menuh ul li{list-style-type: none; display: inline; }
+
+#menuh li a{display:block; float:left; height:15px; 
+padding:5px 10px 5px 10px; color:#FFFFFF; text-decoration:none;  font-weight:bold;
+border-right:1px solid #E0691A; font-size:75%; }
+
+#menuh li a.activo{background-color:#E0691A; }
+
+#menuh li a:hover{background-color:#FF9148; color:#012D5A; padding:4px 10px 6px 10px; background-image:url(/biblioteca/interno/prestamos2/images/bgmenu4.jpg) }
+
+#menuh li a.activo:hover{background-color:#E0691A; background-image:none; color:#FFFFFF; padding:5px 10px 5px 10px; }
+
+#cuerpo{clear:left; padding:10px 5px 10px 5px; margin:0; }
+
+#pie{background:#F6F6F6; text-align:right; padding:3px 10px; margin:0; }/* http://www.maxdesign.com.au/articles/css-layouts/one-liquid/ */
+
+#pie p, #pie p a{font-size:11px; font-weight:normal; color:#B3B3B3; }
+
+ul, ul li{list-style-type:none; }
+
+h1{font-size:160%; }
+h2{font-size:165%; }
+h3{font-size:160%; }
+h4{font-size:140%; padding:5px 5px 15px 10px; }
+h5{font-size:120%; }
+h6{font-size:100%; }
+
+a{cursor:pointer; }
+img{border:0px; margin:0; padding:0; vertical-align:middle; }
+
+
+/* http://robertnyman.com/2010/03/16/drop-shadow-with-css-for-all-web-browsers/
+/* http://www.der-schepp.de/blur-breaker-dropshadow/
+*/
+.shadow{
+/*margin:0 10px 10px 5px; */
+margin:0 auto 10px auto; 
+width:95%;
+background-color:#666666;  /* Needed for IEs */
+-moz-box-shadow: 5px 5px 5px #666666;
+-webkit-box-shadow: 5px 5px 5px #666666; 
+box-shadow: 5px 5px 5px #666666; 
+filter: progid:DXImageTransform.Microsoft.Blur(PixelRadius=3,MakeShadow=true,ShadowOpacity=0.45);  -ms-filter:"progid:DXImageTransform.Microsoft.Blur(PixelRadius=3,MakeShadow=true,ShadowOpacity=0.45)";  /* For IE 8 */
+-ms-filter:"progid:DXImageTransform.Microsoft.Shadow(Strength=4, Direction=135, Color='#666666')"; 
+/* For IE 5.5 - 7 */
+filter: progid:DXImageTransform.Microsoft.Shadow(Strength=4, Direction=135, Color='#666666'); zoom:1; 
+} 
+
+.shadow .content { position: relative; /* This protects the inner element from being blurred */ padding: 5px; background-color:#f8f8f8; }
+
+/*
+Pixels 	EMs 	Percent 	Points
+6px 	0.375em 	37.5% 	5pt
+7px 	0.438em 	43.8% 	5pt
+8px 	0.5em 	50% 	6pt
+9px 	0.563em 	56.3% 	7pt
+10px 	0.625em 	62.5% 	8pt
+11px 	0.688em 	68.8% 	8pt
+12px 	0.75em 	75% 	9pt
+13px 	0.813em 	81.3% 	10pt
+14px 	0.875em 	87.5% 	11pt
+15px 	0.938em 	93.8% 	11pt
+16px 	1em 	100% 	12pt
+17px 	1.063em 	106.3% 	13pt
+18px 	1.125em 	112.5% 	14pt
+19px 	1.188em 	118.8% 	14pt
+20px 	1.25em 	125% 	15pt
+21px 	1.313em 	131.3% 	16pt
+22px 	1.375em 	137.5% 	17pt
+23px 	1.438em 	143.8% 	17pt
+24px 	1.5em 	150% 	18pt
+*/

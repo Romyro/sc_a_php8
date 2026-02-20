@@ -1,0 +1,84 @@
+@media all{
+.esBoleta{background-color:#FFFFFF; }
+.esBoleta h1{font-size:100%; padding:1px 1px 1px 5px; }
+.esBoleta .encabezado{margin:10px 0 0 0; padding:5px 5px 5px 5px; /*border-bottom:2px solid #000000; */}
+/*.esBoleta .encabezado.sublista div label*/
+
+.esBoleta .encabezado div label{font-size:11px; font-weight:bold; color:#000000; }
+
+.esBoleta div .sublista div{font-size:14px; font-weight:bold; color:#000000; }
+.esBoleta div .sublista div .masdatos{font-size: 11px; }
+.esBoleta div .sublista div .masdatos label{color:#000000; font-weight:normal; }
+
+.esBoleta .sublista .c100l{font-size:11px; font-weight:bold; }
+.esBoleta .esUsuario #usuarioE {font-size:14px; padding:5px; }
+
+#usuarioL, #usuarioR{padding:10px 10px 10px 10px; font-size:15px;}
+
+.esBoleta #esFechaL, .esBoleta #esFechaR{border-top:3px solid #C0C0C0; margin:10px 0 5px 0; 
+padding:5px 10px 5px 10px; text-align:right;}
+#esFirmaL, #esFirmaR{text-align:center; }
+#esFirmaL label, #esFirmaR label{border-top:2px dotted #000000; display:block; margin:30px auto; width:30%; }
+
+.sublista, .sublistaR {
+    border-bottom: 1px solid #C0C0C0;
+    font-weight: bold;
+    overflow: hidden;
+    padding: 0.5% 1%;
+    text-align: left;
+    width: 98%;
+}
+
+.sublistaR{
+border-bottom:0;
+border-top:1px solid #C0C0C0;
+}
+
+#sonElegidosR div div .sublista{border-bottom:0; }
+
+.esBoleta .ip{text-align:right; padding:0 5px 0 5px; }
+.esBoleta .ip label{color:#000000; }
+
+#sonElegidosR div div .sublista .c10r{text-align:right; }
+
+
+}
+
+@media screen {
+#esVentana{background-color:#CCCCCC; padding:20px 0 20px 0; }
+#topV{padding:0 30px 10px 30px; text-align:right; color:#FF0000; font-weight:bold; }
+.esBoleta{margin:0 20px 0 20px; padding:20px 20px 20px 20px; border:2px solid #000000;}
+.esBoleta .logo{/*display:none; */}
+
+/****************************/
+
+.esBoleta .logo{margin:5px 0 0 0; text-align:center; }
+.esBoleta .logo p.bib{/*border-bottom:3px solid #C0C0C0; */font-size:20px; font-weight:bold; 
+margin:5px 30px 1px 30px; padding: 1px 0 1px 0; }
+.esBoleta .logo p.subt{font-size:12px; font-weight:normal; margin:1px 50px 5px 50px; padding:1px 5px; }
+.esBoleta div .sublista div a{color:#FF0000; cursor:pointer; }
+select#usuario{width:94%; margin:1px 0px 5px 20px; padding-top:5px; background-color:#99FF99; }
+select#usuario option{padding:5px;}
+
+
+/****************************/
+}
+
+
+@media print {
+#contenedor{display:none; }
+#topV{display:none;}
+.esBoleta .logo{margin:5px 0 0 0; text-align:center; }
+.esBoleta .logo p.bib{/*border-bottom:3px solid #C0C0C0; */font-size:30px; font-weight:bold; 
+margin:30px 30px 5px; padding: 1px 0 10px; }
+.esBoleta .logo p.subt{font-size:12px; font-weight:normal; margin:5px 30px 10px; padding:1px 5px; }
+
+.sublista {
+border-bottom:1.5px solid #C0C0C0;}
+
+
+.esBoleta #sonElegidos .sublista div a,
+select#usuario{display:none; }
+.esBoleta div.ip label{font-size:12px; }
+}
+

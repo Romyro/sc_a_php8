@@ -1,0 +1,63 @@
+/* https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_responsive_header */
+/* Estilo base del header */
+.header {
+    display: flex;
+    align-items: center; /* Centra verticalmente los elementos */
+    justify-content: space-between; /* Distribuye el espacio entre los elementos */
+    padding: 10px 20px 10px 0px; /* Espaciado interno (arriba/abajo y izquierda/derecha) */
+    background-color: #f0f0f0; /* Color de fondo (opcional) */
+    border-bottom: 1px solid #ccc; /* Borde inferior (opcional) */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+}
+
+/* Estilo del logo */
+.header .logo {
+    display: flex;
+    align-items: center; /* Centra la imagen verticalmente */
+}
+
+/* Estilo de los enlaces del header-right */
+.header .header-right {
+    display: flex;
+    align-items: center; /* Centra verticalmente los enlaces */
+    gap: 15px; /* Espacio entre los enlaces */
+}
+
+/* Estilo de los enlaces */
+.header .header-right a {
+    text-decoration: none; /* Elimina el subrayado */
+    color: #333; /* Color del texto */
+    padding: 8px 12px; /* Espaciado interno para los enlaces */
+    border-radius: 4px; /* Bordes redondeados */
+    transition: background-color 0.3s; /* Transición suave para el hover */
+	font-size: 18px;
+}
+
+/* Estilo al pasar el mouse por encima de los enlaces */
+.header .header-right a:hover {
+    background-color: #ddd; /* Fondo gris claro */
+}
+
+/* Estilo de los íconos */
+.header .header-right a i {
+    margin-right: 5px; /* Espacio entre el ícono y el texto */
+}
+
+/* Estilos responsive */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column; /* Apila los elementos verticalmente */
+        align-items: flex-start; /* Alinea los elementos a la izquierda */
+    }
+
+    .header .header-right {
+        flex-direction: column; /* Apila los enlaces verticalmente */
+        gap: 10px; /* Reduce el espacio entre los enlaces */
+        width: 100%; /* Ocupa todo el ancho disponible */
+    }
+
+    .header .header-right a {
+        width: 100%; /* Ocupa todo el ancho disponible */
+        text-align: left; /* Alinea el texto a la izquierda */
+    }
+}

@@ -1,0 +1,42 @@
+@charset "UTF-8";
+@media all{
+
+/*#listaBus > a {margin: 0 1%; color:#FFF; }	*/
+#listaBus a, #listaBus a:link, #listaBus a:active, 
+#listaBus a:visited, #listaBus a:hover{
+	font-family:verdana,sans-serif;
+	font-size:90%;		
+	padding:2px 3px;
+	color:#FFF;
+	text-decoration:underline;
+	display:block;
+	/*width:95%;*/
+}
+#listaBus a:hover {background-color:#6D93A6; background-color:#FFFFFF; display:block; color:#0000FF; width:95%; }
+
+
+
+.navega a, .navega a:link, .navega a:active, 
+.navega a:visited, .navega a:hover
+.navega2 a, .navega2 a:link, .navega2 a:active, 
+.navega2 a:visited, .navega2 a:hover{
+	font-family:verdana,sans-serif;
+	font-size:90%;		
+	padding:2px 3px;
+	color:#0000FF;
+	text-decoration:underline;
+	font-weight:bold;
+}
+.navega a:hover, .navega2 a:hover{background-color:#A6CAF0; color:#0000FF; }
+
+.dato a, .dato a:link, .dato a:active, 
+.dato a:visited, .dato a:hover{
+	font-family:verdana,sans-serif;
+	font-size:90%;		
+	padding:2px 3px;
+	color:#0000FF;
+	text-decoration:underline;
+	font-weight:bold;
+}
+.dato a:hover{background-color:#A6CAF0; }
+}

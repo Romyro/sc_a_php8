@@ -1,0 +1,103 @@
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+	z-index: 110; /* Sit on top */
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 10vh auto;
+    width: 90%;
+	height: 80vh;
+    position: relative;	
+}
+
+.modal-cierra {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#modal-voces .modal-content{
+	width: 60%;
+	margin:150px auto 30px auto;
+}
+
+/*******************************************/
+
+#modalBody .ficha {
+	margin: 10px 0;
+	padding: 10px 5px;
+	border-bottom: 1px dotted #666666;
+}
+
+.modal-top a {
+	/*display: block;*/
+	padding: 5px 5px 5px 15px;
+	text-decoration: none;
+	font-size: 15px;
+}
+
+
+.modal .modal-content .modal-top a.www,
+.modal .modal-content .modal-body a.menlace,
+.modal .modal-content .modal-body .ficha .lineaT a {
+	color:#3273DC;
+	font-style:italic;
+}
+
+.modal .modal-content .modal-top a.www:hover,
+.modal .modal-content .modal-body a.menlace:hover,
+.modal .modal-content .modal-body .ficha .lineaT a:hover {
+	text-decoration:underline;
+}
+
+.cita { margin: 10px 0; }
+
+.cita .eti {
+	font-size: 14px;
+	font-weight: bold;
+	padding-right: 7px 5px 7px 0;	
+	color: #3273DC;
+	
+}
+
+.cita div a {	
+  	padding: 7px 10px;
+	text-align: center;
+  	text-decoration: none;
+	margin-right: 10px;
+	white-space: nowrap;
+	margin-bottom: 3px;
+}
+
+.cita div a:focus,
+.cita div a:hover {
+}
+
+#esTesauro {
+}
+
+#esTesauro a.vozT {
+	display: block;
+	line-height: 1.2;
+	padding: 5px 30px;	
+	text-decoration: none;
+	font-size: 15px;
+	color: #4256FF;
+}
+
+
+#esTesauro a.vozT:hover { 
+	background-color:#0062A9;
+	color: #FFFFFF;
+}

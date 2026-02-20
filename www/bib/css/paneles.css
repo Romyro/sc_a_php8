@@ -1,0 +1,78 @@
+.paneles {
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 30px;
+	text-align: center;
+	padding:30px 100px;
+}
+
+.panel{
+	padding: 20px;
+  	flex: 25%;
+}
+
+.panel a{
+	display:block; 
+	border-radius: 17px 17px 17px 17px;
+	text-decoration: none;
+	color:#000000;
+}
+
+.panel a:hover{
+	background-color:#195495; 
+	color: #FFFFFF;
+	transition: .5s;
+}
+
+.panel a:hover .panel_interno .panel_subtit{color: #FFFFFF; }
+
+.panel_interno{	
+	padding: 20px;
+  	border-style: solid;
+  	border-width: 1px 1px 1px 1px;
+  	border-color: #D4D4D4;
+ 	border-radius: 17px 17px 17px 17px;
+  	box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.5);
+}
+
+.panel_icono{
+	background-color:inherit;
+	margin-bottom:4px; 
+	color: #2CB9EE;
+	border-color: #2CB9EE;
+}
+
+.panel_icono i{
+	font-size:38px;
+	width: 1em;
+	height: 1em;
+}
+
+.panel_titulo{
+	font-size: 23px;
+	font-weight: 600;
+	line-height: 1.1;
+	margin:15px 5px;
+	-webkit-text-stroke-color: #000;
+	stroke: #000;
+}
+
+.panel_subtit{
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 23px;
+	color: #828282;
+}
+
+
+@media screen and (max-width: 600px) {
+	h1{color:#2897D4; text-shadow:none; font-weight:bold; padding:10px 10px 5px 10px; font-size:90%; }		
+}
+
+/* Responsive layout - makes a one column-layout instead of a two-column layout */
+@media (max-width: 800px) {
+	.paneles{padding:0px 1px; }	
+  	.panel{flex: 100%; }
+	.panel_titulo{font-size:18px; }
+	.panel_subtit{display:none; }
+}

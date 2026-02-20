@@ -1,0 +1,169 @@
+.lateral_der,
+.lateral_izq {
+	width: 38px;
+	position: fixed;
+	z-index: 1000; /* Asegura que el contenedor estÃ© encima de otros elementos */
+	background-color: transparent;
+}
+
+.lateral_der {
+	right: 0;
+	bottom: 40px;
+}
+
+.lateral_izq {
+	left: 0;
+	top: 50%;
+	transform: translateY(-50%);
+}
+
+.lateral_der a,
+.lateral_izq a {
+	display:block;
+	margin:1px 0;
+	padding: 10px;
+	transition: 0.3s;
+	text-decoration: none;
+	line-height: 1;
+	text-align: center;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+
+.lateral_der a.inhabil,
+.lateral_izq a.inhabil {
+	display: none;
+	color: #BFBFBF;
+	cursor: none;
+}
+
+
+.lateral_izq button {
+  	
+  transition: 0.3s;
+  padding: 10px;
+  width: 35px;
+  text-decoration: none;
+  text-align:center;
+  font-size: 14px;
+  color: white;
+  border-radius: 0 5px 5px 0;
+  border:none;
+  /*
+  position: absolute;
+  */
+}
+
+.lateral_izq button:hover {
+  width: 135px;
+  text-align:left;
+  padding 10px 5px;
+  transition: width 0.3s;
+  
+}
+
+.lateral_izq button:hover::before{
+	content: "Nuevo Sumario ";
+}
+
+.lateral_izq a {
+	/*background-color:#CFF;*/
+}
+
+.lateral_izq a:hover {
+	left: 0;
+}
+
+
+a#bderechaNeoS {
+	position: absolute;	
+	position: fixed;
+	border-radius: 0 5px 5px 0;
+	right: -112px;
+	transition: 0.3s;
+	padding: 10px 7px;
+	width: 140px;
+	text-decoration: none;
+	font-size: 14px; 
+	color: white;
+	border-radius: 5px 0 0 5px;
+	top: 40%;
+	background-color: #47889C;
+	display:none;
+}
+
+a#bderechaNeoS:hover {
+	right: 0;
+}
+
+
+/*
+
+
+/*
+
+
+
+
+/*----------------------------------------------------------------------------------------------------------*/
+/*
+#esLateral {
+position: fixed;
+top: 50%;
+right: 0;
+transform: translateY(-50%);
+z-index: 1000;
+
+}
+
+#esLateral button {
+  position: absolute;
+  right: -110px;
+  transition: 0.3s;
+  padding: 10px 5px 10px 10px;
+  width: 130px;
+  text-decoration: none;
+  font-size: 14px;
+  color: white;
+  border-radius: 5px 0 0 5px;
+  border:none;
+}
+
+#esLateral button:hover {
+  right: 0;
+}
+
+
+#scrollToTopBtn {
+  top: 0px;
+  background-color: #04AA6D;
+  opacity: 0; 
+}
+
+#scrollToTopBtn.show {
+	opacity: 1; 
+}
+
+
+#bderechaNeoS.show {
+	display:block;
+}
+
+#scrollToBottomBtn {
+  top: 80px;
+  background-color: #f44336;
+  opacity: 0; 
+}
+
+#scrollToBottomBtn.show {
+	opacity: 1; 
+}
+
+#contact {
+  top: 120px;
+  background-color: #555;
+	display: none;
+}
+
+*/

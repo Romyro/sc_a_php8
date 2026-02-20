@@ -1,0 +1,45 @@
+@charset "UTF-8";
+@media all{
+
+.subcolumns{
+overflow:hidden;
+width:95.5%;
+}
+
+.coolsubcol{
+background:none repeat scroll 0 0 #F9F9F9;
+border-top:2px solid #EFEFEF;
+color:#666666;
+padding-top:5px;
+padding-bottom:5px;
+width:100%;
+}
+
+.temacol{
+background:none repeat scroll 0 0 #FFFFFF;
+border-bottom:1px solid #EFEFEF;
+color:#666666;
+padding-top:2px;
+padding-bottom:2px;
+padding-left:0px;
+}
+
+.temacol .subcl{padding:0 0 0 5px; }
+
+.temacol .subcr{padding:0 5px; }
+
+
+.c10l, .c10r{width:10%; }
+.c30l, .c30r{width:30%; }
+.c40l, .c40r{width:40%; }
+.c50l, .c50r{width:50%; }
+
+.c10l, .c30l, .c40l, .c50l{float:left; }
+
+.c10r, .c30r, .c40r, .c50r{float:right; margin-left:-5px; }
+
+.coolsubcol .subcl{text-align:left; padding:0 0 0 5px;}
+
+.coolsubcol .subcr{ text-align:left; padding:0 5px; }
+
+}

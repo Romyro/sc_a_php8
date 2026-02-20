@@ -1,0 +1,22 @@
+/* CSS Document */
+
+input#voces, input#libre, 
+input#numero, input#caratula, 
+input#juez, input#fecha,
+input#libro, input#fojas     
+{margin:0; padding:2px 1px; border: 1px solid #7F9DB9; font-size:87.5%; width:98%; }/* 14px */
+/*input, select*/
+
+input.boton{width:25%; }
+input.x{color:#FF0000; font-weight:bold; font-size:68.8%; font-size:62.5%; margin-left:1px; padding:1px 2px; text-transform:lowercase; }
+
+select{width:98.7%; padding:1px; }
+select#cota, select#ubica{width:27%; margin-right:2px; }
+
+input#libro, input#fojas{width:26.8%; margin-right:2px; }
+
+input#fecha{width:66.2%; margin-left:0; margin-right:2px; }
+input#lanzador.x{color:#0066FF; }
+
+#dLib.subcolumns div div label{margin-left:10px; margin-right:2px; }
+

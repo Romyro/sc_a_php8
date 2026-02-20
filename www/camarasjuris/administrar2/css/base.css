@@ -1,0 +1,152 @@
+/* CSS Document */  
+*{box-sizing:border-box; margin:0; padding:0;  /*font-family:Arial, Helvetica, sans-serif*/}
+
+body{width:100%; margin:0 auto; padding:0 20px; border-top:4px solid #5480B9;}
+
+#top{padding:10px 0;}
+#top h1{color:#000000; display:inline; border-bottom:3px solid #e1e6f0; font-size:1.5em !important; font-family:inherit; margin:10px 0 0 15px; }
+#top h2{color:#1B60AD; font-size:1em !important; font-weight:bold; margin-top:1px; margin-left:15px; font-family:inherit; }
+
+
+h1{font-size:2em; font-weight:bold;  /*margin:.67em 0;*/ }
+h2{font-size:1.5em; font-weight:bold; /*margin:.75em 0 */}
+h3{font-size:1.17em; font-weight:bold; /*margin:.83em 0*/ }
+h4{font-size:1em; font-weight:bold;/*margin:1.12em; 0*/ }
+h5{font-size:.83em; font-weight:bold; /*margin:1.5em 0*/ }
+h6{font-size:.75em; font-weight:bold;/* margin:1.67em 0 */}
+
+
+#pie p{font-size:12px; text-align:right; padding:3px 20px; line-height:100%; background-color:#3e3e3e; color:#CCCCCC;  }
+#pie p a{color:inherit; text-decoration:none; }
+#pie p a:hover{color:#FFFFFF; }
+
+
+input[type=text], select, textarea {
+  width:100%;
+  padding:10px 12px;
+  border:1px solid #ccc;
+  border-radius:4px;
+  resize:vertical;
+}
+
+label, .eti {
+  padding:10px 12px 10px 0;
+  display:inline-block;
+}
+
+.eti{padding:10px 12px 0px 0; font-size:15px; }
+
+input[type=submit], input[type=button] {
+  background-color:#4CAF50;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  float:right;
+}
+
+input[type=button]{
+/*width:100%;*/
+}
+
+input[type=submit]:hover, input[type=button]:hover{
+  background-color:#45a049;
+}
+
+.container{
+  border-radius:5px;
+  background-color:#f4f4f4;
+  padding:20px 25px;
+  border:1px solid #f1f1f1;
+}
+
+
+
+.c05, .c10, .c15, .c18, .c20, .c22, .c23, .c25, .c30, .c33, .c34, .c35, .c40, .c42, .c43, .c45, .c50, .c55,
+.c60, .c65, .c70, .c75, .c80, .c85, .c90, .c95 {float:left; margin-top:3px;}
+ 
+.c05{width:5%; } 
+.c10{width:10%; } 
+.c15{width:15%; }
+.c18{width:18%; }
+.c20{width:20%; }
+.c22{width:22%; }
+.c23{width:23%; }
+.c25{width:25%; }
+.c30{width:30%; }
+.c33{width:33%; }
+.c34{width:34%; }
+.c35{width:35%; }
+.c40{width:40%; }
+.c42{width:42%; }
+.c43{width:43%; }
+.c45{width:45%; }
+.c50{width:50%; }
+.c55{width:55%; }
+.c60{width:60%; }
+.c65{width:65%; }
+.c70{width:70%; }
+.c75{width:75%; }
+.c80{width:80%; }
+.c85{width:85%; }
+.c90{width:90%; }
+.c95{width:95%; }
+
+.izq{text-align:left; }
+.cen{text-align:center; }
+.der{text-align:right; }
+
+/* Clear floats after the columns */
+.row:after {
+  content:"";
+  display:table;
+  clear:both;
+}
+
+
+
+#bTop{display:none; position:fixed; bottom:40px; right:2px; z-index:99; font-size:16px;
+  border:none; outline:none;
+  cursor:pointer; 
+}
+
+#itop{/*height:20px; */}
+
+/*#bTop{background-color:#555; }*/
+
+#itop:hover{/*height:23px;*/ }
+
+a#linkzoom{display:inline-block; padding:5px;  }
+
+#zoom{height:25px; width:25px; border:0;  }
+#zoom:hover{height:25px; width:26px; }
+
+@media screen and (max-width:600px) {
+	*{font-size:12px; }
+	body{width:100%; padding:0; border-top-width:0px; }
+	#top{padding:0; margin:0; background-image:none; background-color:#34495E; font-family:'Minion Pro'; font-size:14px !important; padding: 5px 10px;  }
+	
+	#top::before{content: "PODER JUDICIAL - BIBLIOTECA MARTÍN ZAPATA"; color:#FFFFFF; }
+	
+	#top h1, .nover, #bTop, #itop{display:none; }
+	#top h2{color:#FFFFFF; padding:0 10px; margin:0; display:block; }
+	
+	
+	
+	.container{padding:2px; margin:0; }
+	.container h2{font-size:16px; font-weight:normal;line-height:100%; }
+	.c05, .c10, .c15, .c18, .c20, .c22, .c23, .c25, .c30, .c33, .c34, .c35, .c40, .c45, .c50, .c55, 
+	.c60, .c65, .c70, .c75, .c80, .c85, .c90, .c95, input[type=submit]{width:100%; margin:0; padding:0px 10px 0 5px; }
+	input[type=text],  select{width:100%; padding:2px; resize:vertical; }
+	input[type=button]{margin:2px 10px; padding:2px 0; width:95%; }
+	.eti{padding:0; }
+	/*table{border:0; background-color:#FFFFFF }
+	table thead{border:none; clip:rect(0 0 0 0); height:1px; margin:-1px; overflow:hidden; padding:1px 2px; position:absolute; width:1px; }  
+	table tr {border-bottom:1px dotted #ddd; display:block;}
+	table td {border-bottom:1px dotted #ddd; display:block; }
+	table td::before {content:attr(data-label); float:left; font-size:12px;  display:block; padding:0 5px 0 0; font-style:italic; color:#666666}		
+	table td:last-child {border-bottom:0; }*/
+	
+/*  */
+}

@@ -1,0 +1,45 @@
+'<html>'
+'<head>'
+'<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Resultados de Búsqueda</title>
+</head>'
+'<body  background="../imagenes/azulcl.gif" bgproperties="fixed" text="#000000" link="#0033FF" vlink="#6600CC" alink="#FF3333"><font face="times new roman, times">'
+'<body>'
+'<center><font face="Times New Roman" size="4">LISTA DE EXPEDIENTES -',IF V106='1' THEN ' 1ra.',FI,IF V106='2' THEN ' 2da.',FI,IF V106='3' THEN ' 3ra.',FI,IF V106='4' THEN 
+' 4ta.',FI,'&nbsp CIRCUNSCRIPCION </center></font>',
+'<center><input TYPE="button" VALUE="Buscar" ONCLICK="history.back()">','</center><br><br>',
+'<TABLE BORDER="2" WIDTH="100%" CELLPADDING="1" CELLSPACING="1">',
+'<td width="100%" colspan="5">','<center><font face="Verdana" size="4">',
+'<b>',
+IF (V102<>'') OR (V103<>'') THEN '<font size="2">B:',V102,' - ',if size(v103)>10 then v103*0.20,'...',fi,'- ','</font>'FI,
+IF (V102='') AND (V103='') THEN 
+
+IF V104:'jc' THEN V104*2.2,' JUZGADO CIVIL',FI,
+IF V104:'CT' THEN V104*2.2,' CAMARA LABORAL',FI,
+IF V104:'JP' THEN V104*2.1,' JUZGADO DE PAZ SEC.: ',V104*3.1,FI,
+IF V104*0.2:'SC' THEN 'SUPREMA CORTE SALA: ',V104*2,FI,
+
+
+
+IF V104='CC1' THEN 'PRIMER CAMARA CIVIL',FI,
+IF V104='CC2' THEN 'SEGUNDA CAMARA CIVIL',FI,
+IF V104='CC3' THEN 'TERCER CAMARA CIVIL',FI,
+IF V104='CC4' THEN 'CUARTA CAMARA CIVIL',FI,
+IF V104='CC5' THEN 'QUINTA CAMARA CIVIL',FI,
+IF V104='JQ1' THEN 'PRIMER JUZGADO DE PROCESOS CONCURSALES',FI,
+IF V104='JQ2' THEN 'SEGUNDO JUZGADO DE PROCESOS CONCURSALES',FI,
+IF V104='JQ3' THEN 'TERCER JUZGADO DE PROCESOS CONCURSALES',FI,
+IF V104='JT11' THEN '1er TRIBUTARIO - SEC.:1',FI,
+IF V104='JT12' THEN '1er TRIBUTARIO - SEC.:2',FI,
+IF V104='JT23' THEN '2do TRIBUTARIO - SEC.:3',FI,
+IF V104='JT24' THEN '2do TRIBUTARIO - SEC.:4',FI,FI,
+IF V104='camciv' THEN 'CAMARAS CIVILES',FI,
+IF V104='todosqui' THEN 'JUZGADOS CONCURSALES',FI,
+IF V104='todostri' then 'JUZGADOS TRIBUTARIOS',FI,
+IF V104='todosciv' then ' JUZGADOS CIVILES',FI,
+IF V104='todospaz' then 'JUZGADOS DE PAZ',FI,
+IF V104='todoslab' then 'CAMARAS LABORALES',FI,
+
+
+if v105='' then '</font><font face="Times New Roman" size="3">','&nbsp&nbsp&nbsp(',v101,')',fi, '</font></b>'
+'</TD></TR>'

@@ -1,0 +1,30 @@
+/* CSS Document */
+@charset "UTF-8";
+
+@media all{
+  #sonDatosU,
+  #esTemario, 
+  #esEjemplar, 
+  #esInventario, 
+  #losTemas, 
+  #esDuplicado, 
+  #esMensaje,
+  #esEliminable,
+  #sonInformes 
+  {
+  	margin:1px;
+	padding:5px 10px;
+	border:1px solid #CCCCCC;
+	text-align:center;
+  }
+  
+  #sonDatosU label,
+  #esTemario label,
+  #esDuplicado label,
+  #esInventario label,
+  #sonInformes label
+  {font-size:90%; font-weight:bold; color:#666666; }
+	
+  
+}
+ 

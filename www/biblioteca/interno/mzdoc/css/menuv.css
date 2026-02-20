@@ -1,0 +1,71 @@
+/* CSS Document */
+/* https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_sidenav_push */
+.sidenav{
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top:5px;
+    left:5px;
+    background-color:#FFF;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+ 
+}
+
+/* The navigation menu links */
+.sidenav a {
+	margin:1px 20px 2px 15px;
+	padding:1px 1% 2px 5%;
+	border-bottom: 1px solid #DDD; 
+    text-decoration: none;
+    font-size:12px;
+	line-height:18px;	
+	color:#444;       
+    display: block;
+    transition: 0.3s
+}
+
+.sidenav a.titulo{
+	border-bottom: 4px solid #888;   
+    font-weight: bold;
+	margin-top:20px;   
+}
+
+.sidenav a.fin{border-bottom:2px solid #DDD; margin-bottom:10px; }
+
+
+/* When you mouse over the navigation links, change their color */
+.sidenav a:hover, .offcanvas a:focus{
+    color: #f1f1f1;
+}
+
+/* Position and style the close button (top right corner) */
+.sidenav .closebtn {
+	/*margin:0; 
+	padding:0 20px;*/
+	text-align:right;
+	font-size:36px; 
+    position:absolute;
+    top:0;
+    right:1px;
+	padding-right:1px;
+	margin-right:1px;
+	/*right:-30px;
+   
+ /*   margin-left:60px;*/
+	border-bottom:0;
+	
+}
+
+.sidenav a.closebtn:hover{color:#444; }
+
+#bMenu{cursor:pointer; }
+
+/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
+@media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 14px;}
+} 
+

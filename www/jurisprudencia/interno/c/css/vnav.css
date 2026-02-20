@@ -1,0 +1,56 @@
+@charset "iso-8859-1";
+
+.vnav ul, .vnav ul li{
+margin: 0;
+padding: 0;
+list-style-type: none;
+display: block;
+}
+
+.vnav ul{
+/*border: solid 1px #000;*/
+/*border-bottom-width: 0;*/
+}
+
+.vnav ul li{
+border-bottom: solid 1px #6699CC; 
+}
+
+.vnav ul li a, 
+.vnav ul li a:link,
+.vnav ul li a:visited,
+/*.vnav ul li a:actived,*/
+.vnav ul li a:hover{
+display: block;
+text-decoration: none;
+padding: 4px 1px 4px 10px;
+background-color:#ACC8E3;
+border-left-color:#66FFCC;
+border-left-width:10px;
+border-left-style:solid;
+font-size:85%;
+font-weight:bold;
+color: #000000;
+}
+
+.vnav ul li a:hover{
+border-left-width:10px;
+border-left-style:solid;
+border-left-color:#FFFF00;
+}
+
+
+
+* html .vnav ul li a{/* hide from IE5.0/Win & IE5/Mac */
+height: 1%;
+}
+
+* html .vnav ul{
+position: relative;	/* IE needs this to fix a rendering problem */
+}
+
+.vnav h3{
+margin-bottom: 0;
+padding-bottom: 0;
+font-size: 126%;
+}

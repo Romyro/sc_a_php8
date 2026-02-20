@@ -1,0 +1,564 @@
+<html>
+
+
+
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+<title>Jurisprudencia de Meneoza</title>
+
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+
+<meta name="ProgId" content="FrontPage.Editor.Document">
+
+<script languaje="JAVASCRIPT">
+
+var busca='';
+
+var base='';
+
+var civil='';
+
+var fuero='';
+
+var penal='';
+
+var laboral='';
+
+function je(lin) {
+
+control(lin);
+
+if (lin=='1')  {ff.mensaje.value='VOCES JURIDICAS: palabras unidas con *, Ej.: HONORARIOS * ABOGADO'};
+
+if (lin=='5')  {ff.mensaje.value='Puede indicar un mes a dos dígitos: Ej: 05 - es necesario indicar año'};
+
+if (lin=='6')  {ff.mensaje.value='Si desea puede seleccionar un año a 4 dígitos: Ej: 1998'};
+
+if (lin=='7')  {ff.mensaje.value='Seleccione bases de: SUPREMA CORTE o CAMARAS'};
+
+if (lin=='13') {ff.mensaje.value='Seleccione una CAMARA CIVIL o busca en TODAS'};
+
+if (lin=='14') {ff.mensaje.value='Seleccione una CAMARA LABORAL o busca en TODAS'};
+
+if (lin=='15') {ff.mensaje.value='Seleccione una CAMARA PENAL o busca en TODAS'};
+
+if (lin=='16') {ff.mensaje.value='Seleccione un FUERO DETERMINADO o busca en TODOS'};
+
+if (lin=='17') {ff.mensaje.value='Blanquear opciones de BUSQUEDAS ESPECIFICAS'};
+
+if (lin=='18')  {ff.mensaje.value='BORRAR SOLO VOCES JURIDICAS'};
+
+if (lin=='19')  {ff.mensaje.value='BORRAR SOLO FECHA "mes y año"'};
+
+if (lin=='20')  {ff.mensaje.value='Ejecuta la BUSQUEDA en función de los datos ingresados'};
+
+if (lin=='21')  {ff.mensaje.value='BORRAR el contenido de todo el formulario'};
+
+if (lin=='22')  {ff.mensaje.value='BUSCA POR: Libro de autos/sentencias, Referencias Normativas, Carátula'};
+
+if (lin=='23')  {ff.mensaje.value='Terminar Sesión de JURISPRUDENCIA'};
+
+
+
+
+
+}
+
+</script>
+
+<script languaje="JAVASCRIPT">
+
+function control(h) {
+
+base=ff.tag113.value;
+
+fuero=ff.fuero.value;
+
+civil=ff.civil.value;
+
+laboral=ff.laboral.value;
+
+penal=ff.penal.value;
+
+
+
+<!-- CONTROL BASE Y FUERO ................
+
+if (h=='7') {if (base=='ml') {fuero='';civil='';laboral='';penal=''};
+
+			  if (base=='juris') {fuero='todos';civil='todos';laboral='todos';penal='todos'}};
+
+
+
+if (h=='16'){ if (base=='juris') {
+
+				if (fuero=='todos') {civil='todos';laboral='todos';penal='todos'};
+
+				if (fuero=='civil') {civil='todos';laboral='';penal=''};
+
+				if (fuero=='laboral') {civil='';laboral='todos';penal=''};
+
+				if (fuero=='penal') {civil='';laboral='';penal='todos'}}
+
+				if (base=='ml') {fuero=''}};
+
+if (fuero=='') {civil='';laboral='';penal=''};
+
+if (fuero=='todos' && civil=='todos' && laboral=='todos' && penal=='todos') {ff.fuero.style.background="#ffffff";
+
+	ff.civil.style.background="#ffffff";ff.laboral.style.background="#ffffff";ff.penal.style.background="#ffffff"};
+
+
+
+if (fuero=='') {ff.fuero.style.background="#808080"};
+
+if (civil=='') {ff.civil.style.background="#808080"};
+
+if (civil=='todos') {ff.civil.style.background="#ffffff"};
+
+if (laboral=='') {ff.laboral.style.background="#808080"};
+
+if (laboral=='todos') {ff.laboral.style.background="#ffffff"};
+
+if (penal=='') {ff.penal.style.background="#808080"};
+
+if (penal=='todos') {ff.penal.style.background="#ffffff"};
+
+}
+
+</script>
+
+
+
+
+
+<script languaje="JAVASCRIPT">
+
+function chek(lin) {
+
+control(lin);
+
+if (lin=='16') {if (fuero=='todos') {civil='todos';laboral='todos';penal='todos'}};
+
+if (lin=='13') {if (fuero=='todos') {civil='todos'}};
+
+if (lin=='14') {if (fuero=='todos') {laboral='todos'}};
+
+if (lin=='15') {if (fuero=='todos') {penal='todos'}};
+
+if (fuero=='civil') {laboral='';penal=''};
+
+if (fuero=='laboral') {civil='';penal=''};
+
+if (fuero=='penal') {laboral='';civil=''};
+
+if (lin=='19') {ff.mes.value='';ff.ano.value=''};
+
+
+
+if (lin=='5' && ff.mes.value!=''){
+
+	while (ff.mes.value.length<2) {ff.mes.value='0'+ff.mes.value}}
+
+if (lin=='6' && ff.ano.value!='') {if (ff.ano.value!=00) {
+
+	if (ff.ano.value<100) {ff.ano.value='19'+ff.ano.value}} else {ff.ano.value='20'+ff.ano.value}
+
+	}
+
+ff.fuero.value=fuero;
+
+ff.civil.value=civil;
+
+ff.laboral.value=laboral;
+
+ff.penal.value=penal;
+
+
+
+}
+
+</script>
+
+<script languaje="JAVASCRIPT">
+
+function error(l) {
+
+if (l=='1') {men='Debe ingresar algún dato para poder GENERAR UNA BUSQUEDA.'};
+
+if (l=='2') {men='Se ha indicado mes y/o año: pero no se han colocado VOCES para localizar'};
+
+if (l=='3') {men='Se intenta buscar por libro, pero no se ha indicado número y/o fojas'};
+
+alert (men);
+
+}
+
+</script>
+
+
+
+<script languaje="JAVASCRIPT">
+
+function carga() {
+
+var err='';
+
+if (ff.voz.value!='') {
+
+		err='';
+
+		busca=ff.voz.value;
+
+		if (ff.mes.value!='' && ff.ano.value!='') {busca=busca+'*'+ff.mes.value+'-'+ff.ano.value};
+
+		if (ff.mes.value=='' && ff.ano.value!='') {busca=busca+'*'+ff.ano.value}}
+
+
+
+if (fuero!='todos') {
+
+	if (civil!='') {if (civil=='todos') {busca=busca+'*CC-'} else {busca=busca+'*'+civil}};
+
+	if (laboral!='') {if (laboral=='todos') {busca=busca+'*CT-'} else {busca=busca+'*'+laboral}};
+
+	if (penal!='') {if (penal=='todos') {busca=busca+'*CR-'} else {busca=busca+'*'+penal}}};
+
+ff.tag114.value=busca;
+
+if (err=='') {document.ff.submit()} else {error(err)};
+
+}
+
+</script>
+
+
+
+<meta name="Microsoft Border" content="none, default">
+
+</head>
+
+
+
+<body topmargin="0" leftmargin="0" bgcolor="#FFFFFF">
+
+<p align="center"><img src="imagenes/cab_juris.gif" width="700" height="37"></p>
+
+<form method="POST" name="ff" action="/juris/wwwi32.exe/[in=param1.in]">
+
+  <table border="1" width="715" height="156" cellspacing="4" bordercolor="#999966" name="jurispru" bgcolor="#CCCC99" align="center">
+
+    <tr> 
+
+      <td height="12" align="center" width="229"> 
+
+        <p align="center"><b> <marquee align="middle" scrolldelay="250" style="border-style: outset">Seleccione 
+
+          BASE de DATOS</marquee> </b></p>
+
+      </td>
+
+      <td height="12" align="center" width="86"> 
+
+        <div align="center"><font face="Verdana" size="2"><b>&nbsp;Fuero</b></font> 
+
+        </div>
+
+      </td>
+
+      <td width="107" height="12" align="center"> 
+
+        <div align="center"><font face="Verdana" size="2"><b>Cám. Civiles</b></font> 
+
+        </div>
+
+      </td>
+
+      <td width="126" height="12"> 
+
+        <div align="center"><font face="Verdana" size="2"><b>Cám. Laborales</b></font> 
+
+        </div>
+
+      </td>
+
+      <td height="12" width="121"> 
+
+        <div align="center"><font face="Verdana" size="2"><b>Cám. Penales</b></font> 
+
+        </div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td height="42" align="center" width="229"> 
+
+        <select size="1" name="tag113" onchange="chek(7)" onmouseover="je(7)" tabindex="1">
+
+          <option value="ml">Suprema Corte</option>
+
+          <option value="juris" selected>Cámaras</option>
+
+        </select>
+
+      </td>
+
+      <td height="42"  align="center" width="86"> 
+
+        <div align="center"> 
+
+          <select size="1" name="fuero" onchange="chek(16)" onmouseover="je(16)" tabindex="2">
+
+            <option selected value="todos">Todos</option>
+
+            <option value="civil">Civil - Com.</option>
+
+            <option value="laboral">Laboral</option>
+
+            <option value="penal">Penal</option>
+
+          </select>
+
+        </div>
+
+      </td>
+
+      <td width="107" height="42" align="center"> 
+
+        <div align="center"> 
+
+          <select size="1" name="civil" onchange="chek(13)" onmouseover="je(13)" tabindex="3">
+
+            <option selected value="todos">Todas</option>
+
+            <option value="CC1">1ra. Civil</option>
+
+            <option value="CC2">2da. Civil</option>
+
+            <option value="CC3">3ra. Civil</option>
+
+            <option value="CC4">4ta. Civil</option>
+
+            <option value="CC5">5ta. Civil</option>
+
+          </select>
+
+        </div>
+
+      </td>
+
+      <td width="126" height="42" align="center"> 
+
+        <div align="center"> 
+
+          <select size="1" name="laboral" onchange="chek(14)" onmouseover="je(14)" tabindex="4">
+
+            <option selected value="todos">Todas</option>
+
+            <option value="CT1">1ra. Laboral</option>
+
+            <option value="CT2">2da. Laboral</option>
+
+            <option value="CT3">3ra. Laboral</option>
+
+            <option value="CT4">4ta. Laboral</option>
+
+            <option value="CT5">5ta. Laboral</option>
+
+            <option value="CT6">6ta. Laboral</option>
+
+          </select>
+
+        </div>
+
+      </td>
+
+      <td height="42" width="121"> 
+
+        <div align="center"> 
+
+          <select size="1" name="penal" onchange="chek(15)" onmouseover="je(15)" tabindex="5">
+
+            <option selected value="todos">Todas</option>
+
+            <option value="CR1">1ra. Penal</option>
+
+            <option value="CR2">2da. Penal</option>
+
+            <option value="CR3">3ra. Penal</option>
+
+            <option value="CR4">4ta. Penal</option>
+
+            <option value="CR5">5ta. Penal</option>
+
+            <option value="CR6">6ta. Penal</option>
+
+            <option value="CR7">7ma. Penal</option>
+
+          </select>
+
+        </div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td width="229" height="52" valign="middle" align="center">
+
+        <p align="center"><font face="Verdana" size="2"><b>Ingrese VOCES de busqueda</b></font>
+
+      </td>
+
+      <td colspan="3" height="52" valign="middle" align="center"><font face="Verdana" size="2"> 
+
+        <input type="text" name="voz" size="50" onMouseOver="je(1)" onMouseOut="ff.mensaje.value=''"  style="border-style: ridge" tabindex="6">
+
+        </font></td>
+
+      <td width="121" height="52" valign="middle" align="center">
+
+        <div align="center"><font face="Verdana" size="2"> 
+
+          <input type="button" value="Borrar voces" name="bvoz" onMouseOver="je(18)" onMouseOut="ff.mensaje.value=''"  onClick=ff.voz.value='' style="background-image:   url(%27../images/80-60-20.gif%27); background-repeat: no-repeat; background-attachment: scroll; background-position: left center">
+
+          </font></div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td colspan="2" height="56" valign="middle" align="center"><font face="Verdana" size="1"><b><font size="2">Ingrese 
+
+        Fecha:</font></b><font size="2"> MES y/o AÑO</font></font></td>
+
+      <td width="107" height="56" valign="middle" align="center">
+
+        <div align="center"><font face="Verdana" size="1"><b>mes</b></font> 
+
+          <input type="text" name="mes" onMouseOver="je(5)" onMouseOut="ff.mensaje.value=''"  onChange=chek(5) size="2" style="border-style: ridge" tabindex="7">
+
+          <font face="Verdana" size="2"></font></div>
+
+      </td>
+
+      <td width="126" height="56" valign="middle" align="center">
+
+        <div align="center"><font face="Verdana" size="1"><b> </b></font><font face="Verdana" size="1"><b>año</b></font> 
+
+          <input type="text" name="ano" onMouseOver="je(6)" onMouseOut="ff.mensaje.value=''"  onChange=chek(6) size="4" style="border-style: ridge" tabindex="8">
+
+        </div>
+
+      </td>
+
+      <td width="121" height="56" valign="middle" align="center"> 
+
+        <div align="center">
+
+          <input type="button" value="Borrar fecha" name="bfecha" onMouseOver="je(19)" onMouseOut="ff.mensaje.value=''"  onClick="chek(19)" style="background-image:   url(%27../images/80-60-20.gif%27); background-repeat: no-repeat; background-attachment: scroll; background-position: left center" >
+
+        </div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td colspan="5" height="60" valign="middle" align="center"> 
+
+        <div align="center"><font face="Verdana" size="2"> 
+
+          <input type="button" value="                Buscar  Jurisprudencia                  " name="B1" onMouseOver="je(20)" onMouseOut="ff.mensaje.value=''"  onClick="carga()" tabindex="17">
+
+          </font></div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td valign="middle" align="center" height="46" colspan="5"> 
+
+        <div align="center"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+          <input type="button" value="Salir de Jurisprudencia" name="B4">
+
+        </div>
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td valign="middle" align="center" height="33" colspan="5"> <font face="Verdana" size="1"> 
+
+        <marquee align="middle" scrollamount="2" scrolldelay="250">... Zona de 
+
+        Mensajes ...</marquee> </font></td>
+
+    </tr>
+
+    <tr> 
+
+      <td height="40" valign="middle" align="center" colspan="5"> 
+
+        <input type="text" name="mensaje" size="69" style="background-image:   url(%27../images/madera.jpg%27)">
+
+      </td>
+
+    </tr>
+
+    <tr> 
+
+      <td height="1" valign="middle" align="center" colspan="5"> 
+
+        <p align="center"><b><font face="Verdana" size="1">Consultas y/o sugerencias 
+
+          dirigirlas a Ricardo R. Moyano</font></b></p>
+
+        <p><a href="mailto:rmoyano@jus.mendoza.gov.ar"><img border="0" src="../imagenes/Email.gif" width="44" height="47"></a> 
+
+      </td>
+
+    </tr>
+
+  </table>
+
+  <div align="center"></div>
+
+  <div align="center">
+
+    <input type="hidden" name="uno" value="uno">
+
+    <input type="hidden" name="dos" value="dos">
+
+    <input type="hidden" name="tres" value="tres">
+
+    <input type="hidden" name="tag114" value="T1">
+
+    <input type="hidden" name="tag115" value="uno">
+
+  </div>
+
+</form>
+
+<p>&nbsp;</p>
+
+</body>
+
+
+
+</html>
+

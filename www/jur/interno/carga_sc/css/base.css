@@ -1,0 +1,80 @@
+/* colores: https://venngage.com/blog/pastel-color-palettes/ */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;	
+	font-family: 'Roboto', sans-serif;
+	/*font-size:16px;*/
+}
+
+body {
+	/*font-family: sans-serif;*/
+	margin: 0;
+	color: #333;
+	color: #000;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	/*background-color: #F7F7F7; 
+    background-color: #E9ECEF;*/
+	background-color: #E1E8EE;
+	background-color: #DCE3F1;
+	background-color: #E9F4FB;
+	background-color: #EDF3FA;
+}
+
+.row:after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.der { text-align:right !important; }
+.cen { text-align:center !important; }
+.izq { text-align:left !important; }
+
+
+.main {
+	width: 98%; 
+	margin: 20px auto; 
+	/*background-color: #FFFFFF;
+	padding: 20px;
+	border-radius: 5px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);*/
+	flex-grow: 1;
+	/*max-width: none; 	 */
+}
+
+.footer {
+  	background-color: #DCE3F1;
+  	padding: 10px;
+}
+
+
+h2 { 
+	font-size: 24px;
+	font-weight: normal;
+	/*color: #244360;*/
+}
+/*
+@media screen and (max-width: 500px) {
+  .header a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+  .header-right {
+    float: none;
+  }
+}
+*/
+
+/* Acordeon 
+
+.cont_acordion{
+	width: 100%;
+	margin: 10px auto;
+	padding: 0 5px;
+}
+*/

@@ -1,0 +1,40 @@
+IF V103='' THEN 'Sumario N§: ',V17,C30'del fallo N§: ',V104,c60'Reg.N§: ',mfn(5)
+,/'Materia   : ',IF V20='' THEN 'Civil y Comercial',else V20,FI,/'VOCES     : ',
+(V08(13,13)+| - |),/IF P(V07) THEN 'Ref. Normativas: ',(C1,IF V07^T:'*' THEN V07
+^T*3,ELSE V07^T,FI,| N§ |,V07^N,|: |V07^D,|-|,V07^M,|-|,V07^F,| Art. |V07^A,IF V
+07^O:'3' THEN ' ter',ELSE IF V07^O:'4' THEN ' cuar',ELSE IF V07^O:'2' THEN ' bis
+',ELSE | |V07^O,FI,FI,Fi,IF V07^H<>'0000' THEN | al |v07^h,IF V07^X:'3' THEN ' t
+er',ELSE IF V07^X:'4' THEN ' cuar',ELSE IF V07^X:'2' THEN ' bis',ELSE | |V07^X,F
+I,FI,Fi,FI,| Inc./Ap.: |V07^I,| Prov.: |v07^P/),FI,/'<< TEXTO >>:',V09,REF(L("F"
+V104),C1'ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ << FALLO >> ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ',/'Reg.N§: ',MFN(5),c20' Fallo del 'V03^D,'-',V03^M,'-',V0
+3^F,/V01,'- ',V02,IF P(V18) THEN ' c/ ',V18,FI,' p/ ',V19,/IF V10='SC' THEN C1'S
+uprema Corte Sala: ',V12,ELSE C1,IF V10:'CC' THEN 'C mara Civil- ',FI,IF V10:'CR
+' THEN 'C mara Penal- ',FI,IF V10:'CT' THEN 'C mara Laboral- ',FI,V10*2,' - Circ
+.: ',IF V11='' THEN '1',ELSE V11,,FI,FI,C40,'Libro de ',IF V13='S' THEN 'Sentenc
+ias: ',ELSE 'Autos: ',FI,V100^L*1,' Pag. ',V100^N,/'Magistrados: ',(V04+| - |),C
+60"Disidente: "V214,IF V14<>'' THEN /'Otras Ref. : ',V14,,FI,IF P(V15) THEN 'Pub
+licaciones: ',v15,FI,/'ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ','SUMARIOS RELACIONADOS: ',(V103(24,23)+|-|)##,'ÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ ** fin ** ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ',/'  ',/'  
+',/'  '),FI,,,,,,,,,,,,,,,,,,,,,,,,,IF V103<>'' THEN (REF(L(|
+S|V103),C1'Sumario N§: ',V17,C30'del fallo N§: ',V104,c60'Reg.N§: ',mfn(5),/'Mat
+eria   : ',IF V20='' THEN 'Civil y Comercial',else V20,FI,/'VOCES     : ',(V08(1
+3,13)+| - |),/IF P(V07) THEN 'Ref. Normativas: ',(C1,IF V07^T:'*' THEN V07^T*3,E
+LSE V07^T,FI,| N§ |,V07^N,|: |V07^D,|-|,V07^M,|-|,V07^F,| Art. |V07^A,IF V07^O:'
+3' THEN ' ter',ELSE IF V07^O:'4' THEN ' cuar',ELSE IF V07^O:'2' THEN ' bis',ELSE
+ | |V07^O,FI,FI,Fi,IF V07^H<>'0000' THEN | al |v07^h,IF V07^X:'3' THEN ' ter',EL
+SE IF V07^X:'4' THEN ' cuar',ELSE IF V07^X:'2' THEN ' bis',ELSE | |V07^X,FI,FI,F
+i,FI,| Inc./Ap.: |V07^I,| Prov.: |v07^P/),FI,/'<< TEXTO >>:',V09,,C1'ÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ')),C30'<< FA
+LLO: ',V104,' >>',/'Reg.N§: ',MFN(5),c20' Fallo del 'V03^D,'-',V03^M,'-',V03^F,/
+V01,'- ',V02,IF P(V18) THEN ' c/ ',V18,FI,' p/ ',V19,/IF V10='SC' THEN C1'Suprem
+a Corte Sala: ',V12,ELSE C1,IF V10:'CC' THEN 'C mara Civil- ',FI,IF V10:'CR' THE
+N 'C mara Penal- ',FI,IF V10:'CT' THEN 'C mara Laboral- ',FI,V10*2,' - Circ.: ',
+IF V11='' THEN '1',ELSE V11,,FI,FI,C40,'Libro de ',IF V13='S' THEN 'Sentencias: 
+',ELSE 'Autos: ',FI,V100^L*1,' Pag. ',V100^N,/'Magistrados: ',(V04+| - |),C60"Di
+sidente: "V214,IF V14<>'' THEN /'Otras Ref. : ',V14,,FI,IF P(V15) THEN 'Publicac
+iones: ',v15,FI,/'ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ','SUMARIOS RELACIONADOS: ',(V103(24,23)+|-|)##,'ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ ** fin ** ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ',/'  ',/'  ',/' 
+ ',FI

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="iso-8859-1" ?>
+<info>
+	<infoitem key="UD_ingreso" value="name:id;datatype:integer,name:nombre;datatype:varchar,name:usuario;datatype:varchar,name:clave;datatype:varchar,name:base;datatype:char" />
+</info>

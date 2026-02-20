@@ -1,0 +1,131 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+margin:0;
+padding:0;
+}
+
+a:link, a:visited, a:hover{
+color:#0000FF;
+font-weight:bold;
+}
+
+body{
+margin:0;
+padding:0;
+/*line-height: 1.5em;*/
+}
+
+#cuerpo {
+text-align: left;
+margin: 0px auto;
+padding: 0px;
+border:0;
+width: 96%;
+background-color:#0033FF;
+}
+
+#header {
+margin: 0 0 15px 0;
+background: yellow;
+}
+
+#izquierda {
+float: left;
+width: 16%;
+padding:2%;
+background-color:#D3D3D3;
+}
+
+#derecha { 
+margin: 0;
+float: left;
+width: 76%;
+padding:2%;
+background-color:#CBFED7;
+height: 1% /* Holly hack for Peekaboo Bug */
+}
+
+#footer {
+clear: both;
+background: #A2A2A2;
+}
+
+/**** TABLA ****/
+
+
+.celTit, .eti{
+text-align:right;
+font-weight:bold;
+color:#476B8F;
+vertical-align:middle;
+}
+
+.celTit{padding-right:5px; font-size:75%;}
+.celDer{padding-left:5px; font-size:100%;}
+
+
+
+/**** IMAGENES ****/
+.calendario{
+border:2px solid #A4CDEF;
+background-color:#A4CDEF;
+vertical-align:middle;
+}
+
+/**** FORMULARIO ****/
+input{width:85%;}
+
+.txt_corto{width:30%}
+
+select{width:86%;}
+
+textarea{width:85%;}
+
+.boton{
+font-size:11px;
+width:17%;
+padding:1px;
+margin:5px;
+color:#235A8F;
+}
+
+.bot2{
+font-size:11px;
+/*width:17%;*/
+padding:1px;
+margin:5px;
+color:#235A8F;
+}
+
+/*** CAPAS ****/
+.capa{
+width:92%;
+padding-top:1%;
+padding-right:4%;
+padding-bottom:1%;
+padding-left:4%;
+display:block;
+}
+
+/*** HTML TAGS ****/
+.voces{
+font-weight:bold;
+text-align:justify;
+font-size:105%;
+}
+
+.eti{
+font-weight:bold;
+font-size:80%;
+color:#476B8F;
+}
+
+#link{
+text-align:right;
+/*padding-right:2%;*/
+font-weight:bold;
+font-size:90%;
+}
+

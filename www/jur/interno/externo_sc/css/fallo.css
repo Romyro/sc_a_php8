@@ -1,0 +1,298 @@
+#elFallo {
+	position:relative;
+}
+
+#elFallo .case-card {
+	background-color: #f8f9fa; /* Blanco muy claro para las tarjetas */
+	background-color: #FFFFFF;
+	border: 1px solid #dee2e6; /* Borde gris claro para las tarjetas */
+	/*margin: 2rem auto;*/
+	margin: auto;
+	padding: 1.5rem;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#elFallo .case-card .rojo { color:#F00; } 
+
+#elFallo .case-card h2 {
+	font-size: 1.6em;
+	margin-top: 0;
+	margin-bottom: 20px;
+	color: #000;
+	border-bottom: 1px solid #e0e0e0;
+	padding-bottom: 5px; 
+}
+
+#elFallo .case-card h3{
+	font-size: 1.3em;
+	font-weight: normal;
+}
+
+#elFallo .case-card .dato {
+	margin-top: 1rem;
+	padding: 0.3rem 0.3rem 0.3rem 0;	
+}
+
+#elFallo .case-card .info-grid {
+	display: grid;
+	gap: 5px 5px;
+	margin:5px 0;
+}
+
+#elFallo .case-card .info-grid.col_01 {grid-template-columns: 1fr; }
+#elFallo .case-card .info-grid.col_02 {grid-template-columns: 1fr 1fr; }
+#elFallo .case-card .info-grid.col_03 {grid-template-columns: 1fr 1fr 1fr; }
+#elFallo .case-card .info-grid.col_04 {grid-template-columns: 1fr 1fr 1fr 1fr; }
+
+
+
+
+#elFallo .case-card .info-grid .grilla {
+	background-color: #DCE3F1;
+	background-color: #D6E8E6;
+	padding: 0.5rem 0.5rem 0.5rem 0.5em;
+	border-radius: 3px;
+}
+
+
+/*
+#elFallo .case-card .info-grid .grilla .historialF {
+	display: inline-block;
+	width: 30%;
+	color: #4a90e2; 
+	text-decoration: none; 
+	border-bottom: none;
+	transition: all 0.3s ease; 
+}
+
+#elFallo .case-card .info-grid .grilla .historialF:hover{
+	color: #0056b3;
+	padding-left:1px;
+}
+
+
+
+#elFallo .case-card .info-grid .grilla .subido {
+	display: inline-block;
+	width: 70%;
+	text-align: right;
+	color: #3B5893;
+	font-weight: bold;
+}*/
+#elFallo .case-card span{ 
+	padding:0 5px; 
+}
+
+#elFallo .case-card span.pseudoenlace {
+	color: #4a90e2;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+#elFallo .case-card span.pseudoenlace.resaltado {
+	background-color: #B5E3C7;
+	padding: 5px 10px;
+	border-radius: 3px;
+	color: #07120B;	
+}
+
+#elFallo .case-card span.pseudoenlace:hover {	
+	color: #2980b9;
+	color: #0056b3;
+    transform: scale(1.1);
+}
+
+#elFallo .case-card .eti {
+	font-size:small;
+	color:#666;
+	padding: 0 5px;
+}
+
+
+
+#elFallo .case-card .actions {
+	grid-column: 1 / -1;
+	display: flex;
+	gap: 5px;
+	justify-content: flex-end;
+	margin-top: 10px;
+}
+
+#elFallo .case-card .actions button {
+	background-color: #6c757d; /* Gris similar a botones secundarios */
+	color: #FFFFFF;
+	border: none;
+	padding: 10px 15px;
+	border-radius: 3px;
+	cursor: pointer;
+	font-size: 0.8em;
+    min-width: 145px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#elFallo .case-card .actions button i {
+	font-size: 1.3em;
+}
+
+#elFallo .case-card .actions button:hover {
+	background-color: #5a6268;
+	color: #DCF1DF;
+}
+
+#elFallo .case-card .actions button.subido,
+#elFallo .case-card .actions button.subido:hover {
+	background-color: transparent;
+	color: #104B83;
+	font-weight: bold;
+	font-size:1em;
+	cursor:auto;
+}
+
+
+.fallo-link {
+  color: #4a90e2; /* Un azul brillante y elegante */
+  text-decoration: none; /* Quita el subrayado */
+  border-bottom: none;
+  transition: all 0.3s ease; /* Efecto suave al pasar el cursor */
+  padding-left: 5px;
+  font-size: 15px;
+}
+
+.fallo-link:hover {
+  color: #0056b3; /* Un azul más oscuro en el estado hover */
+  transform: scale(1.1);
+}
+
+
+#datosF{ 
+	display:none;
+	background-color: #FFFFFF;
+	/*border: 1px solid #dee2e6;  Borde gris claro para las tarjetas */	
+	margin: auto;
+	padding: 1.5rem;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#datosF .row div{
+	padding-left:2px;
+	padding-right:2px;
+}
+
+#datosF input[type=text], 
+#datosF input[type=number], 
+#datosF input[type=date],
+#datosF button,
+#datosF button i,
+#datosF select, 
+#datosF textarea,
+#datosF #id_fallo {
+	font-size:15px;
+}
+
+#datosF h2{
+	padding-bottom: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+#datosF #botoneraF{
+	display: flex; /* Para alinear los botones horizontalmente */
+	justify-content: center; /* Alinea los botones horizontalmente al centro */	
+	gap: 10px; /* Espaciado entre los botones */
+	padding: 10px;
+}
+
+#botoneraF button {
+  width: 100px; /* Todos los botones tienen el mismo ancho */
+  padding: 10px; /* Espaciado interno uniforme */
+  border: none; /* Sin bordes visibles */
+  border-radius: 5px; /* Esquinas ligeramente redondeadas */
+  background-color: #5AC8C8; /* Color de fondo */
+  color: white; /* Color del texto */
+  font-size: 16px; /* Tamaño de la fuente */
+  cursor: pointer; /* Cambia el cursor al pasar por encima */
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Efectos de transición */
+}
+
+/* Efecto al pasar el mouse sobre los botones */
+#botoneraF button:hover {
+  background-color: #287879; /* Un tono más oscuro al pasar el mouse */
+  transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+}
+
+#datosF #esAntes .antes_causa {
+	font-size: 14px;
+	padding:3px 10px;
+	margin: 3px 10px;
+}
+
+#datosF #esAntes .antes_enlace {	
+	font-size: 14px;
+	padding:10px 10px 5px 10px;
+	margin: 3px 10px;
+	border-top: 1px dotted #000;
+    color: #06F;	
+}
+
+#datosF #esAntes .antes_enlace:hover {
+	cursor: pointer;
+	text-decoration: underline;
+}
+
+#datosF .sJuez {
+	width:13.2% !important;
+	/*display: none;*/
+}
+#datosF input.sJuez {
+	text-transform:uppercase; 
+}
+
+
+@media (max-width: 768px) {
+    #elFallo .case-card {
+        padding: 5px;
+    }
+
+    #elFallo .case-card .info-grid {
+        display: flex;
+        flex-direction: column; /* Cambia la grilla a una columna en móviles */
+        gap: 3px 5px;
+    }
+	
+	#elFallo .case-card .info-grid .grilla {
+		padding: 5px;
+	}
+
+    #elFallo .case-card .info-grid.col_03 {
+        grid-template-columns: 1fr; /* Reduce las columnas para mejor legibilidad */
+    }
+
+    #elFallo .case-card .actions {
+        display: flex;
+        flex-direction: column; /* Botones en columna */
+        align-items: center;
+        gap: 5px;
+    }
+
+    #elFallo .case-card .actions button {
+        width: 100%; /* Ocupan todo el ancho en móviles */
+    }
+	
+	
+	#elFallo .case-card {
+		font-size: 14px; /* Tamaño fijo de la fuente */
+	}
+	
+	#elFallo .case-card h2,
+	#elFallo .case-card h3,
+	#elFallo .case-card .dato,
+	#elFallo .case-card .info-grid .grilla,
+	#elFallo .case-card .actions button {
+		font-size: 14px; /* Aplica 14px en todos los elementos dentro */
+	}
+
+}

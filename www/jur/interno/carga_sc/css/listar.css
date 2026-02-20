@@ -1,0 +1,121 @@
+#lista-causas {
+	background-color: #FFFFFF;
+	/* border: 1px solid #dee2e6; Borde gris claro para las tarjetas */	
+	margin: auto;
+	padding: 1.5rem 0;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	position:relative;
+}
+
+#lista-causas:empty {
+  border:none;
+  padding: 0px; /* Padding cuando está vacío */
+  border-radius: 0; 
+  box-shadow:none;
+}
+ 
+#lista-causas .cantidad{
+	padding: 10px 10px 20px 10px;
+	font-size: 24px;
+}
+
+
+table#tabla-listado {
+    width: 100%;
+    border-collapse: collapse;
+	margin: 0;
+    font-size: 14px !important;
+    text-align: left;
+	table-layout: auto; /* Permite que las celdas se ajusten automáticamente */	
+    /* table-layout: fixed;  Fija el ancho de las celdas según su contenido */
+	background-color:#FFF;
+}
+
+/* Bordes */
+table#tabla-listado th, 
+table#tabla-listado td {
+    /* border: 1px solid #ddd; */
+	border-top: 1px solid #ddd; /* Borde superior */
+  	border-bottom: 1px solid #ddd; /* Borde inferior */
+}
+
+table#tabla-listado td:not(:last-child), 
+table#tabla-listado th:not(:last-child) {
+  border-right: 1px solid #ddd; /* Bordes interiores verticales */
+}
+
+table#tabla-listado th,
+table#tabla-listado td {
+    padding: 12px 10px 12px 10px;
+}
+
+/* Fila de encabezado */
+table#tabla-listado thead th {
+    background-color: transparent;
+	white-space: nowrap; /* Evita que el contenido se desborde */
+	text-align: left;
+}
+
+table#tabla-listado thead th input[type=text],
+table#tabla-listado thead th select {
+	padding: 6px 2px !important;
+}
+
+table#tabla-listado thead th span{
+	margin-left:3px;
+	margin-right:3px;
+}
+
+table#tabla-listado thead th .ordena i{
+	color: #666;	
+	cursor: pointer;
+	transition: all 0.3s ease; 
+}
+
+table#tabla-listado thead th .ordena i:hover{
+	color: #3498db;
+}
+
+table#tabla-listado .t_competencia {
+	width: 150px;
+}
+table#tabla-listado .t_fecha {
+	width:150px;
+}
+
+table#tabla-listado .t_expte {
+	width: 150px; 
+}
+
+table#tabla-listado .t_tipo, 
+table#tabla-listado .tdnum {
+	/*width:65px;*/
+}
+
+table#tabla-listado tbody  {
+	/*background-color: #f2f2f2;*/
+}
+
+table#tabla-listado tbody tr {
+	transition:0.5s;
+}
+
+table#tabla-listado tbody tr:hover{
+	cursor:pointer;
+	background-color: #DCE3F1;
+}
+
+/* Hacer la tabla desplazable en pantallas pequeñas */
+@media (max-width: 768px) {
+    table#tabla-listado {
+        display: block;
+        overflow-x: auto; /* Permite scroll horizontal */
+		overflow:visible;
+        white-space: nowrap;
+    }
+	table#tabla-listado td,
+	table#tabla-listado th { 
+		font-size: 13px; 
+	}
+}

@@ -1,0 +1,252 @@
+
+input[type=text], input[type=date], select, textarea {
+  width: 100%;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+
+
+label {
+  padding: 1px 5px 1px 5px;
+  display: inline-block;
+}
+
+.eti {
+  display: inline-block;  
+  color: #4366AB;
+}
+
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 10px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+button{
+	font-size: 16px;
+ 	border: 1px solid #ccc;
+	border-radius: 4px;
+	resize: vertical;
+	cursor: pointer;
+	margin: 0 0 0 1px;
+	background-color:transparent;
+	text-align: center;
+}
+
+.borra{
+  color:#F00;
+  padding: 5px 7px;  
+  box-shadow: 0 1px #F7F7F7;
+}
+
+.borra:hover {
+  background-color: #f8f8f8;
+}
+
+.borra:active{
+  background-color: #f8f8f8;
+  transform: translateY(2px);
+}
+
+#lanzador {
+    color: DodgerBlue;	
+    cursor: pointer;
+}
+
+
+#datos{display:none; }
+
+.recuadro{padding:20px 30px; border:1px solid #CCC; margin:20px 0px; }
+
+.mitad{padding:10px 10px; }
+.btn {
+  background-color: DodgerBlue;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+.btn:hover {
+  background-color: RoyalBlue;
+}
+
+
+button.botonera{background-color: #e7e7e7;
+  color: black;
+  border: none;
+  box-shadow: 0 4px #999;
+  width:20%;
+  padding:3px 10px;
+  display:inline-block;
+}
+
+button.botonera:hover {
+  background: #ddd;
+}
+
+button.botonera:active {
+  background-color: #3e8e41;
+  box-shadow: 0 2px #666;
+  transform: translateY(1px);
+}
+
+
+button:disabled {
+  display:none;
+}
+
+.linea{
+	padding: 5px 15px 5px 20px;
+	border-bottom: 0px solid #CAD8E9;
+	text-align: justify;
+}
+
+.cantidad{
+	padding: 10px 15px 10px 20px;
+	border: 1px solid #CAD8E9;
+	text-align: justify;
+}
+
+
+.der{text-align:right !important; }
+
+#listadoV{margin:5px auto; width:99%; overflow-y:auto; border-left:1px solid #F0F0F0; border-right:1px solid #F0F0F0; 
+padding:0px 10px; max-height:300px;  }
+
+#listadoV div{padding: 5px 15px 5px 10px; text-align:left; }
+
+#listadoV a{
+	color:#36F;
+	text-decoration:none;
+	padding:3px 3px 3px 0px !important;
+	cursor: pointer;
+}
+
+#listadoV a:hover{text-decoration:underline; }
+
+
+
+#listadoV ul li{padding: 5px 15px 5px 10px; text-align:left; list-style-type:none; } 
+
+#lasVoces{margin:20px 0 1px 5px; padding:0 10px; }
+#lasVoces div{padding: 5px 10px 5px 30px; text-align:left; }
+
+#lasVoces div a.sube{color:#36F; text-decoration:none; cursor: pointer;}
+#lasVoces div a.saca{color:#F00; text-decoration:none; cursor: pointer;}
+
+#contenedor, #contador{margin-top:20px; }
+
+.fallo{
+	padding: 0px 0px 30px 0px;
+	border: 1px solid #CAD8E9;
+	border-top:0px;
+}
+
+.botonerachica{
+	display:block;
+	background-color: #e1e6f0;
+	text-align:right;
+	padding:2px 5px;
+}
+.fallo .linea a{
+	color:#4366AB;
+	text-decoration:none;
+	cursor: pointer;
+}
+
+.fallo .linea a:hover{text-decoration:underline; }
+
+.pill-nav a {
+  display: inline-block;
+  color: black;
+  text-align: center;
+  padding: 7px 14px;
+  text-decoration: none;
+  border-radius: 5px;
+  background-color:#e1e6f0;
+  width:120px;
+}
+
+.pill-nav a:hover {
+  background-color: #ddd;
+  background-color:#f1f1f1;
+  color: black;
+}
+
+.pill-nav a.active {
+  background-color: dodgerblue;
+  color: white;
+}
+
+
+#botonera{margin:30px 0px; padding:20px 0 5px 0px; border-top:1px solid #F1F1F1; }
+
+#submenu{margin-bottom:20px; }
+
+#listados{display:none; margin:20px 0px; }
+
+table{
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #ddd;  
+  font-size:13px; 
+}
+
+table.encabeza, table.filtros{
+  background-color: #f1f1f1; 
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 5px;
+  vertical-align:text-top;
+}
+
+tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+#esTabla{}
+	
+.uno {width:5%; text-align:center; }
+.dos {width:7%; text-align:center; }
+.tres{width:9%; text-align:center;  }
+.cuatro{width:20%; }
+.cinco{width:52%; }
+.seis{width:6%; text-align:center; }
+.seis .btn{font-size:12px !important; }
+.ver{width:1%; padding:0px !important; background-color:#1e90ff; color:#1e90ff; text-align:center; }
+.ver:hover{cursor:pointer; color:#FFF; }
+.ver i {font-size:10px !important; } 
+
+table.filtros tr td{padding:12px 1px 12px 0px; }
+    
+
+.doce{font-size:12px !important; }
+
+

@@ -1,0 +1,3 @@
+'\isisbgbmp fondo \picscaled1 '
+IF V103='' THEN @CSUM,REF(L("F"V104),@CFAL),ELSE
+(REF(L(|S|V103),@CSUM)),@CFAL,FI

@@ -1,0 +1,100 @@
+/* CSS Document */
+:root{background-color:#E1E1E1; }
+
+*{box-sizing:border-box; margin:0; padding:0; font-family:Arial, Helvetica, sans-serif; }
+
+body{width:90%; margin:0 auto; padding:0 70px; 
+border-top:4px solid #5480B9; border-bottom:4px solid #5480B9;}
+
+#top{background-image:url(../images/logo51x70.png); background-repeat:no-repeat; background-position:15px 1px; 
+border:hidden; padding:3px 0 10px 70px; font-family:'Minion Pro';}
+#top h1{color:#000000; display:inline; border-bottom:3px solid #e1e6f0; 
+font-size:1.5em !important; font-family:'Minion Pro'; }
+#top h2{color:#1B60AD; font-size:1em !important; font-weight:bold; margin-top:1px;  font-family:'Minion Pro';}
+
+h1, h2, h3, h4, h5, h6{font-weight:bold; }
+h1{font-size:2em; /*margin:.67em 0;*/ }
+h2{font-size:1.5em;  /*margin:.75em 0 */}
+h3{font-size:1.17em;/*margin:.83em 0*/ }
+h4{font-size:1em; /*margin:1.12em; 0*/ }
+h5{font-size:.83em;  /*margin:1.5em 0*/ }
+h6{font-size:.75em; /* margin:1.67em 0 */}
+
+#pie p{text-align:right; font-size:12px; color:#012640; }
+#pie p .mas{font-size: 10px; }
+#pie p .mas a{font-size: inherit; color: inherit; }
+
+
+p{font-size:15px; }
+
+.datos{padding:15px 30px 5px 30px; color:#0E3660; border-top:10px solid #F9F9FA;  }
+
+
+.expediente, .fecha, .tribunal{font-weight:bold; padding:5px 0; }
+.expediente{font-size:1.5em; }
+.tribunal{font-size:1.17em; }
+.fecha{font-size:1.1em; }
+.tribunal{}
+
+.origen{padding:0px 0px 0px 0px; border-bottom:1px solid #E1E1E1; color:#000000; background-color:#F9F9FA; padding-bottom:15px; }
+
+.editorial{width:100%; padding:0 0 10px 30px; margin:0 auto 10px auto; background-color:#FFFFFF; }
+
+.editorial a{display:table; height:30px; line-height:30px; vertical-align:middle; text-decoration:none; font-weight:500; color:inherit; }
+
+.editorial a img {height:24px; position:relative; top:5px; border:0; }
+
+
+#eldial .editorial{color:#004060; border-bottom:3px solid #004060;  }
+#eldial .editorial a img {height:26px; position:relative; top:3px; border:0;}
+#eldial p.resumen{color:#3A77BB; }
+#eldial p.caratula{padding:15px 30px 15px 35px; }
+#eldial p.voces{color:#184365; }
+
+#ij .editorial {color:#3D3D3D; border-bottom:3px solid #812216; }
+#ij p.voces{font-size:17px; line-height:140%; }
+
+#laley .editorial{padding:0;}
+#laley .editorial a{background-image:url(../images/editor/tr226x40.png); background-repeat:no-repeat; display:table; padding:5px 0; background-color:#ff9000; background-position:7px 0px; vertical-align:middle; padding-left:210px; color:#FFFFFF; width:100%; font-size:14px; font-weight:bold; }
+
+
+#microjuris .editorial {color:#0b5a8c; border-bottom:3px solid #115c7b; }
+#microjuris .editorial a img {height:28px; position:relative; top:7px; border:0; }
+#microjuris p.voces{color:#1e80b9; }
+#microjuris figure{text-align:center; padding:15px 30px 5px 35px; }
+#microjuris figure figcaption{display:block; color:#808080; padding:0; font-weight:bold; font-size:12px !important; }
+
+
+
+#rubinzal .editorial{padding:0px;}
+#rubinzal .editorial a{background-image:url(../images/editor/rubinzal61x42.png); background-repeat:no-repeat; display:table; padding:5px 0; background-color:#ffffff; background-color:#6666ff; background-position:10px 0px; vertical-align:middle; padding-left:70px; color:#0033cc; color:#FFFFFF; width:100%; font-size:15px; font-weight:bold; }
+#rubinzal .sumarios p.voces{font-weight:bold; color:#337ab7; padding-top:15px !important;  }
+
+
+
+
+.voces, .sumarios, .texto, .resumen {padding:15px 30px 5px 35px; }
+.sumarios ol{font-size:15px; }
+.sumarios ol li{ }
+.sumarios ol li{margin:2px 10px 5px 22px; padding:5px 5px; text-align:justify; font-size:14px;}
+
+.sumarios p{padding:5px 5px; text-align:justify; font-size:14px;}
+
+.eti{display:block; color:#808080; padding:0; font-weight:bold; font-size:12px !important; }
+
+.texto p{line-height:140%; padding:10px 0 5px 5px; text-align:justify; }
+
+
+p.cen{display:block; text-align:center !important; }
+p.der{display:block; text-align:right !important; }
+b{font-family:inherit; font-size:inherit; font-weight:bold; color:inherit; text-decoration:inherit; }
+u{font-family:inherit; font-size:inherit; font-weight:inherit; color:inherit; text-decoration:underline; }
+
+
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+iframe{width:100%; margin:0; height:650px; }

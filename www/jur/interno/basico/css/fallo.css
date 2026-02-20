@@ -1,0 +1,89 @@
+#datosF button {
+	margin: 1px;
+}
+
+
+
+#elFallo, #losSumarios {
+	/*width:98%;*/
+	margin:10px auto;
+}
+
+#elFallo .caja{ 
+	/*
+	background-image: linear-gradient(to bottom, #61b2c2, #83c1cd, #a1d0d9, #bfdfe5, #dceef1);
+	background-image: linear-gradient(to bottom, #9ed0da, #b5dbe1, #cce7ea, #e3f2f3, #fafdfd);
+	background-image: linear-gradient(to bottom, #94c1cf, #aaced8, #c0dae2, #d6e7ec, #ecf4f6);
+	*/
+	border-radius: 5px;
+	border: 1px solid #47889C;
+	padding-bottom: 5px;
+}
+
+#elFallo #esMenuF.topnav {
+	border: 1px solid #47889C;
+	border-radius: 5px;
+}
+
+#elFallo #bNeoS.topnav{
+	margin-top: 20px;
+	margin-bottom: 20px;
+	border-radius: 5px;
+}
+
+#elFallo .caja .row {
+	border-bottom: 1px dotted #CEB380;
+}
+
+#elFallo .caja .row:last-child {
+    border-bottom: none; /* Eliminar el borde inferior solo del último elemento .row */
+}
+
+
+#elFallo .datoF {
+	padding: 10px 10px 10px 30px;
+	font-weight: bold ;
+}
+
+#elFallo .datoF .eti {
+	display: inline-block;
+	width: 100px;
+
+}
+
+#elFallo .datoF a.la_web { 
+	text-decoration: none;
+	transition: 0.5s;
+	color: #0068CC;
+	margin-right: 30px;
+}
+
+#elFallo .datoF a.la_web:hover {
+	color: #4DA8FF;
+}
+
+#elFallo .datoF .alerta {
+	margin-right: 30px;
+}
+
+
+
+
+#datosF #esAntes {
+	padding-left: 30px 0;
+}
+
+#datosF #esAntes .row:not(:first-child) {
+	padding: 8px;
+	border: 1px solid #ddd;
+	border-top: none;
+}
+
+
+
+#datosF #esAntes .row:not(:first-child):hover {   
+	background-color: coral;
+	cursor: pointer;	
+}
+
+/**/

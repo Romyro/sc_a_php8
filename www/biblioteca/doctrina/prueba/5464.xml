@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<DATABASE_BIBLI>
+<RECORD>
+<Mfn>38516</Mfn>
+<Nro__Inventario>5464. </Nro__Inventario>
+<Autor>BELLORIO CLABOT, Dino. </Autor>
+<Titulo>Tratado de Derecho Ambiental. </Titulo>
+<Pub__Ed_>AD-Hoc - Bs.As. </Pub__Ed_>
+<Fecha>1997. </Fecha>
+<Prestado>N. </Prestado>
+<Ubicacion>6005. </Ubicacion>
+<Tema_de_Referencia>Recursos naturales. Aprovechamiento. </Tema_de_Referencia>
+<cantidad_paginas_para_libros>655. </cantidad_paginas_para_libros>
+</RECORD>
+<RECORD>
+<Mfn>43199</Mfn>
+<Nro__Inventario>6476. </Nro__Inventario>
+<Prestado>N. </Prestado>
+<Ubicacion>6686. </Ubicacion>
+<repetido>s. </repetido>
+<relaciona_a>16838. </relaciona_a>
+</RECORD>
+<RECORD>
+<Mfn>49426</Mfn>
+<Nro__Inventario>7442. </Nro__Inventario>
+<Autor>PEREZ LASALA José. </Autor>
+<Titulo>Curso de derecho sucesorio. </Titulo>
+<Pub__Ed_>Depalma-Lexis Nexis Bs As. </Pub__Ed_>
+<Fecha>2007. </Fecha>
+<Prestado>N. </Prestado>
+<Ubicacion>4933. </Ubicacion>
+<Tema_de_Referencia>Derecho de sucesiones. Adquisición. Proceso. Juez competente. Fuero de atracción. Heredero. Legatario. Titularidades. Vocación referida. solidaria. Capacidad para suceder. Aceptación. Renuncia. Separación de patrimonios. Comunidad hereditaria. Particiones. Colación. Cesión. Sucesión: legítima. según la clase de parentesco. del cónyuge. testada. Testamentos. Fideicomiso. Legados. Albaceazgo. La legítima. </Tema_de_Referencia>
+<Observaciones>Leyes 23264 y 23515-(2a Ed ampliada y actualizada Ub 8435 págs 746). </Observaciones>
+<relaciona_a>7443. </relaciona_a>
+<cantidad_paginas_para_libros>847. </cantidad_paginas_para_libros>
+</RECORD>
+<RECORD>
+<Mfn>49427</Mfn>
+<Nro__Inventario>7443. </Nro__Inventario>
+<Prestado>N. </Prestado>
+<Ubicacion>4934. </Ubicacion>
+<repetido>s. </repetido>
+<relaciona_a>11009. </relaciona_a>
+</RECORD>
+</DATABASE_BIBLI>

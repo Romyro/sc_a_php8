@@ -1,0 +1,26 @@
+
+#esBoletin{ }
+
+#esFecha{background-color:#F9F9F9; padding:15px; border:1px solid #CCCCCC; color:#F37A1F;  }
+
+#esListado h3 {padding:15px; border-bottom:1px dotted #808080; }
+
+#esListado h4 {padding:5px 15px 5px 15px; border-bottom:1px dotted #808080; }
+
+#esListado h5 {padding:5px 15px 5px 15px; border-bottom:1px dotted #808080; }
+
+#esListado .item{padding:17px 15px 17px 15px; text-align:justify; border-bottom:1px dotted #808080; }
+
+#esListado .item:hover{}
+
+#esListado .item .renglon{line-height:normal !important; font-size:15px;}
+
+#esListado .item .tit, #esListado .item .voz{line-height:1.5; font-size:15px; font-weight:500;  }
+
+#esListado .item div a{font-size:15px !important; font-size:inherit; line-height:normal !important; color: #2980B9; }
+
+#esListado .item div a:hover {color: #3997D3 !important; }
+
+@media screen and (max-width: 600px) {
+	#esListado{text-align:left !important; }
+}

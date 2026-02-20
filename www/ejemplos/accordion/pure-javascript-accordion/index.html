@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8" />
+  <title>Pure Javascript Accordion</title>
+  
+  
+  
+    <!--  <link rel="stylesheet" href="css/style.css" />-->
+<style>
+
+body{    background: -webkit-linear-gradient(left, #25c481, #25b7c4);
+    background: linear-gradient(to right, #25c481, #25b7c4);}
+.accordionWrapper{padding:30px;background:#fff;float:left;width:80%;box-sizing:border-box;margin:10%;    box-shadow: 0 1.5em 85px 0 rgba(0, 0, 0, 0.2);}
+.accItem{
+    float:left;
+    display:block;
+    width:100%;
+    box-sizing: border-box;
+    font-family:'Open-sans',Arial,sans-serif;
+}
+.accTit{
+    cursor:pointer;
+    margin:0px 0px 10px 0px;
+    padding:10px;
+    background:#2980b9;
+    color:#fff;
+    width:100%;
+border-radius: 3px;
+        box-sizing: border-box;
+}
+.close .accCont{
+    height:0px;
+    -webkit-transition: height 1s ease-out;
+    transition:height 1s ease-out;
+    -webkit-transform: scaleY(0);
+	transform: scaleY(0);
+    float:left;
+    display:block;
+    
+    
+}
+.open .accCont{
+        padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    width: 100%;
+    margin: 0px 0px 10px 0px;
+    display:block;
+    -webkit-transform: scaleY(1);
+	transform: scaleY(1);
+    -webkit-transform-origin: top;
+	transform-origin: top;
+
+	-webkit-transition: -webkit-transform 0.4s ease-out;
+	-webkit-transition: -webkit-transform 0.4s ease;
+	transition: -webkit-transform 0.4s ease;
+	transition: transform 0.4s ease;
+	transition: transform 0.4s ease, -webkit-transform 0.4s ease;
+        box-sizing: border-box;
+}
+
+.open .accTit{
+    margin:0px;
+        -webkit-border-top-left-radius: 3px;
+    -webkit-border-top-right-radius: 3px;
+    -moz-border-radius-topleft: 3px;
+    -moz-border-radius-topright: 3px;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    -webkit-border-bottom-right-radius: 0px;
+    -webkit-border-bottom-left-radius: 0px;
+    -moz-border-radius-bottomright: 0px;
+    -moz-border-radius-bottomleft: 0px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    background-color: #bdc3c7;
+    color: #7f8c8d;
+}
+
+
+</style>
+  
+</head>
+
+<body>
+<!--	<div class="accordionWrapper">
+	
+		<div class="accordionItem open">
+			<h2 class="accordionItemHeading">About accordions</h2>
+			<div class="accordionItemContent">
+				<p>JavaScript accordions let you squeeze a lot of content into a small space in a Web page.</p>
+				<p>This simple accordion degrades gracefully in browsers that don't support JavaScript or CSS.</p>
+			</div>
+		</div>
+		
+		<div class="accordionItem close">
+			<h2 class="accordionItemHeading">Accordion items</h2>
+			<div class="accordionItemContent">
+				<p>A JavaScript accordion is made up of a number of expandable/collapsible items. Only one item is ever shown at a time.</p>
+				<p>You can include any content you want inside an accordion item. Here's a bullet list:</p>
+				<ul>
+					<li>List item #1</li>
+					<li>List item #2</li>
+					<li>List item #3</li>
+				</ul>
+			</div>
+		</div>
+		
+		<div class="accordionItem close">
+			<h2 class="accordionItemHeading">How to use a JavaScript accordion</h2>
+			<div class="accordionItemContent">
+				<p>Click an accordion item's heading to expand it. To collapse the item, click it again, or click another item heading.</p>
+			</div>
+		</div>
+	</div>
+	-->
+	
+	<!--
+	
+	<div id="acordion">	
+					<button id="acordUs" class="accordion"></button>
+					<div  id="losUs" class="panel"></div>
+	
+					<button id="acordUn" class="accordion"></button>
+					<div  id="lasUn" class="panel"></div>
+	</div>-->
+	
+	
+	<div id="acordion" class="accordionWrapper">
+	
+		<div class="accItem open">
+			<h2 id="acordUs" class="accTit">About accordions</h2>
+			<div id="losUs" class="accCont">
+				<p>JavaScript accordions let you squeeze a lot of content into a small space in a Web page.</p>
+				<p>This simple accordion degrades gracefully in browsers that don't support JavaScript or CSS.</p>
+			</div>
+		</div>
+		
+		<div class="accItem close">
+			<h2  id="acordUn" class="accTit">Accordion items acordUn</h2>
+			<div  id="lasUn" class="accCont">
+				<p>A JavaScript accordion is made up of a number of expandable/collapsible items. Only one item is ever shown at a time.</p>
+				<p>You can include any content you want inside an accordion item. Here's a bullet list:</p>
+				
+			</div>
+		</div>
+		
+		<div class="accItem close">
+			<h2 class="accTit">How to use a JavaScript accordion</h2>
+			<div class="accCont">
+				<p>Click an accordion item's heading to expand it. To collapse the item, click it again, or click another item heading.</p>
+			</div>
+		</div>
+		
+		
+	</div>
+  
+  <script language="javascript">
+  	var accItem = document.getElementsByClassName('accItem');
+    var accHD = document.getElementsByClassName('accTit');
+    for (i = 0; i < accHD.length; i++) {
+        accHD[i].addEventListener('click', toggleItem, false);
+    }
+    function toggleItem() {
+        var itemClass = this.parentNode.className;
+        for (i = 0; i < accItem.length; i++) {
+            accItem[i].className = 'accItem close';
+        }
+        if (itemClass == 'accItem close') {
+            this.parentNode.className = 'accItem open';
+        }
+    }
+	  
+	//document.getElementById('acordUn').toggleItem;
+	var o = document.getElementById('acordUn');
+	o.click();
+ // eval("o.onclick = function() { " + toggleItem + "; }");
+  </script>
+  
+   <!--<script src="js/index.js"></script>-->
+
+</body>
+</html>

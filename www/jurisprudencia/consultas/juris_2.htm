@@ -1,0 +1,712 @@
+<html>
+
+
+
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+<title>Jurisprudencia de Mendoza</title>
+
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+
+<meta name="ProgId" content="FrontPage.Editor.Document">
+
+<script languaje="JAVASCRIPT">
+
+var busca='';
+
+var referencia='';
+
+var libro='';
+
+var caratula='';
+
+var base='';
+
+var civil='';
+
+var fuero='';
+
+var penal='';
+
+var laboral='';
+
+function je(lin) {
+
+control(lin);
+
+if (lin=='2')  {ff.mensaje.value='REF.NORMATIVAS: Seleccione el tipo de Referencia Normativa a localizar'};
+
+if (lin=='3')  {ff.mensaje.value='REF.NORMATIVAS: Si la Norma seleccionada posee un Número, indíquelo'};
+
+if (lin=='4')  {ff.mensaje.value='REF.NORMATIVAS: Si posee datos del artículo indíquelo'};
+
+if (lin=='7')  {ff.mensaje.value='Seleccione bases de: SUPREMA CORTE o CAMARAS'};
+
+if (lin=='8')  {ff.mensaje.value='Seleccione tipo de LIBRO. Al utilizar esta opción se anulan todas las demás'};
+
+if (lin=='9')  {ff.mensaje.value='Si seleccionó TIPO DE LIBRO, Indique el Nº del libro'};
+
+if (lin=='10') {ff.mensaje.value='Si conoce la fojas del LIBRO donde está ubicado el fallo indíquela'};
+
+if (lin=='11') {ff.mensaje.value='Escriba el Nº de expetiente. No utilice puntos.'};
+
+if (lin=='12') {ff.mensaje.value='Coloque los datos del actor. Una las palabras con * : JUAN * GARCIA   -(mayúsculas/minúsculas=indistinto)'};
+
+if (lin=='13') {ff.mensaje.value='OPCION: TODAS, busca en todas las CIVILES. Caso contrario Seleccionar Cámara'};
+
+if (lin=='14') {ff.mensaje.value='OPCION:TODAS, busca en todas las LABORALES. Caso contrario Seleccionar Cámara'};
+
+if (lin=='15') {ff.mensaje.value='OPCION: TODAS, busca en todas las PENALES. Caso contrario Seleccionar Cámara'};
+
+if (lin=='16') {ff.mensaje.value='OPCION: TODAS, busca en todas las CAMARAS. Caso contrario Seleccionar Fuero'};
+
+if (lin=='20')  {ff.mensaje.value='Ejecuta la BUSQUEDA en función de los datos ingresados'};
+
+if (lin=='21')  {ff.mensaje.value='BORRAR el contenido de todo el formulario'};
+
+if (lin=='22')  {ff.mensaje.value='             Volver a la página anterior: BUSQUEDAS ESTANDARD'};
+
+if (lin=='23')  {ff.mensaje.value='             Terminar Sesión de JURISPRUDENCIA'};
+
+
+
+
+
+
+
+
+
+}
+
+</script>
+
+<script languaje="JAVASCRIPT">
+
+function control(h) {
+
+base=ff.tag113.value;
+
+fuero=ff.fuero.value;
+
+civil=ff.civil.value;
+
+laboral=ff.laboral.value;
+
+penal=ff.penal.value;
+
+
+
+if (h=='11' || h=='12') {if (ff.expediente.value!='' || ff.actor.value!='') {
+
+	ff.ref.value='nada';ff.libro.value='nada'}};
+
+<!-- CONROL REFERENCIAS NORMATIVAS.....
+
+if (h=='2') {if (ff.ref.value!='nada') {ff.libro.value='nada'}};
+
+<!-- CONROL LIBRO.....
+
+if (h=='8') {if (ff.libro.value!='nada') {ff.ref.value='nada'}};
+
+
+
+if (h=='7') {if (base=='ml') {fuero='';civil='';laboral='';penal=''};
+
+			  if (base=='juris') {fuero='todos';civil='todos';laboral='todos';penal='todos'}};
+
+
+
+if (h=='16'){ if (base=='juris') {
+
+				if (fuero=='todos') {civil='todos';laboral='todos';penal='todos'};
+
+				if (fuero=='civil') {civil='todos';laboral='';penal=''};
+
+				if (fuero=='laboral') {civil='';laboral='todos';penal=''};
+
+				if (fuero=='penal') {civil='';laboral='';penal='todos'}}
+
+				if (base=='ml') {fuero=''}};
+
+if (fuero=='') {civil='';laboral='';penal=''};
+
+if (fuero=='todos' && civil=='todos' && laboral=='todos' && penal=='todos') {ff.fuero.style.background="#ffffff";
+
+	ff.civil.style.background="#ffffff";ff.laboral.style.background="#ffffff";ff.penal.style.background="#ffffff"};
+
+
+
+if (ff.ref.value=='nada') {ff.num.value='';ff.art.value='';ff.num.style.background="#808080";
+
+	ff.art.style.background="#808080"} else 
+
+	{ff.num.style.background="#ffffff";ff.art.style.background="#ffffff";
+
+	ff.expediente.value='';ff.actor.value=''};
+
+
+
+if (ff.libro.value=='nada')	{ff.numero.value='';ff.fojas.value='';ff.numero.style.background="#808080";
+
+ff.fojas.style.background="#808080"} else
+
+	{ff.numero.style.background="#ffffff";ff.expediente.value='';ff.actor.value=''};
+
+if (ff.numero.value!='') {ff.fojas.style.background="#ffffff"};
+
+
+
+if (fuero=='') {ff.fuero.style.background="#808080"};
+
+if (civil=='') {ff.civil.style.background="#808080"};
+
+if (civil=='todos') {ff.civil.style.background="#ffffff"};
+
+if (laboral=='') {ff.laboral.style.background="#808080"};
+
+if (laboral=='todos') {ff.laboral.style.background="#ffffff"};
+
+if (penal=='') {ff.penal.style.background="#808080"};
+
+if (penal=='todos') {ff.penal.style.background="#ffffff"};
+
+}
+
+</script>
+
+
+
+
+
+<script languaje="JAVASCRIPT">
+
+function chek(lin) {
+
+control(lin);
+
+if (lin=='9' && ff.numero.value!='') {
+
+	while (ff.numero.value.length<3) {ff.numero.value='0'+ff.numero.value}};
+
+
+
+if (lin=='10' && ff.fojas.value!='') {
+
+	while (ff.fojas.value.length<3) {ff.fojas.value='0'+ff.fojas.value}};
+
+
+
+if (lin=='3' && ff.num.value!='') {
+
+	while (ff.num.value.length<6) {ff.num.value='0'+ff.num.value}};
+
+	
+
+if (lin=='4' && ff.art.value!='') {
+
+	while (ff.art.value.length<4) {ff.art.value='0'+ff.art.value}};
+
+	
+
+
+
+if (lin=='16') {if (fuero=='todos') {civil='todos';laboral='todos';penal='todos'}};
+
+if (lin=='13') {if (fuero=='todos') {civil='todos'}};
+
+if (lin=='14') {if (fuero=='todos') {laboral='todos'}};
+
+if (lin=='15') {if (fuero=='todos') {penal='todos'}};
+
+if (lin=='17') {ff.ref.value='nada';ff.libro.value='nada';ff.expediente.value='';
+
+	ff.actor.value='';ff.numero.value='';ff.fojas.value='';ff.num.value='';
+
+	ff.art.value='';control(lin)};
+
+if (fuero=='civil') {laboral='';penal=''};
+
+if (fuero=='laboral') {civil='';penal=''};
+
+if (fuero=='penal') {laboral='';civil=''};
+
+ff.fuero.value=fuero;
+
+ff.civil.value=civil;
+
+ff.laboral.value=laboral;
+
+ff.penal.value=penal;
+
+
+
+}
+
+</script>
+
+<script languaje="JAVASCRIPT">
+
+function error(l) {
+
+if (l=='1') {men='Debe ingresar algún dato para poder GENERAR UNA BUSQUEDA.'};
+
+if (l=='3') {men='Se intenta buscar por libro, pero no se ha indicado número y/o fojas'};
+
+alert (men);
+
+}
+
+</script>
+
+
+
+<script languaje="JAVASCRIPT">
+
+function carga() {
+
+var err='';
+
+if (ff.actor.value!='') {var ac='('+ff.actor.value+')'};
+
+	if (ff.ref.value!='nada') {libro='';caratula='';expediente='';actor='';
+
+		referencia=ff.ref.value;
+
+		if (ff.num.value!='') {referencia=referencia+'*'+ff.num.value+'N'}
+
+		if (ff.art.value!='') {referencia=referencia+'*'+ff.art.value+'A'}};
+
+	
+
+	if (ff.libro.value!='nada') {caratula='';referencia='';expediente='';actor='';
+
+		if (ff.numero.value!='') {libro=ff.libro.value+ff.numero.value} else {err='3'};
+
+		if (ff.fojas.value!='') {libro=libro+'-'+ff.fojas.value}};
+
+
+
+	if (ff.expediente.value!='' || ff.actor.value!='') {referencia='';libro='';	err='';
+
+		if (ff.expediente.value!='') {caratula='e'+ff.expediente.value;
+
+		if (ff.actor.value!='') {caratula=caratula+'*'+ac}} else
+
+		if (ff.actor.value!='') {caratula=ac}}
+
+		busca=referencia+libro+caratula
+
+		
+
+if (fuero!='todos') {
+
+	if (civil!='') {if (civil=='todos') {busca=busca+'*CC-'} else {busca=busca+'*'+civil}};
+
+	if (laboral!='') {if (laboral=='todos') {busca=busca+'*CT-'} else {busca=busca+'*'+laboral}};
+
+	if (penal!='') {if (penal=='todos') {busca=busca+'*CR-'} else {busca=busca+'*'+penal}}};
+
+ff.tag114.value=busca;
+
+if (err=='') {document.ff.submit()} else {error(err)};
+
+}
+
+</script>
+
+
+
+<meta name="Microsoft Border" content="none, default">
+
+</head>
+
+
+
+<body topmargin="0" leftmargin="0" background="../images/madera.jpg">
+
+<div style="position: absolute; top: 12; left: 21; width: 252; height: 42">
+
+  <p align="center"><blink><font face="Verdana" size="4">Búsquedas
+
+  Especiales</font></blink></p>
+
+</div>
+
+<p align="center"><font face="Albertus Extra Bold">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font></p>
+
+<div style="position: absolute; top: 2; left: 289; width: 395; height: 65">
+
+<p align="center"><font face="Albertus Extra Bold">&nbsp;</font><font face="Verdana" size="4">JURISPRUDENCIA - PODER JUDICIAL MENDOZA</font></p>
+
+</div>
+
+<hr>
+
+<form method="POST" name="ff" action="/juris/wwwi32.exe/[in=param1.in]">
+
+  <table border="0" width="690" cellspacing="4">
+
+    <tr>
+
+      <td width="127" align="center"><font face="Verdana" size="2">Base&nbsp;
+
+        Jurisprudencia</font></td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"></td>
+
+      <td width="125" valign="middle" align="center"><font face="Verdana" size="1"><b>Tipo
+
+        de Norma</b></font></td>
+
+      <td width="163" valign="middle" align="center"><font face="Verdana" size="1"><b>Nº
+
+        Norma</b></font></td>
+
+      <td width="139" valign="middle" align="center"><font face="Verdana" size="1"><b>Artículo</b></font></td>
+
+      <td width="139" valign="middle" align="center"></td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127"><select size="1" name="tag113" onchange="chek(7)" onmouseover="je(7)" tabindex="1">
+
+          <option value="ml">Suprema Corte</option>
+
+          <option value="juris" selected>Cámaras</option>
+
+        </select>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"><b><font face="Verdana" size="2">Referencias
+
+        Normativas</font></b></td>
+
+      <td width="125" valign="middle" align="center"><font face="Verdana" size="2">
+
+      <select size="1" name="ref" onmouseover="je(2)" onchange="chek(2)" tabindex="6">
+
+          <option selected value="nada">Ninguna</option>
+
+          <option value="Con">Constitución</option>
+
+          <option value="Ley">Ley</option>
+
+          <option value="CCI">Código Civil</option>
+
+          <option value="CPE">Código Penal</option>
+
+          <option value="CCO">Cód. Comercio</option>
+
+          <option value="CPC">C.P.C.</option>
+
+          <option value="CPP">C.P.P.</option>
+
+          <option value="DEC">Decretos</option>
+
+          <option value="DLE">Dec. Ley</option>
+
+        </select></font></td>
+
+      <td width="163" valign="middle" align="center"><font face="Verdana" size="2">
+
+      <input type="text" name="num" size="7" onmouseover="je(3)" onmouseout="ff.mensaje.value=''"  onchange=chek(3) style="background-color: #808080; border-style: ridge" tabindex="10"></font></td>
+
+      <td width="139" valign="middle" align="center"><font face="Verdana" size="2">
+
+      <input type="text" name="art" size="4" onmouseover=je(4) onmouseout="ff.mensaje.value=''"  onchange=chek(4) style="background-color: #808080; border-style: ridge" tabindex="8"></font></td>
+
+      <td width="139" valign="middle" align="center"></td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><font face="Verdana" size="2">Fuero</font></td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"></td>
+
+      <td width="125" valign="middle" align="center"><font face="Verdana" size="1"><b>Tipo
+
+        de Libro</b></font></td>
+
+      <td width="163" valign="middle" align="center"><font face="Verdana" size="1"><b>Número</b></font></td>
+
+      <td width="139" valign="middle" align="center"><font face="Verdana" size="1"><b>Fojas</b></font></td>
+
+      <td width="139" valign="middle" align="center"></td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><select size="1" name="fuero" onchange="chek(16)" onmouseover="je(16)" tabindex="2">
+
+          <option selected value="todos">Todos</option>
+
+          <option value="civil">Civil - Com.</option>
+
+          <option value="laboral">Laboral</option>
+
+          <option value="penal">Penal</option>
+
+        </select>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"><b><font face="Verdana" size="2">Libro
+
+        de Autos o Sentencias</font></b></td>
+
+      <td width="125" valign="middle" align="center"><select size="1" name="libro" onmouseover="je(8)" onchange="chek(8)" tabindex="9">
+
+          <option selected value="nada">Ninguno</option>
+
+          <option value="LA">Autos</option>
+
+          <option value="LS">Sentencias</option>
+
+        </select></td>
+
+      <td width="163" valign="middle" align="center">
+
+      <input type="text" name="numero" onmouseover="je(9)" onmouseout="ff.mensaje.value=''"  onchange="chek(9)" size="20" ridge" 4 border-style: tabindex="10" style="background-color: #808080; border-style: ridge"></td>
+
+      <td width="139" valign="middle" align="center">
+
+      <input type="text" name="fojas" onmouseover="je(10)" onmouseout="ff.mensaje.value=''"  onchange="chek(10)" size="4" style="background-color: #808080; border-style: ridge" tabindex="11"></td>
+
+      <td width="139" valign="middle" align="center">
+
+      <font face="Verdana" size="2">
+
+      <input type="button" value="Buscar" name="B1" onmouseover="je(20)" onmouseout="ff.mensaje.value=''"  onclick="carga()" tabindex="14"></font></td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><font face="Verdana" size="2">Cám. Civiles</font></td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"></td>
+
+      <td width="125" valign="middle" align="center"><font face="Verdana" size="1"><b>Nº
+
+        Expediente</b></font></td>
+
+      <td width="310" valign="middle" align="center" colspan="2"><font face="Verdana" size="1"><b>Actor</b></font></td>
+
+      <td width="139" valign="middle" align="center">
+
+      <font face="Verdana" size="2"><input type="reset" value="Borrar" name="B2" onmouseover="je(21)" onmouseout="ff.mensaje.value=''"  tabindex="15"></font></td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><select size="1" name="civil" onchange="chek(13)" onmouseover="je(13)" tabindex="3">
+
+          <option selected value="todos">Todas</option>
+
+          <option value="CC1">1ra. Civil</option>
+
+          <option value="CC2">2da. Civil</option>
+
+          <option value="CC3">3ra. Civil</option>
+
+          <option value="CC4">4ta. Civil</option>
+
+          <option value="CC5">5ta. Civil</option>
+
+        </select>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td valign="middle" align="center" width="87"><b><font face="Verdana" size="2">Datos Expediente</font></b></td>
+
+      <td width="125" valign="middle" align="center">
+
+      <input type="text" name="expediente" onchange="chek(11)" onmouseover="je(11)" onmouseout="ff.mensaje.value=''"  size="10" style="border-style: ridge" tabindex="12"></td>
+
+      <td width="310" valign="middle" align="center" colspan="2">
+
+      <input type="text" name="actor" onmouseover="je(12)" onmouseout="ff.mensaje.value=''"  onchange="chek(12)" size="40" style="border-style: ridge" tabindex="13"></td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><font face="Verdana" size="2">Cám. Penales</font>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td width="87" valign="middle" align="center"></td>
+
+      <td width="125" valign="middle" align="center"></td>
+
+      <td width="310" colspan="2" valign="middle" align="center"></td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><select size="1" name="penal" onchange="chek(15)" onmouseover="je(15)" tabindex="4">
+
+          <option selected value="todos">Todas</option>
+
+          <option value="CR1">1ra. Penal</option>
+
+          <option value="CR2">2da. Penal</option>
+
+          <option value="CR3">3ra. Penal</option>
+
+          <option value="CR4">4ta. Penal</option>
+
+          <option value="CR5">5ta. Penal</option>
+
+          <option value="CR6">6ta. Penal</option>
+
+          <option value="CR7">7ma. Penal</option>
+
+        </select>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td width="538" valign="middle" align="center" colspan="4"><font face="Verdana" size="2">&nbsp;&nbsp;&nbsp;&nbsp;</font></td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><font face="Verdana" size="2">Cám. Laborales</font>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td width="220" colspan="2">
+
+        <p align="center"></td>
+
+      <td width="310" colspan="2">
+
+      </td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="127" align="center"><select size="1" name="laboral" onchange="chek(14)" onmouseover="je(14)" tabindex="5">
+
+          <option selected value="todos">Todas</option>
+
+          <option value="CT1">1ra. Laboral</option>
+
+          <option value="CT2">2da. Laboral</option>
+
+          <option value="CT3">3ra. Laboral</option>
+
+          <option value="CT4">4ta. Laboral</option>
+
+          <option value="CT5">5ta. Laboral</option>
+
+          <option value="CT6">6ta. Laboral</option>
+
+        </select>
+
+      </td>
+
+      <td width="2" style="border-style: outset"></td>
+
+      <td width="220" colspan="2" align="right">
+
+        <input type="button" value="Búsqueda Estándard" name="B3" onmouseover="je(22)" onclick="javascript:location.href='juris_1.htm'"></td>
+
+      <td width="310" align="center" colspan="2">
+
+        <input type="button" value="Salir de Jurisprudencia" name="B3" onmouseover="je(23)" onclick="javascrip:location.href='../default.htm'">
+
+      </td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="689" align="center" colspan="6">
+
+        <p align="center">
+
+      <font face="Verdana" size="1">
+
+        <marquee align="middle" scrollamount="2" scrolldelay="250" width="221" height="18">...
+
+        Zona de Mensajes ...</marquee>
+
+        </font></td>
+
+      <td width="139" valign="middle" align="center">
+
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td width="828" colspan="7">
+
+        <p align="right"><input type="text" name="mensaje" size="92" style="background-image: url('../images/madera.jpg')"></td>
+
+    </tr>
+
+  </table>
+
+  <input type="hidden" name="dos" value="dos"><input type="hidden" name="tag114" value="T1"><input type="hidden" name="tres" value="tres"><input type="hidden" name="uno" value="uno"><input type="hidden" name="tag115" value="dos">
+
+</form>
+
+</body>
+
+
+
+</html>
+

@@ -1,0 +1,123 @@
+.buscador {
+	padding: 10px 20px;
+	border-radius: 6px;
+	box-shadow: 6px 6px 5px 0px rgba(149,149,149,0.75);
+	-webkit-box-shadow: 6px 6px 5px 0px rgba(149,149,149,0.75);
+	-moz-box-shadow: 6px 6px 5px 0px rgba(149,149,149,0.75); 
+	background-image: linear-gradient(to bottom, #1076ab, #5695be, #87b5d2, #b7d5e7, #e8f6fd);
+
+}
+
+.buscador .buscador_principal i.ver_mas {
+	padding: 10px 10px;
+	border-radius: 4px 0 0 4px;
+	border:none;
+	color: #1076AB;
+	background-color:#E9E9E9;
+	cursor: pointer;
+	
+}
+
+.buscador .buscador_principal input[type=text] {
+	padding: 6px;
+	border-radius: 0;
+	border:none;
+	text-transform:uppercase;	
+	width:100%;
+}
+
+.buscador .buscador_principal button {	
+	background-color:#E9E9E9;
+	border-radius: 0 4px 4px 0; 
+	border:none;
+	cursor: pointer;
+}
+
+.buscador .buscador_principal button i {
+	font-size: 100%;
+}
+
+
+#masBuscador {
+	/*display: none;*/
+	margin: 10px auto;
+	width:100%;
+}
+
+@keyframes fade_in_show {
+     0% {
+          opacity: 0;
+          transform: scale(0)
+     }
+
+     100% {
+          opacity: 1;
+          transform: scale(1)
+     }
+}
+
+#masBuscador input[type="text"] { 
+	/*text-transform:uppercase;*/
+}
+
+#masBuscador input[type="text"],
+#masBuscador input[type="date"],
+#masBuscador select {
+  padding: 6px 6px;
+  border: none;
+  border-radius: 4px;
+  width: 98.8%;
+  border: 1px solid #2896D5;
+  border: 1px solid #1076AB;
+}
+
+#masBuscador select {
+	padding:8px 6px;
+	background-color:#FFF;
+	width:97.5% !important; 
+}
+
+
+
+#masBuscador button:hover {}
+#masBuscador button i {
+  color: inherit;
+  font-size: 100%;
+}
+
+#masBuscador input#da_libro,
+#masBuscador input#da_fojas {}
+
+
+#masBuscador button.button.is-white.borra{
+	padding-left: 0.4em;
+	padding-right: 0.4em;
+}
+
+#masBuscador .botonera button {
+	width:25%;
+	margin: 10px 0;
+	color: #000000;
+}
+
+#masBuscador .botonera button:hover { }
+
+.son_filtros { 
+	position:relative;
+	padding: 20px 20px 20px 0;
+	margin-top:10px;
+}
+
+
+.son_filtros #i_borraTodo{
+	position: absolute;
+	right: 10px;
+	top: 40%;
+	padding: 5px 5px;
+ 	color: #2897D4;
+}
+
+.son_filtros #i_borraTodo:hover{
+  cursor: pointer;
+  color: #D5283E;
+}

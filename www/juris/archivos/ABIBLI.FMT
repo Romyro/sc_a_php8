@@ -1,0 +1,26 @@
+ 19 0 2330
+  1  3  3  3  5  7  9  9 11 11 11 12 15 15 16 17 19 19 20
+ 28  1 35 55  1  1  1 45  1 41 55  1  1 30  1  1  1 45  1
+  1  3  3  3  5  7  9  9 11 11 11 13 15 15 16 18 19 19 20
+ 51 20 49 69 20 20 20 57 20 47 66 48 20 51 20 45 23 63 22
+ 0 1 2 3 2 1 3 1 3 2 2 0 2 2 3 0 1 2 0
+ 5 2 3 2 0 0 0 2 0 2 0 5 1 0 0 5 1 2 0
+  23  16  13  13  10  10  10  11  10   5  10 126  17  19  17 124  20  17  19
+     0    10     1     5   -61   -61   -21    10    20     5    10     0     1   -30    12     0     1    12   -59
+   0 114  97  78 133 116 101  21 105   0  79   0  30  89  44   0  82 122 124
+    0    0    0    0    0    0    0    0    0    0    0    0    1    0    0    0    1   10    0
+     0    10   170   180    20    30    40    50    60   200   120     0    70    80    90     0   100   110   150
+ ALTAS de LIBROS Nro. Inventario:-Repetido-:Relaciona al:Autor [%]:Titulo[%]:Pub. Ed. :Fecha [%] :Tomo     :PAG.:Ubicaci¢n:ÄÄ
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ                                 -PRESTAMOS-Unidad Pr
+estada :Nombre y Apellido :Fecha [^d,^m,^a]:ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ         
+                          -BAJAS-Unidad dada de baja:Fecha de Baja   :-OBSERVACIONES- :Ingrese el N£mero de inventario que le cor
+responda a ‚sta unidad.                               "- solo n£meros -"Ingrese una 'S' en el caso de que el presente registro sea un
+a unidad repetida de otra ya cargadaColoque el n£mero de inventario de la unidad que sea repetici¢n de la presenteIngrese el/los nomb
+res de los autores, o INSTITUTO que genera la presente obra. Para el caso de mas de un autor separelos con signo %Ingrese el t¡tulo d
+e la obra, o el t¡tulo del bolet¡n ej.: Boletin de la facultad de Ciencias Sociales y Jur¡dicas..Datos de Publicaci¢n: Controle lista
+do de abreviaturas. Para el caso de boletines su origen Ej.: UNC.Ingrese la fecha de pIngrese el tomo respectivo de la presente unida
+d. En caso de no existir mas unidades al respecto deje el Ingrese el n£mero asignado para la ubicaci¢n topogr fica de la presente uni
+dad.Ingrese s¢lamente s=si, n=no, Ingrese el nombre y apellido del profesional que retir¢ la unidad en calidad de pr‚stamo.Ingrese la
+ fecha de pr‚stamo respetando los Ingres s¢lamente  S=si ; N=no; Por defecto este campo tendr  cargado el valor no=NIngrese la fecha 
+en la que se le di¢ de baja a la presente unidad, respetando los subcampos       ^d=DIA ; ^m=MES ; ^a=A¥OIngrese todo tipo de observa
+ciones que ud. considere necesario a los efectos de brindar una informaci¢n completa al usuario.NN^D  ^M  ^AA

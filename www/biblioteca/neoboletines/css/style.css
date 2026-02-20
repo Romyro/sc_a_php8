@@ -1,0 +1,99 @@
+#options{
+margin:0px;
+padding:0px;
+margin-top:5px; 
+text-align:right; 
+color:#9ac1c9;
+}
+
+#options a{
+text-decoration:none; 
+color:#9ac1c9
+}
+
+#options a:hover{color:#033}
+
+#menuV{
+margin:0;
+padding:0;
+width:100%;
+/*background-color:#33FFFF;*/
+}
+
+#menuV h3{
+font-size:100%;
+border:1px solid #9ac1c9;
+font-weight:bold; 
+margin-top:5px;
+/*color:#999999;
+background-color:#222222;*/
+color:#BFEBFF;
+background-color:#303C43;
+}
+
+#acc{
+list-style:none; 
+color:#033; 
+margin:0px;
+}
+
+#acc h3{
+/*border:1px solid #222222; */
+padding:1px 1px 1px 10px; 
+font-weight:bold; 
+margin-top:0px; 
+cursor:pointer;
+}
+#menuV ul{margin:0; padding:0; }
+#menuV ul#acc.acc{margin:0; padding:0; }
+
+#menuV ul#acc.acc li{margin:1px 0px;}
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li{margin-left:10px; }
+
+#acc h3:hover{color:#FFFF00;}
+
+#acc .acc-section {overflow:hidden;}
+
+#acc .acc-content{
+/*padding:1px 1px 1px 0px; */
+/*border:1px solid #9ac1c9;
+border-top:none; 
+width:auto;*/
+}
+
+#nested{
+list-style:none; 
+color:#033; 
+margin-bottom:5px;
+margin-left:5px;
+}
+
+#nested h3{
+/*border:1px solid #9ac1c9; */
+padding:2px 1px 2px 10px; 
+font-weight:bold; 
+margin-top:2px; 
+cursor:pointer;
+}
+
+/*#nested h3:hover {background:url(images/header_over.gif)}*/
+
+#nested .acc-section {overflow:hidden; }
+#nested .acc-content {padding:1px 5px; border:1px solid #9ac1c9; border-top:none; }
+/*#nested .acc-selected {background:url(images/header_over.gif)}*/
+
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content div#bolAntes{padding:0px 5px 1px 20px; }
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul, 
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul li
+{list-style-type:square; color:#BFEBFF; }
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul li{margin-bottom:5px; margin-left:15px; }
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul li a.sidelink1{font-weight:normal; font-size:90%; line-height:96%; color:#BFEBFF; }
+
+html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul li a.sidelink1:hover{color:#FFFFFF; text-decoration:none; }
+
+
+/*html body div#izquierda div#menuV ul#acc.acc li div.acc-section div.acc-content ul#nested.acc li div.acc-section div.acc-content ul li*/

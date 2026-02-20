@@ -1,0 +1,131 @@
+table {
+	border: 1px solid #ccc;
+	width: 100%;
+}
+
+.ascendente {
+	background-color: #eee;
+	background: #eee url(../images/icon-table-sort-asc.png) no-repeat 2px 8px;
+	padding: 4px 4px 4px 4px;
+}
+.descendente {
+	background-color: #eee;
+	background: #eee url(../images/icon-table-sort-desc.png) no-repeat 2px 8px;
+	padding: 4px 4px 4px 4px;
+}
+th {
+	background-color: #eee;
+	/*background: #eee url(../images/icon-table-sort.png) no-repeat 2px 8px;*/
+	padding: 4px 2px 4px 10px;
+	font-size:70%;
+	text-align:left;
+}
+
+tr {
+	background-color: #eee;
+	padding: 4px;
+}
+
+.linkImg{
+text-decoration:none;
+margin:0 0 0 -6px;
+float:left;
+}
+
+img{
+border:0px none #eee;
+margin-right:5px;
+}
+
+tr.altRow {
+	background-color: #fff;
+}
+
+td {
+	padding: 1px;
+	font-size:75%;
+	/*text-align:justify;*/
+}
+
+.rightAlign {
+	text-align: right;
+}
+
+.inf{
+width:98%;
+margin-top:1%;
+margin-right:1%;
+margin-bottom:1%;
+margin-left:1%;
+/*padding-top:1%;
+padding-right:1%;
+padding-left:1%;
+padding-bottom:0;*/
+
+display:block;
+border-top:2px solid #9F9F9F;
+}
+/*/
+
+.{font-family:Arial, Helvetica, sans-serif; padding:0; margin:0;}
+*/
+#container{width:760px;}
+.boton{
+width:10%;
+/*font-size:75%;*/
+}
+
+#main{width:100%;}
+#espera{
+text-align:center;
+width:100%;
+font-size:70%;
+visibility:hidden;
+display:none;
+}
+/*.sortedASC {
+	background: url(../images/icon-table-sort-asc.png) no-repeat 2px 4px #eee;
+}
+
+.sortedDESC {
+	background: url(../images/icon-table-sort-desc.png) no-repeat 2px 10px #eee;
+}*/
+
+.tableHeaderOver {
+	cursor: pointer;
+	color: #354158;
+}
+
+
+/*tr.selected {
+	background-color: gold;
+	color: #fff;
+}*/
+
+tr.over {
+	background-color: #354158;
+	color: #fff;
+	cursor: pointer;
+}
+
+tr.hide {
+	display: none;
+}
+
+/***************************/
+.tableFilter {
+	border: 1px solid #ccc;
+	padding: 2px;
+	margin: 5px 0 10px 0;
+}
+
+.tableFilter input {
+	border: 1px solid #ccc;
+}
+
+.tableFilter select {
+	border: 1px solid #ccc;
+}
+
+
+/*************************************************************/

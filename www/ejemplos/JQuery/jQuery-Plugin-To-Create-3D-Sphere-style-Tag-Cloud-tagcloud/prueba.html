@@ -1,0 +1,137 @@
+<!doctype html public "lice">
+<!-- paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/ -->
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!-- Consider adding a manifest.appcache: h5bp.com/d/Offline -->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head>
+    <meta charset="utf-8">
+    <title>jquery tagcloud plugin demo</title>
+
+<link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+<script type="text/javascript" src="src/tagcloud.jquery.js"></script>
+    
+
+    <style>
+            /* Mother effin brute force CSS reset... */
+            /* Always include after any other CSS */
+        * {
+            resize: none;
+            border: none;
+            outline: none;
+            text-decoration: none;
+            padding: 0px;
+            margin: 0px;
+            list-style-type: none;
+        }
+    </style>
+
+
+<script type="text/javascript">
+    var settings = {
+    //height of sphere container
+    height: 600,
+    //width of sphere container
+    width: 600,
+    //radius of sphere
+    radius: 225,
+    //rotation speed
+    speed: 3,
+    //sphere rotations slower
+    slower: 0.9,
+    //delay between update position
+    timer: 5,
+    //dependence of a font size on axis Z
+    fontMultiplier: 15,
+    //tag css stylies on mouse over
+    hoverStyle: {
+        border: 'none',
+        color: '#0b2e6f'
+    },
+    //tag css stylies on mouse out
+    mouseOutStyle: {
+        border: '',
+        color: ''
+    }
+    };
+
+    $(document).ready(function(){
+        $('#tagcloud').tagoSphere(settings);
+    });
+</script>
+
+<link href="http://www.jqueryscript.net/css/jquerysctipttop.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<!-- Prompt IE 6 users to install Chrome Frame. Remove this if you support IE 6.
+     chromium.org/developers/how-tos/chrome-frame-getting-started -->
+<!--[if lt IE 7]><p class=chromeframe>Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">Upgrade to a different browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a> to experience this site.</p><![endif]-->
+
+<h1 style="margin-top:10px; margin-bottom:50px">jquery tagcloud plugin demo</h1>
+    <div id="tagcloud">
+        <ul>
+            <li><a href="#">Derecho Penal y Procesal Penal</a></li>
+<li><a href="#">Derecho de Familia</a></li>
+<li><a href="#">Jurisprudencia Argentina</a></li>
+<li><a href="#">Derecho Comercial y de las Obligaciones</a></li>
+<li><a href="#">Derecho Laboral y Seguridad Social</a></li>
+<li><a href="#">Derecho Ambiental</a></li>
+<li><a href="#">Derecho Administrativo</a></li>
+<li><a href="#">Legislacion Argentina</a></li>
+<li><a href="#">La Revista del Foro</a></li>
+<li><a href="#">Colección Compendio Jurídico: Temas de Derecho Administrativo</a></li>
+<li><a href="#">Colección Compendio Jurídico: Temas de Derecho Civil Persona y Patrimonio</a></li>
+<li><a href="#">Colección Compendio Jurídico: Temas de Derecho Comercial Empresarial y del Consumidor</a></li>
+<li><a href="#">Colección Compendio Jurídico: Temas de Derecho de Familia Sucesiones y Bioética</a></li>
+<li><a href="#">Colección Compendio Juridico: Temas de Derecho Laboral y de la Seguridad Social</a></li>
+<li><a href="#">Cuadernos de Doctrina y Jurisprudencia Penal. Ad Hoc</a></li>
+<li><a href="#">Revista de las Sociedades y Concursos. Ad Hoc</a></li>
+<li><a href="#">Revista Derecho y Nuevas Tecnologías. Ad Hoc</a></li>
+<li><a href="#">Ciencias Penales Contemporáneas - Revista de Derecho Penal Procesal Penal y Criminología</a></li>
+<li><a href="#">Revista de Derecho Procesal y Práctica Forense</a></li>
+<li><a href="#">Revista de Derecho Procesal Penal</a></li>
+<li><a href="#">Revista de Derecho Penal</a></li>
+<li><a href="#">Revista de Derecho Laboral</a></li>
+<li><a href="#">Revista de Derecho Laboral Actualidad</a></li>
+<li><a href="#">Revista de Derecho de Daños</a></li>
+<li><a href="#">Revista de Derecho Privado y Comunitario</a></li>
+<li><a href="#">Revista de Derecho Procesal</a></li>
+<li><a href="#">Revista de Derecho Público</a></li>
+<li><a href="#">Colección Temas de Derecho Laboral</a></li>
+<li><a href="#">Doctrina Societaria y Concursal</a></li>
+<li><a href="#">Compendio de Jurisprudencia, Doctrina y Legislación</a></li>
+<li><a href="#">Compendio Jurídico: Doctrina - Jurisprudencia - Legislación</a></li>
+<li><a href="#">Doctrina Laboral</a></li>
+<li><a href="#">Doctrina Laboral y Previsional</a></li>
+<li><a href="#">Jurisprudencia Argentina</a></li>
+<li><a href="#">Jurisprudencia Argentina</a></li>
+<li><a href="#">Código Civil y Comercial de la Nación Comentado</a></li>
+<li><a href="#">Corte Suprema de Justicia de la Nación. Secretaría de Jurisprudencia. CSJN</a></li>
+<li><a href="#">Código Civil de la República Argentina Explicado. (Doctrina - Jurisprudencia - Bibliografía)</a></li>
+<li><a href="#">Revista de Derecho Laboral y Seguridad Social</a></li>
+<li><a href="#">Trabajo y Seguridad Social. El Derecho</a></li>
+        </ul>
+    </div>
+<script type="text/javascript">
+/*
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-36251023-1']);
+  _gaq.push(['_setDomainName', 'jqueryscript.net']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+*/
+</script>
+
+
+</body>
+</html>
+
+
+

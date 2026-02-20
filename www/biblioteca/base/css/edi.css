@@ -1,0 +1,40 @@
+
+#side{padding:20px 0 !important; }
+
+
+#vmenu a.logo, .nolink{margin:10px 0; padding:2px 0; width:100%; height:auto; display:block; background-color:#FFF !important; 
+border-bottom:1px dotted #CCC;  }
+
+.nolink{font-family:"Times New Roman", Times, serif; color:#34495e; font-size:22px; font-weight:bold;}
+
+.nolink i.fas.fa-caret-square-right{font-size:18px; }
+#vmenu a.logo:hover img {width:100%; height:auto; }
+
+#vmenu a.logo img{width:99%; height:auto; }
+
+.c50 img, video{width:100%; height:auto; border:0px solid #999; border-top:0; }
+
+div.desc {
+    padding: 10px 15px;
+    text-align: left;
+}
+.redes{text-align:right; padding-right:30px; }
+.redes a img{width:22px; height:22px }
+
+
+#main .row .c50{padding:0 10px; }
+
+div.desc a{color:#00F; }
+
+.caja{box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); margin:30px 0; padding:0; }
+
+
+
+@media screen and (max-width: 600px) {
+ #side, #main{ 
+ 	float: none;
+    display: block;
+    text-align: left;
+	width:100%; 
+ }
+}

@@ -1,0 +1,65 @@
+.botones-scroll{
+	position: fixed;
+	top: 50%;
+	right: 0px;
+	transform: translateY(-50%);
+	z-index: 1000; /* Asegura que el contenedor esté encima de otros elementos */
+	display: flex;
+    flex-direction: column; /* Asegura que los botones estén en columna */
+    gap: 5px; /* Espacio entre los botones */
+    align-items: flex-end; /* Alinea los botones completamente a la derecha */
+}
+
+.botones-scroll button {	
+    position: relative;
+	background: #5AC8C8;
+    color: white;
+    border: none;
+	border-top-left-radius: 3px;
+	border-bottom-left-radius: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 5px 5px 5px 5px;
+	width: 22px;
+    text-align: left;
+    overflow: hidden; /* Oculta el texto */   
+}
+
+.botones-scroll button:hover {
+    background: #287879;	
+	width: 90px;	
+}
+
+.botones-scroll button i {
+    margin-right: 5px;
+}
+
+.botones-scroll button span {
+    position: absolute;
+    left: 23px;
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    opacity: 0; /* Oculta el texto */
+    transition: opacity 0.3s ease-in-out;
+}
+
+.botones-scroll button:hover span {
+    opacity: 1; /* Muestra el texto al hacer hover */
+}
+
+.botones-scroll button#scrollUp {
+	opacity: 0; /* Oculto inicialmente */
+}
+
+.botones-scroll button#scrollUp.show {
+	opacity: 1; /* Mostrar el botón cuando se desplaza hacia abajo */
+}
+
+.botones-scroll button#scrollDown {
+  	opacity: 0; /*Oculto inicialmente */
+}
+
+.botones-scroll button#scrollDown.show {
+	opacity: 1; /* Mostrar el botón cuando se desplaza hacia abajo */
+}
